@@ -15,6 +15,7 @@ How this site stays in step with its Figma file. Read this before changing anyth
 | Studio / System | `270:9398` | `work/kolibri-studio/index.html` |
 
 - "Test area" is a section on the same page. New ideas and explorations go there.
+- The logo is the "Logo" component on the Design system page. On the site it's an inline SVG in each nav.
 - "Design system" is its own page. Its styles and variables have the same names as the tokens in `css/site.css`.
 
 ## Rules
@@ -90,3 +91,4 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - 2026-12-22: Sync. Font audit: every text weight and size checked against Figma. macOS font smoothing set to match Figma, "Problem" labels set to Regular, status tags given their 5% letter spacing.
 - 2026-12-22: Sync. Links within a page ease to their target, and the hero Work link goes to the Kolibri statement. No Figma changes.
 - 2026-12-22: Sync. The hero word starts changing in half the time after the headline lands (about 1.7s, was 3.5s). The pace between words is the same. No Figma changes.
+- 2026-12-22: Sync. Logo (2F from Test area) in every nav: alone on Home, with the name on case studies. X marks removed from the Studio process diagram.

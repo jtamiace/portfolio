@@ -60,6 +60,7 @@ frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/
     frame 286:2216 Work link 64x24 horizontal gap=8 pad=0,0,0,0 
       text 286:2217 [Label, color/text/ink] Work
       frame 286:2218 Icon/arrow-down 16x16 
+    instance 299:3534 Logo: 
   frame 270:6826 Kolibri proof 1440x900 vertical gap=0 pad=0,64,0,64 
     frame 270:6827 Kolibri logo 171x89 
     frame 270:6880 Statement 1312x444 vertical gap=0 pad=48,0,96,0 
@@ -153,7 +154,9 @@ frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/
 # Content creation / System
 frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:7357 Nav 1440x72 horizontal gap=0 pad=24,64,24,64 
-    text 270:7358 [Label, color/text/ink] Jessica Aceret
+    frame 299:3536 Name and mark 160x32 horizontal gap=12 pad=0,0,0,0 
+      instance 299:3537 Logo: 
+      text 270:7358 [Label, color/text/ink] Jessica Aceret
     frame 270:7359 Frame 133x24 horizontal gap=32 pad=0,0,0,0 
       text 270:7360 [Label, color/text/ink] Work
       text 270:7361 [Label, color/text/ink] Resume
@@ -372,7 +375,9 @@ frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 c
 # Studio / System
 frame 270:9398 Studio / System 1440x8720 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:9399 Nav 1440x72 horizontal gap=0 pad=24,64,24,64 
-    text 270:9400 [Label, color/text/ink] Jessica Aceret
+    frame 299:3539 Name and mark 160x32 horizontal gap=12 pad=0,0,0,0 
+      instance 299:3540 Logo: 
+      text 270:9400 [Label, color/text/ink] Jessica Aceret
     frame 270:9401 Frame 133x24 horizontal gap=32 pad=0,0,0,0 
       text 270:9402 [Label, color/text/ink] Work
       text 270:9403 [Label, color/text/ink] Resume
@@ -447,15 +452,11 @@ frame 270:9398 Studio / System 1440x8720 vertical gap=0 pad=0,0,0,0 color/surfac
           text 270:9599 [Label, color/text/on-ink-muted] Share
         frame 270:9600 Stages 976x28 horizontal gap=8 pad=0,0,0,0 
           frame 270:9601 Map the curriculum 189x28 horizontal gap=0 pad=0,0,0,0 #3a3a38
-            frame 270:9602 Icon / X 16x16 
           frame 270:9604 Build the library 189x28 horizontal gap=0 pad=0,0,0,0 color/accent/blue
             frame 270:9605 Icon / Check 16x16 
           frame 270:9607 Analyze coverage 189x28 horizontal gap=0 pad=0,0,0,0 #3a3a38
-            frame 270:9608 Icon / X 16x16 
           frame 270:9610 Peer review 189x28 horizontal gap=0 pad=0,0,0,0 #3a3a38
-            frame 270:9611 Icon / X 16x16 
           frame 270:9613 Share 189x28 horizontal gap=0 pad=0,0,0,0 #3a3a38
-            frame 270:9614 Icon / X 16x16 
         frame 270:9616 Zoom 976x45 
           vector 270:9617 Vector at 0,0 976x45 color/accent/blue
         frame 270:9618 Build the library 976x124 vertical gap=16 pad=24,24,24,24 color/accent/blue
