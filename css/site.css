@@ -36,6 +36,7 @@ img, svg { display: block; }
 img { max-width: 100%; height: auto; }
 a { color: inherit; }
 button { font: inherit; color: inherit; cursor: pointer; }
+[tabindex="-1"]:focus { outline: none; }
 :focus-visible { outline: 3px solid var(--color-accent-blue); outline-offset: 3px; }
 .on-ink :focus-visible { outline-color: var(--color-text-on-ink); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

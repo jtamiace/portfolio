@@ -71,6 +71,7 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - The hero animates on the site: the cursor drags the last two lines into place, then the blue word goes through the list once and stops on "impactful". Figma shows one still moment, with the alignment guide on. On the site the guide fades out. With reduced motion on, a calmer version plays instead: the lines fade in, and the word fades through the list once and stops on "impactful". Jess chose this split. Add `?motion=calm` or `?motion=full` to the address to see either one.
 - The hero fills the window up to its Figma height (860 at 1440 wide). On taller screens Kolibri shows below it, and on shorter ones the facts and the Work link move up to stay in view.
 - In the case studies, each feature's description stays fixed while its images scroll, until the next feature pushes it off (and the reverse on the way up). This is off below 900px wide or 660px tall. Figma shows it at the top of its section.
+- Links within a page ease to their target (`js/scroll.js`). With reduced motion on, the page fades out and back in there instead. The Work link at the bottom of the hero goes to the Kolibri statement, and the one in the nav goes to the projects.
 - Links that leave the site open in a new tab.
 - There are no phone frames in Figma.
 - The product images are exported from Figma as pictures. The process diagram in the Studio case study is built in HTML.
@@ -87,3 +88,4 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - 2026-12-22: Sync. "Work" link at the bottom of the hero (from Test area version A), hero height capped so Kolibri shows on large screens, Studio copy edits, and reading time removed from both case studies.
 - 2026-12-22: Sync. Choosing priorities copy edit in Studio.
 - 2026-12-22: Sync. Font audit: every text weight and size checked against Figma. macOS font smoothing set to match Figma, "Problem" labels set to Regular, status tags given their 5% letter spacing.
+- 2026-12-22: Sync. Links within a page ease to their target, and the hero Work link goes to the Kolibri statement. No Figma changes.
