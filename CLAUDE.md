@@ -85,3 +85,5 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - 2026-12-22: Sync. Learner count is 13M+ and Studio is 2019 to 2020 on every page. Links to styles, scripts and images are now stamped.
 - 2026-12-22: Sync. Feature descriptions in both case studies stay fixed while their images scroll. No Figma changes.
 - 2026-12-22: Sync. "Work" link at the bottom of the hero (from Test area version A), hero height capped so Kolibri shows on large screens, Studio copy edits, and reading time removed from both case studies.
+- 2026-12-22: Sync. Choosing priorities copy edit in Studio.
+- 2026-12-22: Sync. Font audit: every text weight and size checked against Figma. macOS font smoothing set to match Figma, "Problem" labels set to Regular, status tags given their 5% letter spacing.

@@ -27,7 +27,8 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+/* Without the smoothing lines, macOS draws text heavier than Figma does */
+html { -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 body { margin: 0; background: var(--color-surface-paper); color: var(--color-text-ink); font: 400 16px/1.5 "Schibsted Grotesk", system-ui, sans-serif; overflow-x: clip; }
 h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
@@ -122,7 +123,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .shipped { display: grid; gap: var(--space-16); margin-top: var(--space-32); }
 .shipped li { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-8); padding: var(--space-24); background: var(--color-surface-tile); }
 .shipped .caption { color: var(--color-text-soft); }
-.tag { flex: none; padding: 5px 12px; border-radius: 40px; font-size: 12px; line-height: 16px; font-weight: 600; text-transform: uppercase; color: #1c3a4c; background: #90f4aa; }
+.tag { flex: none; padding: 5px 12px; border-radius: 40px; font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #1c3a4c; background: #90f4aa; }
 .tag.dev { background: #fde9c8; }
 .feature .text > .body { margin-top: var(--space-16); }
 .passed { margin-top: var(--space-16); color: var(--color-text-muted); }
