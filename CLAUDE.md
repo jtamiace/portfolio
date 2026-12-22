@@ -89,3 +89,4 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - 2026-12-22: Sync. Choosing priorities copy edit in Studio.
 - 2026-12-22: Sync. Font audit: every text weight and size checked against Figma. macOS font smoothing set to match Figma, "Problem" labels set to Regular, status tags given their 5% letter spacing.
 - 2026-12-22: Sync. Links within a page ease to their target, and the hero Work link goes to the Kolibri statement. No Figma changes.
+- 2026-12-22: Sync. The hero word starts changing in half the time after the headline lands (about 1.7s, was 3.5s). The pace between words is the same. No Figma changes.

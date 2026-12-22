@@ -12,7 +12,8 @@
   const IN = 650, NEAR = 1950, SNAP = 2520, DROP = 2950, OUT = 3250, END = 4200;
   /* The word: hold, highlight, type over it, repeat. KEY is per letter. */
   const WORDS = ['impactful', 'reliable', 'nuanced', 'scalable', 'coherent', 'grounded', 'robust'];
-  const HOLD = 1800, SWEEP = 200, STAY = 300, KEY = 42, CARET = 450;
+  /* FIRST is the shorter hold before the first change, once the cursor has left. */
+  const FIRST = 60, HOLD = 1800, SWEEP = 200, STAY = 300, KEY = 42, CARET = 450;
 
   const phone = matchMedia('(max-width: 700px)'); /* same breakpoint as hero.css */
   const asked = new URLSearchParams(location.search).get('motion');
@@ -22,7 +23,7 @@
   const outQ = k => 1 - (1 - k) ** 3;
   const io = k => k < .5 ? 4 * k * k * k : 1 - ((-2 * k + 2) ** 3) / 2;
 
-  let t = 0, last = 0, m, at = 0, c = CARET, onScreen = true;
+  let t = 0, last = 0, m, at = 0, c = HOLD - FIRST, onScreen = true;
 
   /* Where everything rests, measured from the real layout */
   function measure() {
@@ -89,13 +90,14 @@
     requestAnimationFrame(tick);
   }
 
-  /* Calmer version, in ms: a pause, a fade in, then hold and fade for each word */
+  /* Calmer version, in ms: a pause, a fade in, then hold and fade for each word.
+     The first hold is half as long. */
   const WAIT = 400, FADE_IN = 900, REST = 2000, FADE = 350;
   function calmTick(now) {
     if (onScreen) c += Math.min(50, Math.max(0, now - last));
     last = now;
     mv.style.opacity = cl(WAIT, WAIT + FADE_IN, c);
-    const v = c - WAIT - FADE_IN, turn = REST + FADE * 2, i = Math.floor(v / turn);
+    const v = c - WAIT - FADE_IN + REST / 2, turn = REST + FADE * 2, i = Math.floor(v / turn);
     if (i >= WORDS.length) { $('ln').style.opacity = 1; tx.textContent = WORDS[0]; return; }
     if (v >= 0) {
       const k = v % turn, out = cl(REST, REST + FADE, k), back = cl(REST + FADE, turn, k);
