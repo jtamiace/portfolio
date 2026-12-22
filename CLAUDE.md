@@ -74,7 +74,7 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - In the case studies, each feature's description stays fixed while its images scroll, until the next feature pushes it off (and the reverse on the way up). This is off below 900px wide or 660px tall. Figma shows it at the top of its section.
 - Links within a page ease to their target (`js/scroll.js`). With reduced motion on, the page fades out and back in there instead. The Work link at the bottom of the hero goes to the Kolibri statement, and the one in the nav goes to the projects.
 - Links that leave the site open in a new tab.
-- There are no phone frames in Figma.
+- There are no phone frames in Figma. Below 900px wide, the Kolibri logo sits above its statement instead of beside it.
 - The product images are exported from Figma as pictures. The process diagram in the Studio case study is built in HTML.
 
 ## Sync log
@@ -92,3 +92,4 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - 2026-12-22: Sync. Links within a page ease to their target, and the hero Work link goes to the Kolibri statement. No Figma changes.
 - 2026-12-22: Sync. The hero word starts changing in half the time after the headline lands (about 1.7s, was 3.5s). The pace between words is the same. No Figma changes.
 - 2026-12-22: Sync. Logo (2F from Test area) in every nav: alone on Home, with the name on case studies. X marks removed from the Studio process diagram.
+- 2026-12-22: Sync. Logo is 28px wide. Kolibri section on Home replaced with the version from Test area ("Home with logo 6A"): large logo beside the statement.

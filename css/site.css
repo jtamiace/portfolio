@@ -65,7 +65,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .nav a:hover, .links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .nav .name { display: flex; align-items: center; gap: var(--space-12); white-space: nowrap; }
 .nav > .logo, .nav > .name { margin-right: auto; }
-.logo { flex: none; width: 35.67px; height: 32px; margin-block: -4px; } /* taller than the text without making the nav taller */
+.logo { flex: none; width: 28px; height: 25.12px; margin-block: -1px; } /* the margin keeps the nav the same height as its text */
 .footer { background: var(--color-surface-ink); padding-block: var(--space-48); }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-12) var(--space-32); font-size: 14px; color: var(--color-text-on-ink-muted); }
 .links { display: flex; gap: var(--space-24); }
@@ -74,9 +74,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .button:hover { background: var(--color-accent-blue); }
 
 /* Home */
-.proof { padding-block: clamp(72px, 10.6vw, 153px); }
-.proof img { width: 171px; }
-.proof .heading-1 { max-width: 852px; margin-block: var(--space-48) clamp(48px, 6.7vw, 96px); }
+.proof { padding-block: clamp(72px, 17.08vw, 246px) clamp(72px, 13.75vw, 198px); }
+.statement { display: grid; gap: var(--space-48); margin-bottom: clamp(48px, 6.7vw, 96px); }
+.statement img { order: -1; width: 171px; }
 .thirds { display: grid; gap: var(--space-32); }
 .thirds > * > * + * { margin-top: var(--space-8); }
 .work { display: grid; gap: var(--project); padding-block: var(--section) var(--project); }
@@ -153,7 +153,6 @@ figcaption { margin-top: var(--space-8); }
 @media (max-width: 400px) {
   .nav.wrap { gap: 14px; }
   .nav .name { gap: var(--space-8); }
-  .nav .name .logo { width: 31.21px; height: 28px; margin-block: -2px; }
 }
 @media (min-width: 640px) {
   .glance { grid-template-columns: 1fr 1fr; }
@@ -162,6 +161,8 @@ figcaption { margin-top: var(--space-8); }
 }
 @media (min-width: 900px) {
   .thirds:not(.two) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .statement { grid-template-columns: minmax(0, 852fr) minmax(0, 391fr); gap: 40px; max-width: 1283px; }
+  .statement img { order: 0; width: 100%; }
   .split { grid-template-columns: 416fr 864fr; }
   .title-block { grid-template-columns: 864fr 416fr; }
   .glance { grid-template-columns: repeat(4, minmax(0, 1fr)); }

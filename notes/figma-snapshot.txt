@@ -60,21 +60,21 @@ frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/
     frame 286:2216 Work link 64x24 horizontal gap=8 pad=0,0,0,0 
       text 286:2217 [Label, color/text/ink] Work
       frame 286:2218 Icon/arrow-down 16x16 
-    instance 299:3534 Logo: 
-  frame 270:6826 Kolibri proof 1440x900 vertical gap=0 pad=0,64,0,64 
-    frame 270:6827 Kolibri logo 171x89 
-    frame 270:6880 Statement 1312x444 vertical gap=0 pad=48,0,96,0 
-      text 270:6881 [Heading 1, color/text/ink] I’ve led the 0-1 design of Kolibri, an award-winning Edtech product suite that has impacted 13M+ learners across 220+ countries and territories.
-    frame 270:6882 Recognition 1312x60 horizontal gap=32 pad=0,0,0,0 
-      frame 270:6883 Tools Competition 416x60 vertical gap=8 pad=0,0,0,0 
-        text 270:6884 [Heading 4, color/text/ink] Tools Competition
-        text 270:6885 [Small, color/text/muted] Winner 2021, 2024, 2025
-      frame 270:6886 Global EdTech Prize 416x60 vertical gap=8 pad=0,0,0,0 
-        text 270:6887 [Heading 4, color/text/ink] Global EdTech Prize
-        text 270:6888 [Small, color/text/muted] Top 10 finalist, 2025
-      frame 270:6889 Google.org 416x60 vertical gap=8 pad=0,0,0,0 
-        text 270:6890 [Heading 4, color/text/ink] Google.org
-        text 270:6891 [Small, color/text/muted] $5M grant, 2017
+    instance 299:3534 Logo at 64,23 28x25: 
+  frame 301:3562 Kolibri proof 1440x900 vertical gap=0 pad=0,64,0,64 
+    frame 301:3563 Statement 1312x444 horizontal gap=40 pad=48,0,96,0 
+      text 301:3564 [Heading 1, color/text/ink] I’ve led the 0-1 design of Kolibri, an award-winning Edtech product suite that has impacted 13M+ learners across 220+ countries and territories.
+      instance 301:3565 1 at 892,48 391x204: 
+    frame 301:3566 Recognition 1312x60 horizontal gap=32 pad=0,0,0,0 
+      frame 301:3567 Tools Competition 416x60 vertical gap=8 pad=0,0,0,0 
+        text 301:3568 [Heading 4, color/text/ink] Tools Competition
+        text 301:3569 [Small, color/text/muted] Winner 2021, 2024, 2025
+      frame 301:3570 Global EdTech Prize 416x60 vertical gap=8 pad=0,0,0,0 
+        text 301:3571 [Heading 4, color/text/ink] Global EdTech Prize
+        text 301:3572 [Small, color/text/muted] Top 10 finalist, 2025
+      frame 301:3573 Google.org 416x60 vertical gap=8 pad=0,0,0,0 
+        text 301:3574 [Heading 4, color/text/ink] Google.org
+        text 301:3575 [Small, color/text/muted] $5M grant, 2017
   frame 270:6892 Work 1440x2288 vertical gap=192 pad=96,64,192,64 
     frame 270:6893 Project / Global libraries 1312x904 vertical gap=48 pad=0,0,0,0 
       image 270:6894 Image 1312x620 layers=469
@@ -118,7 +118,7 @@ frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/
         frame 270:7318 Current stack 416x104 vertical gap=8 pad=0,0,0,0 
           text 270:7319 [Label, color/text/ink] Current stack
           text 270:7320 [Small, color/text/soft] Figma / Claude / UserTesting.com
-      instance 270:7321 Button / Solid ink: View resume
+      instance 270:7321 Button / Solid ink at 0,520 165x48: View resume
   frame 270:7322 Writing 1440x484 horizontal gap=0 pad=0,64,192,64 
     text 270:7323 [Heading 3, color/text/ink] Writing
     frame 270:7324 Articles 864x292 vertical gap=0 pad=0,0,0,0 
@@ -142,7 +142,7 @@ frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/
           frame 270:7337 Icon/arrow-up-right 16x16 
       rectangle 270:7346 Rule at 0,219 864x1 color/line/rule
       frame 270:7347 Frame 2290 168x72 vertical gap=8 pad=24,0,0,0 
-        instance 270:7348 Button / Solid ink: All blog posts
+        instance 270:7348 Button / Solid ink at 0,24 168x48: All blog posts
   frame 270:7349 Footer 1440x117 vertical gap=96 pad=48,64,48,64 color/surface/ink
     frame 270:7350 Frame 1312x21 horizontal gap=0 pad=0,0,0,0 
       text 270:7351 [Caption, color/text/on-ink-muted] © 2026 - Jessica Aceret
@@ -154,8 +154,8 @@ frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/
 # Content creation / System
 frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:7357 Nav 1440x72 horizontal gap=0 pad=24,64,24,64 
-    frame 299:3536 Name and mark 160x32 horizontal gap=12 pad=0,0,0,0 
-      instance 299:3537 Logo: 
+    frame 299:3536 Name and mark 152x25 horizontal gap=12 pad=0,0,0,0 
+      instance 299:3537 Logo at 0,0 28x25: 
       text 270:7358 [Label, color/text/ink] Jessica Aceret
     frame 270:7359 Frame 133x24 horizontal gap=32 pad=0,0,0,0 
       text 270:7360 [Label, color/text/ink] Work
@@ -259,37 +259,37 @@ frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 c
           frame 270:7818 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0 
             text 270:7819 [Label, color/text/ink] Rich text editor
             text 270:7820 [Caption, color/text/soft] Designed by me
-          instance 270:7821 tag: 🚀 Launched
+          instance 270:7821 tag at 259,0 109x26: 🚀 Launched
       frame 270:7822 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
         frame 270:7823 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
           frame 270:7824 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0 
             text 270:7825 [Label, color/text/ink] Multimedia article renderer
             text 270:7826 [Caption, color/text/soft] Designed by me
-          instance 270:7827 tag: 🚀 Launched
+          instance 270:7827 tag at 259,0 109x26: 🚀 Launched
       frame 270:7828 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
         frame 270:7829 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
           frame 270:7830 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0 
             text 270:7831 [Label, color/text/ink] Courses
             text 270:7832 [Caption, color/text/soft] Designed by a colleague
-          instance 270:7833 tag: 🚀 Launched
+          instance 270:7833 tag at 259,0 109x26: 🚀 Launched
       frame 270:7834 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
         frame 270:7835 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
           frame 270:7836 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0 
             text 270:7837 [Label, color/text/ink] Interactive question editor
             text 270:7838 [Caption, color/text/soft] Designed by a colleague
-          instance 270:7839 tag: 🚀 Launched
+          instance 270:7839 tag at 259,0 109x26: 🚀 Launched
       frame 270:7840 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
         frame 270:7841 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
           frame 270:7842 Frame 2286 215x49 vertical gap=4 pad=0,0,0,0 
             text 270:7843 [Label, color/text/ink] Custom file upload
             text 270:7844 [Caption, color/text/soft] Designed by me
-          instance 270:7845 tag: 👩🏻‍💻 in development
+          instance 270:7845 tag at 219,0 149x26: 👩🏻‍💻 in development
       frame 270:7846 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
         frame 270:7847 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
           frame 270:7848 Frame 2286 215x49 vertical gap=4 pad=0,0,0,0 
             text 270:7849 [Label, color/text/ink] Free response questions
             text 270:7850 [Caption, color/text/soft] Designed by me
-          instance 270:7851 tag: 👩🏻‍💻 in development
+          instance 270:7851 tag at 219,0 149x26: 👩🏻‍💻 in development
   frame 270:7852 Decision 04 1440x2103 horizontal gap=32 pad=96,64,0,64 
     frame 270:7853 Frame 304x370 vertical gap=16 pad=24,0,0,0 
       text 270:7854 [Heading 1, color/text/ink] Rich text editor
@@ -375,8 +375,8 @@ frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 c
 # Studio / System
 frame 270:9398 Studio / System 1440x8720 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:9399 Nav 1440x72 horizontal gap=0 pad=24,64,24,64 
-    frame 299:3539 Name and mark 160x32 horizontal gap=12 pad=0,0,0,0 
-      instance 299:3540 Logo: 
+    frame 299:3539 Name and mark 152x25 horizontal gap=12 pad=0,0,0,0 
+      instance 299:3540 Logo at 0,0 28x25: 
       text 270:9400 [Label, color/text/ink] Jessica Aceret
     frame 270:9401 Frame 133x24 horizontal gap=32 pad=0,0,0,0 
       text 270:9402 [Label, color/text/ink] Work
