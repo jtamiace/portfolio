@@ -5,7 +5,7 @@ How this site stays in step with its Figma file. Read this before changing anyth
 ## Where things are
 
 - Live site: https://jtamiace.github.io/portfolio/ (GitHub Pages, from the root of `main`, no build step)
-- Staging: https://jtamiace.github.io/portfolio/staging/ (the `staging/` folder. A 404 means nothing is waiting for review.)
+- Staging: https://jtamiace.github.io/portfolio/staging/ (the `staging/` folder. It only exists after "stage", so a 404 means nothing is staged.)
 - Figma file key: `n4NqTxbBjNxY8A9xIatiZz`
 
 | Final frame (page "Final") | Node | Page on the site |
@@ -21,30 +21,44 @@ How this site stays in step with its Figma file. Read this before changing anyth
 
 1. The final frames decide layout, copy, color and images. The code decides animation, links, alt text and how pages adapt to phones.
 2. A hidden layer in Figma is not on the site. Don't publish it, and don't delete it.
-3. Nothing in Test area reaches the site. When Jess picks an idea, move it into the final frame first, then update the site.
-4. Don't edit the final frames unless Jess asks.
-5. Every push to `main` goes live, so changes to the site go to staging first. Only publish when Jess says "publish".
-6. Publishing always empties staging. Whatever was in it is deleted in the same commit.
-7. Staging is public. If Jess wants something kept private, send her a zip instead.
+3. Test area is for exploring. Nothing in it reaches the live site unless Jess stages it and publishes, or asks for it to go into a final frame.
+4. Don't edit the final frames unless Jess asks, or a publish calls for it (see "stage").
+5. Every push to `main` that touches the live files goes live. Only do that on "sync" or "publish".
+6. Staging is public. If Jess wants something kept private, send her a zip instead.
 
-## Staging
+## Commands
+
+### "sync": final frames to the live site, right away
+
+No staging and no approval step.
+
+1. Read the final frames and compare them with `notes/figma-snapshot.txt`, which records Figma at the last sync. Also run `git log` for changes made to the code since then.
+2. Save a named version in Figma.
+3. Update the live files. Re-export only the images that changed (WebP, at 1x and `-2x`).
+4. Check the pages at 1440, 820 and 390 wide.
+5. Update the snapshot and the log below in the same commit, and push.
+6. Check the live site, then tell Jess what changed. Point out detached styles and colors that aren't variables.
+
+If something looks like a mistake (placeholder text, a missing section, a broken layout), publish the rest, leave that part as it was on the site, and ask.
+
+If `staging/` exists, make the same changes there too and set `staging/.base` to the new commit, so a later publish doesn't undo them.
+
+### "stage": try something before it goes live
+
+Use it for changes in the final frames, an idea from Test area, or anything Jess describes. If she asks for a site change without saying "sync" or "stage", stage it.
 
 1. `python3 tools/staging.py start` copies the live site into `staging/`, with a "Staging" label and `noindex` on every page. If `staging/` already exists, keep working in it.
-2. Make the changes inside `staging/`, not in the live files. After adding a new page, run `python3 tools/staging.py label`. Commit, push, check that the staging link shows them, and send Jess the link with a list of what changed.
-3. When she says "publish", run `python3 tools/staging.py publish`. It copies staging over the live site, removes the label, and deletes `staging/`. Commit and push that as one commit, then check the live site.
-4. If she drops the idea, run `python3 tools/staging.py discard`, commit and push.
+2. Make the changes inside `staging/`, not in the live files. After adding a new page, run `python3 tools/staging.py label`.
+3. Commit, push, check that the staging link shows them, and send Jess the link with a list of what changed.
+
+Then she says one of these:
+
+- **"publish"**: run `python3 tools/staging.py publish`. It copies staging over the live site, removes the label and deletes `staging/`. If the change isn't in the final frames yet, save a named version in Figma and update them to match. Update the snapshot and the log, push it all as one commit, and check the live site.
+- **"discard"**: run `python3 tools/staging.py discard`, commit and push. The live site and the final frames stay as they are.
 
 Publishing stops if the live files changed after staging was made, so nothing gets overwritten.
 
-## Syncing
-
-When Jess says "sync":
-
-1. Read the final frames and compare them with `notes/figma-snapshot.txt`, which records Figma at the last sync. Also run `git log` for changes made to the code since then.
-2. List what changed. Point out detached styles, colors that aren't variables, and anything that looks accidental.
-3. After her OK, save a named version in Figma, update the code in staging, and re-export only the images that changed (WebP, at 1x and `-2x`).
-4. Check the pages at 1440, 820 and 390 wide.
-5. Push to staging and send her the link. When she says "publish", update `notes/figma-snapshot.txt` and the log below in the same commit.
+## Snapshot
 
 The snapshot lists each visible layer with its Figma ID, style, color, size and text. Changes inside a product image only show up there as a new layer count or size, so also compare image renders.
 
