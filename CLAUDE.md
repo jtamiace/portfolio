@@ -69,6 +69,7 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 ## Known differences
 
 - The hero animates on the site: the cursor drags the last two lines into place, then the blue word goes through the list once and stops on "impactful". Figma shows one still moment, with the alignment guide on. On the site the guide fades out. With reduced motion on, a calmer version plays instead: the lines fade in, and the word fades through the list once and stops on "impactful". Jess chose this split. Add `?motion=calm` or `?motion=full` to the address to see either one.
+- The hero fills the window up to its Figma height (860 at 1440 wide). On taller screens Kolibri shows below it, and on shorter ones the facts and the Work link move up to stay in view.
 - In the case studies, each feature's description stays fixed while its images scroll, until the next feature pushes it off (and the reverse on the way up). This is off below 900px wide or 660px tall. Figma shows it at the top of its section.
 - Links that leave the site open in a new tab.
 - There are no phone frames in Figma.
@@ -83,3 +84,4 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - 2026-12-22: Sync. All three articles now show in Writing, with years, most recent first. External links open in a new tab.
 - 2026-12-22: Sync. Learner count is 13M+ and Studio is 2019 to 2020 on every page. Links to styles, scripts and images are now stamped.
 - 2026-12-22: Sync. Feature descriptions in both case studies stay fixed while their images scroll. No Figma changes.
+- 2026-12-22: Sync. "Work" link at the bottom of the hero (from Test area version A), hero height capped so Kolibri shows on large screens, Studio copy edits, and reading time removed from both case studies.
