@@ -4,12 +4,16 @@ Jessica Aceret's portfolio. Plain HTML, CSS and JavaScript, served by GitHub Pag
 
 | Path | Page | Figma frame |
 | --- | --- | --- |
-| `index.html` | Home | Home / Version 1: filmstrip |
-| `work/global-libraries/` | Shaping global libraries for local classrooms | Content creation |
-| `work/kolibri-studio/` | Streamlining curriculum management tools | Studio TEST v3 |
+| `index.html` | Home | Home / System |
+| `work/global-libraries/` | Shaping global libraries for local classrooms | Content creation / System |
+| `work/kolibri-studio/` | Streamlining curriculum management tools | Studio / System |
 
-Shared styles are in `css/site.css`, animation scripts go in `js/`, exported images go in `images/`.
+- `css/site.css` has the design tokens and text styles. Names match the "Design system" page in Figma.
+- `css/hero.css` and `js/hero.js` are the home page hero. The cycling words and the timing are at the top of `hero.js`.
+- Each image has a normal and a `-2x` version.
 
 Preview locally with `python3 -m http.server`, then open http://localhost:8000.
 
-Every page has a `noindex` tag. Remove it at launch.
+## Before launch
+
+- Remove the `noindex` tag from all three pages.
