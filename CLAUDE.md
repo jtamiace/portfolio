@@ -64,10 +64,11 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 
 ## Known differences
 
-- The hero animates on the site: the cursor drags the last two lines into place, then the blue word cycles. Figma shows one still moment, with the alignment guide on. On the site the guide fades out.
+- The hero animates on the site: the cursor drags the last two lines into place, then the blue word cycles. Figma shows one still moment, with the alignment guide on. On the site the guide fades out. It plays for everyone, including people with reduced motion on. That's Jess's decision.
 - There are no phone frames in Figma.
 - The product images are exported from Figma as pictures. The process diagram in the Studio case study is built in HTML.
 
 ## Sync log
 
 - 2026-12-21: First sync point. Filler hidden in Home / System, and column lines added to its hero to match the site.
+- 2026-12-21: No Figma changes. Hero animation now plays for everyone.

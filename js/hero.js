@@ -11,7 +11,6 @@
   const HOLD = 1800, SWEEP = 200, STAY = 300, KEY = 42, CARET = 450;
 
   const phone = matchMedia('(max-width: 700px)'); /* same breakpoint as hero.css */
-  const still = matchMedia('(prefers-reduced-motion: reduce)');
   const cl = (a, b, v) => Math.max(0, Math.min(1, (v - a) / (b - a)));
   const mix = (a, b, k) => a + (b - a) * k;
   const outQ = k => 1 - (1 - k) ** 3;
@@ -87,8 +86,9 @@
   function start() {
     measure();
     hero.classList.add('ready');
-    if (still.matches) { seek(END); }        /* reduced motion: finished layout, no cycling */
-    else { seek(0); requestAnimationFrame(now => { last = now; tick(now); }); }
+    /* Plays for everyone, including people with reduced motion on (Jess's call, 2026-12-21) */
+    seek(0);
+    requestAnimationFrame(now => { last = now; tick(now); });
     const watch = new ResizeObserver(refit);
     [hero, mv, $('fact')].forEach(e => watch.observe(e));
     new IntersectionObserver(e => { onScreen = e[e.length - 1].isIntersecting; }).observe(hero);
