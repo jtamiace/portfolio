@@ -15,7 +15,7 @@ How this site stays in step with its Figma file. Read this before changing anyth
 | Studio / System | `270:9398` | `work/kolibri-studio/index.html` |
 
 - "Test area" is a section on the same page. New ideas and explorations go there.
-- The logo is the "Logo" component on the Design system page, with the two favicons beside it. On the site it's an inline SVG in each nav. The symbol sits 1px up and left of center on purpose.
+- The logo is the "Logo" component on the Design system page, with the two favicons beside it. On the site it's an inline SVG in each nav.
 - Favicon: `images/favicon.svg` switches colors with the browser's light or dark mode. `favicon.png` and `apple-touch-icon.png` are for browsers that can't use it.
 - "Design system" is its own page. Its styles and variables have the same names as the tokens in `css/site.css`.
 
@@ -95,3 +95,4 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - 2026-12-22: Sync. Logo (2F from Test area) in every nav: alone on Home, with the name on case studies. X marks removed from the Studio process diagram.
 - 2026-12-22: Sync. Logo is 28px wide. Kolibri section on Home replaced with the version from Test area ("Home with logo 6A"): large logo beside the statement.
 - 2026-12-22: Sync. Logo is now the circle version (Jess's adjusted "Case study, Lighter circle logo"), 34px, without the name on case studies. Favicons added for light and dark mode.
+- 2026-12-22: Sync. Logo and favicons are now the lowercase "ja" in a rounded square (Jess's adjusted "logo 10 in a square"), 30px with 5px corners.

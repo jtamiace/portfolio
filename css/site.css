@@ -64,7 +64,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .nav a, .links a { text-decoration: none; }
 .nav a:hover, .links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .nav > .logo, .nav > .home { margin-right: auto; }
-.logo { flex: none; width: 34px; height: 34px; margin-block: -5px; } /* the margin keeps the nav the same height as its text */
+.logo { flex: none; width: 30px; height: 30px; margin-block: -3px; } /* the margin keeps the nav the same height as its text */
 .footer { background: var(--color-surface-ink); padding-block: var(--space-48); }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-12) var(--space-32); font-size: 14px; color: var(--color-text-on-ink-muted); }
 .links { display: flex; gap: var(--space-24); }
