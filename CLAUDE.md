@@ -28,6 +28,8 @@ How this site stays in step with its Figma file. Read this before changing anyth
 
 ## Commands
 
+If Jess asks for a site change without saying "sync" or "stage", ask which one before doing any work. One short question is enough.
+
 ### "sync": final frames to the live site, right away
 
 No staging and no approval step.
@@ -45,7 +47,7 @@ If `staging/` exists, make the same changes there too and set `staging/.base` to
 
 ### "stage": try something before it goes live
 
-Use it for changes in the final frames, an idea from Test area, or anything Jess describes. If she asks for a site change without saying "sync" or "stage", stage it.
+Use it for changes in the final frames, an idea from Test area, or anything Jess describes.
 
 1. `python3 tools/staging.py start` copies the live site into `staging/`, with a "Staging" label and `noindex` on every page. If `staging/` already exists, keep working in it.
 2. Make the changes inside `staging/`, not in the live files. After adding a new page, run `python3 tools/staging.py label`.
