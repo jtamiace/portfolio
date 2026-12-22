@@ -64,7 +64,7 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 
 ## Known differences
 
-- The hero animates on the site: the cursor drags the last two lines into place, then the blue word cycles. Figma shows one still moment, with the alignment guide on. On the site the guide fades out. With reduced motion on, a calmer version plays instead: the lines fade in, and the word fades through the list once and stops on "impactful". Jess chose this split. Add `?motion=calm` or `?motion=full` to the address to see either one.
+- The hero animates on the site: the cursor drags the last two lines into place, then the blue word goes through the list once and stops on "impactful". Figma shows one still moment, with the alignment guide on. On the site the guide fades out. With reduced motion on, a calmer version plays instead: the lines fade in, and the word fades through the list once and stops on "impactful". Jess chose this split. Add `?motion=calm` or `?motion=full` to the address to see either one.
 - There are no phone frames in Figma.
 - The product images are exported from Figma as pictures. The process diagram in the Studio case study is built in HTML.
 
@@ -73,3 +73,4 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - 2026-12-21: First sync point. Filler hidden in Home / System, and column lines added to its hero to match the site.
 - 2026-12-21: No Figma changes. Hero animation now plays for everyone.
 - 2026-12-21: Published from staging. Calmer hero for people with reduced motion on, full animation for everyone else. No Figma changes.
+- 2026-12-21: Published from staging. The hero word stops on the second "impactful" instead of looping. No Figma changes.

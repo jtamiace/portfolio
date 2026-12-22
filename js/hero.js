@@ -1,5 +1,6 @@
 /* Home page hero: a cursor drags the last two headline lines into place,
-   the alignment guide lights up, then the blue word cycles.
+   the alignment guide lights up, then the blue word goes through
+   the list once and stops where it began.
    With reduced motion on, a calmer version plays: the lines fade in, and the word
    fades through the list once and stops where it began.
    Add ?motion=calm or ?motion=full to the address to see either one. */
@@ -68,20 +69,23 @@
     wb.style.setProperty('--caret', caret);
   }
 
+  /* Returns true once the list is back at the first word and the caret is gone */
+  let looped = false;
   function cycle(d) {
     c += d;
+    if (looped) { paint(WORDS[0], 0, c < CARET ? 1 : 0); return c >= CARET; }
     const next = (at + 1) % WORDS.length, w = WORDS[next];
     const n = 1 + Math.floor((c - HOLD - SWEEP - STAY) / KEY);
     if (c < HOLD + SWEEP + STAY) paint(WORDS[at], cl(HOLD, HOLD + SWEEP, c), c < CARET ? 1 : 0);
     else if (n < w.length) paint(w.slice(0, n), 0, 1);
-    else { at = next; c = 0; paint(w, 0, 1); }
+    else { at = next; c = 0; looped = at === 0; paint(w, 0, 1); }
   }
 
   function tick(now) {
     const d = Math.min(50, Math.max(0, now - last));
     last = now;
     if (t < END) seek(t + d);
-    else if (onScreen) cycle(d);
+    else if (onScreen && cycle(d)) return;
     requestAnimationFrame(tick);
   }
 
