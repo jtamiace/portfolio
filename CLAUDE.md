@@ -30,7 +30,7 @@ How this site stays in step with its Figma file. Read this before changing anyth
 ## Staging
 
 1. `python3 tools/staging.py start` copies the live site into `staging/`, with a "Staging" label and `noindex` on every page. If `staging/` already exists, keep working in it.
-2. Make the changes inside `staging/`, not in the live files. Commit, push, check that the staging link shows them, and send Jess the link with a list of what changed.
+2. Make the changes inside `staging/`, not in the live files. After adding a new page, run `python3 tools/staging.py label`. Commit, push, check that the staging link shows them, and send Jess the link with a list of what changed.
 3. When she says "publish", run `python3 tools/staging.py publish`. It copies staging over the live site, removes the label, and deletes `staging/`. Commit and push that as one commit, then check the live site.
 4. If she drops the idea, run `python3 tools/staging.py discard`, commit and push.
 

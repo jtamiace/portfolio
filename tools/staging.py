@@ -2,6 +2,7 @@
 """Staging for the portfolio. Run from anywhere in the repo.
 
   python3 tools/staging.py start     Copy the live site into staging/ and label it
+  python3 tools/staging.py label     Label any pages added to staging since then
   python3 tools/staging.py publish   Copy staging/ over the live site, then delete staging/
   python3 tools/staging.py discard   Delete staging/ without publishing
 
@@ -78,7 +79,7 @@ def discard():
         shutil.rmtree(STAGING)
 
 
-commands = {"start": start, "publish": publish, "discard": discard}
+commands = {"start": start, "label": label, "publish": publish, "discard": discard}
 if len(sys.argv) != 2 or sys.argv[1] not in commands:
     sys.exit(__doc__)
 commands[sys.argv[1]]()
