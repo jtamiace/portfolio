@@ -370,7 +370,7 @@ frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 c
         text 270:9397 [Caption, color/text/on-ink-muted] Resume
 
 # Studio / System
-frame 270:9398 Studio / System 1440x8750 vertical gap=0 pad=0,0,0,0 color/surface/paper
+frame 270:9398 Studio / System 1440x8720 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:9399 Nav 1440x72 horizontal gap=0 pad=24,64,24,64 
     text 270:9400 [Label, color/text/ink] Jessica Aceret
     frame 270:9401 Frame 133x24 horizontal gap=32 pad=0,0,0,0 
@@ -430,13 +430,13 @@ frame 270:9398 Studio / System 1440x8750 vertical gap=0 pad=0,0,0,0 color/surfac
             text 270:9582 [Heading 4, color/text/ink] Two left empty folders as reminders of what was missing.
           frame 270:9583 Frame 304x160 vertical gap=12 pad=24,24,24,24 color/surface/tile
             text 270:9584 [Heading 4, color/text/ink] One spent up to 10 hours a day moving and relabeling content.
-  frame 270:9585 Focus 1440x748 vertical gap=48 pad=96,64,96,64 color/surface/ink
-    frame 270:9586 Frame 1312x153 horizontal gap=32 pad=0,0,0,0 
+  frame 270:9585 Focus 1440x718 vertical gap=48 pad=96,64,96,64 color/surface/ink
+    frame 270:9586 Frame 1312x123 horizontal gap=32 pad=0,0,0,0 
       frame 270:9587 Frame 304x28 vertical gap=0 pad=0,0,0,0 
         text 270:9588 [Heading 4, color/text/on-ink] Choosing priorities
-      frame 270:9589 Frame 976x153 vertical gap=16 pad=0,0,0,0 
+      frame 270:9589 Frame 976x123 vertical gap=16 pad=0,0,0,0 
         text 270:9590 [mixed, #fbfaf7] **The solution didn’t need to do ****everything**
-        text 270:9591 [Body, color/text/on-ink] The process of building a library spanned many tasks, tools, and roles. Curators already had reliable tools for tasks like video/audio editing and curriculum mapping. I mapped the whole process to help us decide where Studio could provide the most value under tight constraints.
+        text 270:9591 [Body, color/text/on-ink] The process of building a library spanned many tasks, tools, and roles. I mapped the end-to-end library-building process to pinpoint where Studio could add the most value alongside curators' existing tools.
     frame 270:9592 Process figure 1312x229 horizontal gap=0 pad=0,0,0,336 
       frame 270:9593 Figure: zoom in 976x229 vertical gap=0 pad=0,0,0,0 
         frame 270:9594 Labels 976x32 horizontal gap=8 pad=0,0,8,0 
