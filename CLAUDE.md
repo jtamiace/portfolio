@@ -28,6 +28,8 @@ How this site stays in step with its Figma file. Read this before changing anyth
 
 ## Commands
 
+Run `python3 tools/stamp.py` before every push that changes a page, stylesheet, script or image. Without it, browsers can show a new page with an old saved stylesheet.
+
 If Jess asks for a site change without saying "sync" or "stage", ask which one before doing any work. One short question is enough.
 
 ### "sync": final frames to the live site, right away
@@ -37,7 +39,7 @@ No staging and no approval step.
 1. Read the final frames and compare them with `notes/figma-snapshot.txt`, which records Figma at the last sync. Also run `git log` for changes made to the code since then.
 2. Save a named version in Figma.
 3. Update the live files. Re-export only the images that changed (WebP, at 1x and `-2x`).
-4. Check the pages at 1440, 820 and 390 wide.
+4. Run `python3 tools/stamp.py`, then check the pages at 1440, 820 and 390 wide.
 5. Update the snapshot and the log below in the same commit, and push.
 6. Check the live site, then tell Jess what changed. Point out detached styles and colors that aren't variables.
 
@@ -51,7 +53,7 @@ Use it for changes in the final frames, an idea from Test area, or anything Jess
 
 1. `python3 tools/staging.py start` copies the live site into `staging/`, with a "Staging" label and `noindex` on every page. If `staging/` already exists, keep working in it.
 2. Make the changes inside `staging/`, not in the live files. After adding a new page, run `python3 tools/staging.py label`.
-3. Commit, push, check that the staging link shows them, and send Jess the link with a list of what changed.
+3. Run `python3 tools/stamp.py`, commit, push, check that the staging link shows them, and send Jess the link with a list of what changed.
 
 Then she says one of these:
 
@@ -78,3 +80,4 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - 2026-12-21: Published from staging. Calmer hero for people with reduced motion on, full animation for everyone else. No Figma changes.
 - 2026-12-21: Published from staging. The hero word stops on the second "impactful" instead of looping. No Figma changes.
 - 2026-12-22: Sync. All three articles now show in Writing, with years, most recent first. External links open in a new tab.
+- 2026-12-22: Sync. Learner count is 13M+ and Studio is 2019 to 2020 on every page. Links to styles, scripts and images are now stamped.

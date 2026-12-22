@@ -100,7 +100,7 @@ frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/
           text 270:7288 [Label, color/text/ink] Impact
           text 270:7289 [Small, color/text/soft] Studio moved onto Kolibri’s stack and design system with a workspace built for large channels. The research guided onboarding and a 2021 usability project.
         frame 270:7290 Year and role 416x56 vertical gap=8 pad=0,0,0,0 
-          text 270:7291 [Label, color/text/ink] 2019
+          text 270:7291 [Label, color/text/ink] 2019 to 2020
           text 270:7292 [Small, color/text/soft] Design Lead, Research
   frame 270:7309 About 1440x760 horizontal gap=32 pad=0,64,192,64 
     text 270:7310 [Heading 3, color/text/ink] About
@@ -183,7 +183,7 @@ frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 c
       frame 270:7632 Frame 304x217 vertical gap=12 pad=0,0,0,0 
         rectangle 270:7633 Rule at 0,0 304x1 color/surface/ink
         text 270:7634 [Label, color/text/ink] Context
-        text 270:7635 [Small, color/text/soft] Built for schools with limited internet and infrastructure, Kolibri reaches over 7 million learners across 220+ countries. Teachers consistently asked to adapt its 200,000+ resources to fit local curriculum, language, culture, and classroom context.
+        text 270:7635 [Small, color/text/soft] Built for schools with limited internet and infrastructure, Kolibri reaches 13M+ learners across 220+ countries. Teachers consistently asked to adapt its 200,000+ resources to fit local curriculum, language, culture, and classroom context.
       frame 270:7636 Frame 304x169 vertical gap=12 pad=0,0,0,0 
         rectangle 270:7637 Rule at 0,0 304x1 color/surface/ink
         text 270:7638 [Label, color/text/ink] Problem
@@ -392,7 +392,7 @@ frame 270:9398 Studio / System 1440x8660 vertical gap=0 pad=0,0,0,0 color/surfac
       rectangle 270:9417 Rule at 0,98 416x1 color/line/rule
       frame 270:9418 Frame 416x48 horizontal gap=16 pad=12,0,12,0 
         text 270:9419 [Small, color/text/muted] Timeline
-        text 270:9420 [Small, color/text/ink] 2018 to 2020
+        text 270:9420 [Small, color/text/ink] 2019 to 2020
       rectangle 270:9421 Rule at 0,147 416x1 color/line/rule
       frame 270:9422 Frame 416x48 horizontal gap=16 pad=12,0,12,0 
         text 270:9423 [Small, color/text/muted] Reading time
