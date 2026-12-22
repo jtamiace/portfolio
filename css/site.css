@@ -63,9 +63,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .nav { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-32); padding-block: var(--space-24); font-weight: 500; }
 .nav a, .links a { text-decoration: none; }
 .nav a:hover, .links a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.nav .name { display: flex; align-items: center; gap: var(--space-12); white-space: nowrap; }
-.nav > .logo, .nav > .name { margin-right: auto; }
-.logo { flex: none; width: 28px; height: 25.12px; margin-block: -1px; } /* the margin keeps the nav the same height as its text */
+.nav > .logo, .nav > .home { margin-right: auto; }
+.logo { flex: none; width: 34px; height: 34px; margin-block: -5px; } /* the margin keeps the nav the same height as its text */
 .footer { background: var(--color-surface-ink); padding-block: var(--space-48); }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-12) var(--space-32); font-size: 14px; color: var(--color-text-on-ink-muted); }
 .links { display: flex; gap: var(--space-24); }
@@ -150,10 +149,6 @@ figcaption { margin-top: var(--space-8); }
 .next > .wrap > a:hover .heading-1 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .next .kicker { color: var(--color-text-on-ink-muted); margin-bottom: var(--space-12); }
 
-@media (max-width: 400px) {
-  .nav.wrap { gap: 14px; }
-  .nav .name { gap: var(--space-8); }
-}
 @media (min-width: 640px) {
   .glance { grid-template-columns: 1fr 1fr; }
   .shipped { grid-template-columns: 1fr 1fr; gap: var(--space-32); }

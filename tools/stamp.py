@@ -10,7 +10,7 @@ import hashlib, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LINK = re.compile(r'((?:\.\./)*(?:css|js|images)/[\w./-]+\.(?:css|js|webp|svg))(?:\?v=\w+)?')
+LINK = re.compile(r'((?:\.\./)*(?:css|js|images)/[\w./-]+\.(?:css|js|webp|svg|png))(?:\?v=\w+)?')
 
 for page in ROOT.rglob("*.html"):
     def stamp(m):

@@ -60,7 +60,7 @@ frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/
     frame 286:2216 Work link 64x24 horizontal gap=8 pad=0,0,0,0 
       text 286:2217 [Label, color/text/ink] Work
       frame 286:2218 Icon/arrow-down 16x16 
-    instance 299:3534 Logo at 64,23 28x25: 
+    instance 299:3534 Logo at 64,19 34x34: 
   frame 301:3562 Kolibri proof 1440x900 vertical gap=0 pad=0,64,0,64 
     frame 301:3563 Statement 1312x444 horizontal gap=40 pad=48,0,96,0 
       text 301:3564 [Heading 1, color/text/ink] I’ve led the 0-1 design of Kolibri, an award-winning Edtech product suite that has impacted 13M+ learners across 220+ countries and territories.
@@ -154,9 +154,8 @@ frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/
 # Content creation / System
 frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:7357 Nav 1440x72 horizontal gap=0 pad=24,64,24,64 
-    frame 299:3536 Name and mark 152x25 horizontal gap=12 pad=0,0,0,0 
-      instance 299:3537 Logo at 0,0 28x25: 
-      text 270:7358 [Label, color/text/ink] Jessica Aceret
+    frame 299:3536 Name and mark 34x34 horizontal gap=12 pad=0,0,0,0 
+      instance 299:3537 Logo at 0,0 34x34: 
     frame 270:7359 Frame 133x24 horizontal gap=32 pad=0,0,0,0 
       text 270:7360 [Label, color/text/ink] Work
       text 270:7361 [Label, color/text/ink] Resume
@@ -375,9 +374,8 @@ frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 c
 # Studio / System
 frame 270:9398 Studio / System 1440x8720 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:9399 Nav 1440x72 horizontal gap=0 pad=24,64,24,64 
-    frame 299:3539 Name and mark 152x25 horizontal gap=12 pad=0,0,0,0 
-      instance 299:3540 Logo at 0,0 28x25: 
-      text 270:9400 [Label, color/text/ink] Jessica Aceret
+    frame 299:3539 Name and mark 34x34 horizontal gap=12 pad=0,0,0,0 
+      instance 299:3540 Logo at 0,0 34x34: 
     frame 270:9401 Frame 133x24 horizontal gap=32 pad=0,0,0,0 
       text 270:9402 [Label, color/text/ink] Work
       text 270:9403 [Label, color/text/ink] Resume
