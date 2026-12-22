@@ -1,5 +1,8 @@
 /* Home page hero: a cursor drags the last two headline lines into place,
-   the alignment guide lights up, then the blue word cycles. */
+   the alignment guide lights up, then the blue word cycles.
+   With reduced motion on, a calmer version plays: the lines fade in, and the word
+   fades through the list once and stops where it began.
+   Add ?motion=calm or ?motion=full to the address to see either one. */
 (() => {
   const $ = id => document.getElementById(id);
   const hero = $('hero'), mv = $('mv'), box = $('box'), gd = $('gd'), cur = $('cur'), wb = $('wb'), tx = $('tx');
@@ -11,6 +14,8 @@
   const HOLD = 1800, SWEEP = 200, STAY = 300, KEY = 42, CARET = 450;
 
   const phone = matchMedia('(max-width: 700px)'); /* same breakpoint as hero.css */
+  const asked = new URLSearchParams(location.search).get('motion');
+  const calm = asked === 'calm' || asked !== 'full' && matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cl = (a, b, v) => Math.max(0, Math.min(1, (v - a) / (b - a)));
   const mix = (a, b, k) => a + (b - a) * k;
   const outQ = k => 1 - (1 - k) ** 3;
@@ -80,15 +85,32 @@
     requestAnimationFrame(tick);
   }
 
+  /* Calmer version, in ms: a pause, a fade in, then hold and fade for each word */
+  const WAIT = 400, FADE_IN = 900, REST = 2000, FADE = 350;
+  function calmTick(now) {
+    if (onScreen) c += Math.min(50, Math.max(0, now - last));
+    last = now;
+    mv.style.opacity = cl(WAIT, WAIT + FADE_IN, c);
+    const v = c - WAIT - FADE_IN, turn = REST + FADE * 2, i = Math.floor(v / turn);
+    if (i >= WORDS.length) { $('ln').style.opacity = 1; tx.textContent = WORDS[0]; return; }
+    if (v >= 0) {
+      const k = v % turn, out = cl(REST, REST + FADE, k), back = cl(REST + FADE, turn, k);
+      const w = WORDS[(i + (k >= REST + FADE ? 1 : 0)) % WORDS.length];
+      if (tx.textContent !== w) tx.textContent = w;
+      $('ln').style.opacity = 1 - out + back;     /* fades with "solutions", so nothing visibly jumps */
+    }
+    requestAnimationFrame(calmTick);
+  }
+
   /* On resize, re-measure and redraw the same moment in time */
   const refit = () => { if (m) { measure(); seek(t); } };
 
   function start() {
     measure();
     hero.classList.add('ready');
-    /* Plays for everyone, including people with reduced motion on (Jess's call, 2026-12-21) */
-    seek(0);
-    requestAnimationFrame(now => { last = now; tick(now); });
+    if (calm) { seek(END); c = 0; mv.style.opacity = 0; }
+    else seek(0);
+    requestAnimationFrame(now => { last = now; (calm ? calmTick : tick)(now); });
     const watch = new ResizeObserver(refit);
     [hero, mv, $('fact')].forEach(e => watch.observe(e));
     new IntersectionObserver(e => { onScreen = e[e.length - 1].isIntersecting; }).observe(hero);
