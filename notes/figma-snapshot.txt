@@ -35,7 +35,7 @@ variable space/96: 96
 variable space/192: 192
 
 # Home / System
-frame 270:6806 Home / System 1440x5263 vertical gap=0 pad=0,0,0,0 color/surface/paper
+frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:6807 Hero / Version 10: one alignment guide 1440x860 color/surface/paper
     rectangle 278:2216 Column line 1 at 48,0 1x860 GRADIENT_LINEAR
     rectangle 278:2217 Column line 2 at 496,0 1x860 GRADIENT_LINEAR
@@ -115,15 +115,28 @@ frame 270:6806 Home / System 1440x5263 vertical gap=0 pad=0,0,0,0 color/surface/
           text 270:7319 [Label, color/text/ink] Current stack
           text 270:7320 [Small, color/text/soft] Figma / Claude / UserTesting.com
       instance 270:7321 Button / Solid ink: View resume
-  frame 270:7322 Writing 1440x338 horizontal gap=0 pad=0,64,192,64 
+  frame 270:7322 Writing 1440x484 horizontal gap=0 pad=0,64,192,64 
     text 270:7323 [Heading 3, color/text/ink] Writing
-    frame 270:7324 Articles 864x146 vertical gap=0 pad=0,0,0,0 
+    frame 270:7324 Articles 864x292 vertical gap=0 pad=0,0,0,0 
       rectangle 270:7325 Rule at 0,0 864x1 color/line/rule
       frame 270:7326 Article 864x72 horizontal gap=24 pad=24,0,24,0 
+        text 270:7327 [Label, color/text/muted] 2021
         frame 270:7328 Frame 2277 301x24 horizontal gap=4 pad=0,0,0,0 
           text 270:7329 [Label, color/text/ink] Design principles at Learning Equality
           frame 270:7330 Icon/arrow-up-right 16x16 
       rectangle 270:7332 Rule at 0,73 864x1 color/line/rule
+      frame 270:7340 Article 864x72 horizontal gap=24 pad=24,0,24,0 
+        text 270:7341 [Label, color/text/muted] 2019
+        frame 270:7342 Frame 2277 345x24 horizontal gap=4 pad=0,0,0,0 
+          text 270:7343 [Label, color/text/ink] Adaptive content recommendations, offline
+          frame 270:7344 Icon/arrow-up-right 16x16 
+      rectangle 270:7339 Rule at 0,146 864x1 color/line/rule
+      frame 270:7333 Article 864x72 horizontal gap=24 pad=24,0,24,0 
+        text 270:7334 [Label, color/text/muted] 2019
+        frame 270:7335 Frame 2277 414x24 horizontal gap=4 pad=0,0,0,0 
+          text 270:7336 [Label, color/text/ink] AI in curriculum preparation for emergency contexts
+          frame 270:7337 Icon/arrow-up-right 16x16 
+      rectangle 270:7346 Rule at 0,219 864x1 color/line/rule
       frame 270:7347 Frame 2290 168x72 vertical gap=8 pad=24,0,0,0 
         instance 270:7348 Button / Solid ink: All blog posts
   frame 270:7349 Footer 1440x117 vertical gap=96 pad=48,64,48,64 color/surface/ink

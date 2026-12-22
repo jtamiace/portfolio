@@ -84,12 +84,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .split { display: grid; gap: var(--space-32); padding-bottom: var(--project); }
 .about > * + * { margin-top: var(--space-24); }
 .about .thirds { padding-block: var(--space-24); }
-.article { display: block; padding-block: var(--space-24); border-block: 1px solid var(--color-line-rule); }
-.article a { font-weight: 500; text-decoration: none; }
-.article a:hover { color: var(--color-accent-blue); }
-.article svg, .button svg { display: inline-block; flex: none; }
-.article svg { vertical-align: -2px; margin-left: 4px; }
-.article + .button { margin-top: var(--space-24); }
+.articles { border-bottom: 1px solid var(--color-line-rule); }
+.articles li { display: flex; gap: var(--space-24); padding-block: var(--space-24); border-top: 1px solid var(--color-line-rule); font-weight: 500; }
+.articles li > span { flex: none; width: 41px; }
+.articles a { text-decoration: none; }
+.articles a:hover { color: var(--color-accent-blue); }
+.articles svg, .button svg { display: inline-block; flex: none; }
+.articles svg { vertical-align: -2px; margin-left: 4px; }
+.articles .end { white-space: nowrap; }
+.articles + .button { margin-top: var(--space-24); }
 
 /* Case studies */
 .title-block { display: grid; gap: var(--space-32); padding-block: clamp(48px, 6.7vw, 96px) clamp(40px, 4.45vw, 64px); }
