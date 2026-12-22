@@ -16,7 +16,7 @@
   const LAST = 'for complex domains', CODE = 'f0r{c0mp:1e*}=>d[];', BITS = '{}[]<>/=;:*&#$_%01';
   const TYPE = 3150, TYPED = 3850, FIX = 4100, END = 5100;
   /* The word: hold, highlight, type over it, repeat. KEY is per letter. */
-  const WORDS = ['impactful', 'reliable', 'nuanced', 'scalable', 'coherent', 'grounded', 'robust'];
+  const WORDS = ['impactful', 'reliable', 'nuanced', 'scalable', 'robust'];
   /* FIRST is the shorter hold before the first change, once the cursor has left. */
   const FIRST = 60, HOLD = 1800, SWEEP = 200, STAY = 300, KEY = 42, CARET = 450;
 
@@ -36,7 +36,7 @@
     const h = hero.getBoundingClientRect(), b = mv.getBoundingClientRect(), f = $('fact').getBoundingClientRect();
     const one = phone.matches;
     const top = one ? hero.querySelector('h1').getBoundingClientRect().top : b.top;
-    const bottom = one ? hero.querySelector('.facts').getBoundingClientRect().bottom : f.top - 30; /* stops above the facts, like its grid line */
+    const bottom = one ? hero.querySelector('.facts').getBoundingClientRect().bottom : f.bottom;
     m = { w: h.width, h: h.height, x: b.left - h.left, y: b.top - h.top };
     m.gx = b.width * .9; m.gy = b.height * .95;                    /* where the cursor holds the block */
     m.sx = h.width - m.x + 40; m.sy = one ? 44 : Math.min(h.height * .3, 260); /* start: off the right edge */
