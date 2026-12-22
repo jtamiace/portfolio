@@ -14,6 +14,8 @@ Jessica Aceret's portfolio. Plain HTML, CSS and JavaScript, served by GitHub Pag
 
 Preview locally with `python3 -m http.server`, then open http://localhost:8000.
 
+How the site and Figma stay in step is in `CLAUDE.md`.
+
 ## Before launch
 
 - Remove the `noindex` tag from all three pages.
