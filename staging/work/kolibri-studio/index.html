@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Remove noindex when the site is ready for people to find -->
+  <meta name="robots" content="noindex">
+  <title>Streamlining curriculum management tools | Jessica Aceret</title>
+  <meta name="description" content="Redesigning Kolibri Studio so curators could work on one resource without losing sight of the whole library.">
+  <link rel="preload" href="../../fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/site.css">
+<meta name="robots" content="noindex" data-staging>
+</head>
+<body>
+  <nav class="nav wrap" aria-label="Main"><a class="name" href="../../">Jessica Aceret</a><a href="../../#work">Work</a><a href="https://drive.google.com/file/d/13h7_Xc_0qpaJR3X35owCMfpY2eX9C1eI/view?usp=sharing">Resume</a></nav>
+
+  <main>
+    <header class="title-block wrap">
+      <div>
+        <h1 class="display">Streamlining curriculum management tools</h1>
+        <p class="lead">Redesigning Kolibri Studio so curators could work on one resource without losing sight of the whole library.</p>
+      </div>
+      <dl class="meta">
+        <div><dt>Role</dt><dd>Design Lead, Research</dd></div>
+        <div><dt>Team</dt><dd>1 PM, 2 designers, 10 engineers</dd></div>
+        <div><dt>Timeline</dt><dd>2018 to 2020</dd></div>
+        <div><dt>Reading time</dt><dd>3 minutes</dd></div>
+      </dl>
+    </header>
+
+    <div class="hero-image"><img src="../../images/ks-hero.webp" srcset="../../images/ks-hero.webp 1440w, ../../images/ks-hero-2x.webp 2880w" sizes="(min-width: 1440px) 1440px, 100vw" width="1440" height="760" alt="Kolibri Studio’s channel editor: a library tree on the left and a list of fractions resources on the right."></div>
+
+    <section class="section wrap">
+      <h2 class="heading-3">At a glance</h2>
+      <div class="glance">
+        <div><h3 class="label">Context</h3><p class="small">Kolibri Studio is where curriculum teams build the libraries that reach offline classrooms in 220+ countries. One channel can hold thousands of resources.</p></div>
+        <div><h3 class="label">Problem</h3><p class="small">Curators kept losing their place. Checking whether one video fit the curriculum meant covering up the library it belonged to.</p></div>
+        <div><h3 class="label">What I did</h3><p class="small">Interviewed curators, mapped how they build libraries, and redesigned the channel editor, error handling and offline states.</p></div>
+        <div><h3 class="label">Impact</h3><p class="small">The new topic tree and error flags are still how Studio works today.</p></div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="row">
+        <div><h2 class="heading-4">Starting insight</h2></div>
+        <div class="stack">
+          <h3 class="heading-2">Curators were patching together a fragmented experience</h3>
+          <p class="body after">We’d assumed curators built libraries topic by topic, one at a time. My interviews with three curriculum leads in Honduras, South Africa and Kenya showed they outlined the whole thing first, then worked around the editor to fill the gaps.</p>
+          <div class="tiles">
+            <div class="tile"><h3 class="heading-4">All three planned outside Studio, in spreadsheets and documents.</h3></div>
+            <div class="tile"><h3 class="heading-4">Two left empty folders as reminders of what was missing.</h3></div>
+            <div class="tile"><h3 class="heading-4">One spent up to 10 hours a day moving and relabeling content.</h3></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus on-ink">
+      <div class="wrap">
+      <div class="row">
+        <div><h2 class="heading-4">Choosing priorities</h2></div>
+        <div class="stack">
+          <h3 class="heading-2">The solution didn’t need to do <em>everything</em></h3>
+          <p class="body">The process of building a library spanned many tasks, tools, and roles. Curators already had reliable tools for tasks like video/audio editing and curriculum mapping. I mapped the whole process to help us decide where Studio could provide the most value under tight constraints.</p>
+          <div class="far">
+          <ol class="stages">
+            <li>Map the curriculum<span class="sr">, passed on</span><i><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9a8a2" stroke-width="1.75" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9"/></svg></i></li>
+            <li class="chosen">Build the library<span class="sr">, our focus</span><i><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fbfaf7" stroke-width="2" aria-hidden="true"><path d="M2.5 8.5l3.800 3.800L13.500 4"/></svg></i></li>
+            <li>Analyze coverage<span class="sr">, passed on</span><i><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9a8a2" stroke-width="1.75" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9"/></svg></i></li>
+            <li>Peer review<span class="sr">, passed on</span><i><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9a8a2" stroke-width="1.75" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9"/></svg></i></li>
+            <li>Share<span class="sr">, passed on</span><i><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9a8a2" stroke-width="1.75" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9"/></svg></i></li>
+          </ol>
+          <div class="steps">
+            <div><h4 class="label">Gather</h4><p>Collect videos, documents and exercises</p></div>
+            <div><h4 class="label">Take inventory</h4><p>Check what they already have</p></div>
+            <div><h4 class="label">Align</h4><p>Match each one to the curriculum</p></div>
+            <div><h4 class="label">Sequence</h4><p>Put it all in teaching order</p></div>
+          </div>
+          </div>
+          <div class="far"><h3 class="heading-3">We focused on building the library</h3><p class="body">Curators already did this work in Studio, and it was where the editor was slowing them down.</p></div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="row">
+        <div><h2 class="heading-4">Design goals</h2></div>
+        <div class="stack">
+          <div class="tiles">
+            <div class="tile"><p class="label blue">Goal 1</p><h3 class="heading-4">Keep the whole library in view</h3><p class="small">Curators were choosing resources for a plan they couldn’t see while they worked.</p></div>
+            <div class="tile"><p class="label blue">Goal 2</p><h3 class="heading-4">Never lose a curator’s work</h3><p class="small">Auto-save paused when a detail was missing, so a dropped connection could erase changes.</p></div>
+            <div class="tile outlined"><p class="label muted">Constraint</p><h3 class="heading-4">Work within the migration</h3><p class="small">The front end was moving to Vue.js. We could improve the UX, but not add complex features.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature wrap">
+      <div class="row">
+        <div class="text">
+          <h2 class="heading-1">Keeping the library in view</h2>
+          <p class="body">Checking one video used to open a modal over everything else. I put the library, the topic and the preview <strong>side by side</strong>, so curators can judge a resource where it belongs.</p>
+          <div class="passed"><h3 class="label">Passed on</h3><p>Tidying up the old columns. I tried it first, but curators still couldn’t see outside their current path.</p></div>
+        </div>
+        <div class="figures">
+          <figure>
+            <img src="../../images/ks-folder-view.webp" srcset="../../images/ks-folder-view.webp 976w, ../../images/ks-folder-view-2x.webp 1952w" sizes="(min-width: 1440px) 976px, (min-width: 900px) 69vw, 92vw" width="976" height="610" alt="Studio with the library tree on the left and the topic’s resources on the right." loading="lazy">
+            <figcaption class="caption">1. Browsing a folder: the library sits beside everything in the topic. Outlined folders are empty.</figcaption>
+          </figure>
+          <figure>
+            <img src="../../images/ks-preview.webp" srcset="../../images/ks-preview.webp 976w, ../../images/ks-preview-2x.webp 1952w" sizes="(min-width: 1440px) 976px, (min-width: 900px) 69vw, 92vw" width="976" height="610" alt="Studio with three panes: the library, the topic, and a preview of the selected video." loading="lazy">
+            <figcaption class="caption">2. Previewing a video: the resource opens alongside, and the library and topic stay in view.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature wrap">
+      <div class="row">
+        <div class="text">
+          <h2 class="heading-1">Saving unfinished work</h2>
+          <p class="body">Auto-save paused when a required field was empty, so a dropped connection could erase work. The team chose to <strong>save everything</strong>, and leave incomplete resources out at publish. I designed how curators find and fix them.</p>
+          <div class="passed"><h3 class="label">Passed on</h3><p>Fixing errors in bulk. I designed it, but it was a nice-to-have for this release.</p></div>
+        </div>
+        <div class="figures">
+          <figure>
+            <img src="../../images/ks-follow-icon.webp" srcset="../../images/ks-follow-icon.webp 976w, ../../images/ks-follow-icon-2x.webp 1952w" sizes="(min-width: 1440px) 976px, (min-width: 900px) 69vw, 92vw" width="976" height="610" alt="Red flags on two resources, with one open to show its missing license and copyright holder." loading="lazy">
+            <figcaption class="caption">Follow the icon: a flag on the resource leads straight to the missing detail.</figcaption>
+          </figure>
+          <figure>
+            <img src="../../images/ks-publish-options.webp" srcset="../../images/ks-publish-options.webp 976w, ../../images/ks-publish-options-2x.webp 1952w" sizes="(min-width: 1440px) 976px, (min-width: 900px) 69vw, 92vw" width="976" height="610" alt="Three options side by side: a warning, a review list, and fixing in bulk." loading="lazy">
+            <figcaption class="caption">Three ways to handle errors at publish: a warning, a review list, or fixing in bulk.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature wrap">
+      <div class="row">
+        <div class="text">
+          <h2 class="heading-1">When the connection drops</h2>
+          <p class="body">One lead uploaded early or late in the day, when the internet was better. The team kept basic editing open offline. I designed how Studio shows <strong>what still works</strong>, and when changes are saved.</p>
+          <div class="passed"><h3 class="label">Passed on</h3><p>Full offline editing. If two people changed the same library, their work could conflict.</p></div>
+        </div>
+        <div class="figures">
+          <figure>
+            <img src="../../images/ks-offline.webp" srcset="../../images/ks-offline.webp 976w, ../../images/ks-offline-2x.webp 1952w" sizes="(min-width: 1440px) 976px, (min-width: 900px) 69vw, 92vw" width="976" height="610" alt="Studio offline. The toolbar shows an offline icon and publishing is paused, while browsing and editing still work." loading="lazy">
+            <figcaption class="caption">The connection drops: the toolbar says so, and curators can keep working.</figcaption>
+          </figure>
+          <figure>
+            <img src="../../images/ks-reconnecting.webp" srcset="../../images/ks-reconnecting.webp 976w, ../../images/ks-reconnecting-2x.webp 1952w" sizes="(min-width: 1440px) 976px, (min-width: 900px) 69vw, 92vw" width="976" height="610" alt="Three states: offline, reconnected and saving, and changes saved." loading="lazy">
+            <figcaption class="caption">After five failed tries, Studio pauses editing and keeps retrying. Once it’s back, it saves the offline changes and says so.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <h2 class="heading-3">Also in the redesign</h2>
+      <p class="body" style="max-width: 866px; margin-top: var(--space-12)">Two of us designed this. I led the channel editor, error handling and offline states, and my colleague led importing, the clipboard and settings. We reviewed each other’s work and settled the editor’s layout together.</p>
+      <ul class="shipped">
+        <li><div><h3 class="label">Error and access pages</h3><p class="caption">Designed by me</p></div></li>
+        <li><div><h3 class="label">Offline states</h3><p class="caption">Designed by me</p></div></li>
+        <li><div><h3 class="label">Related resources</h3><p class="caption">Designed by me</p></div></li>
+        <li><div><h3 class="label">Clipboard</h3><p class="caption">Designed by a colleague</p></div></li>
+        <li><div><h3 class="label">Import from channels</h3><p class="caption">Designed by a colleague</p></div></li>
+        <li><div><h3 class="label">Channel details</h3><p class="caption">Designed by a colleague</p></div></li>
+      </ul>
+    </section>
+
+    <section class="section last wrap">
+      <div class="row">
+        <div><h2 class="heading-4">Reflections</h2></div>
+        <div class="stack">
+          <p class="body">It’s always easy to fit “one more thing” in. This project pushed me to be decisive about what a tool should be great at, and to leave the rest to tools that do it better.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="next on-ink">
+    <div class="wrap">
+      <a href="../global-libraries/">
+        <div><p class="kicker">Next</p><p class="heading-1">Global libraries, shaped for local classrooms</p></div>
+        <img src="../../images/next-global-libraries.webp" srcset="../../images/next-global-libraries.webp 420w, ../../images/next-global-libraries-2x.webp 840w" sizes="(min-width: 900px) 420px, 92vw" width="420" height="260" alt="" loading="lazy">
+      </a>
+      <div class="foot">
+        <p>© 2026 - Jessica Aceret</p>
+        <div class="links"><a href="https://www.linkedin.com/in/jaceret/">LinkedIn</a><a href="https://medium.com/@jtamiace">Medium</a><a href="https://drive.google.com/file/d/13h7_Xc_0qpaJR3X35owCMfpY2eX9C1eI/view?usp=sharing">Resume</a></div>
+      </div>
+    </div>
+  </footer>
+<div data-staging style="position:fixed;left:12px;bottom:12px;z-index:999;padding:4px 10px;background:#b4441f;color:#fff;font:500 14px/20px system-ui,sans-serif;pointer-events:none">Staging</div>
+</body>
+</html>
