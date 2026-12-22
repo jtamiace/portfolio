@@ -71,7 +71,7 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 ## Known differences
 
 - The hero animates on the site: the cursor drags the last two lines into place, then the blue word goes through the list once and stops on "impactful". Figma shows one still moment, with the alignment guide on. On the site the guide fades out. With reduced motion on, a calmer version plays instead: the lines fade in, and the word fades through the list once and stops on "impactful". Jess chose this split. Add `?motion=calm` or `?motion=full` to the address to see either one.
-- The hero fills the window up to its Figma height (860 at 1440 wide). On taller screens Kolibri shows below it, and on shorter ones the facts and the Work link move up to stay in view.
+- The hero fills the window up to its Figma height (897 at 1440 wide). On taller screens Kolibri shows below it, and on shorter ones the facts and the Work link move up to stay in view.
 - In the case studies, each feature's description stays fixed while its images scroll, until the next feature pushes it off (and the reverse on the way up). This is off below 900px wide or 660px tall. Figma shows it at the top of its section.
 - Links within a page ease to their target (`js/scroll.js`). With reduced motion on, the page fades out and back in there instead. The Work link at the bottom of the hero goes to the Kolibri statement, and the one in the nav goes to the projects.
 - Links that leave the site open in a new tab.
@@ -96,3 +96,4 @@ The snapshot lists each visible layer with its Figma ID, style, color, size and 
 - 2026-12-22: Sync. Logo is 28px wide. Kolibri section on Home replaced with the version from Test area ("Home with logo 6A"): large logo beside the statement.
 - 2026-12-22: Sync. Logo is now the circle version (Jess's adjusted "Case study, Lighter circle logo"), 34px, without the name on case studies. Favicons added for light and dark mode.
 - 2026-12-22: Sync. Logo and favicons are now the lowercase "ja" in a rounded square (Jess's adjusted "logo 10 in a square"), 30px with 5px corners.
+- 2026-12-22: Sync. 32px more space above the home headline, so the hero is 897 tall. On short windows that extra space shrinks to keep the Work link in view.

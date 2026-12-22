@@ -1,8 +1,9 @@
 /* Home page hero. Sizes are the Figma values at 1440 wide, scaled by --u.
-   It fills the window up to the Figma height (860), so on tall screens Kolibri shows below it.
-   On shorter ones the facts and the Work link move up to stay in view. */
-.hero { --u: calc(min(100vw, 1440px) / 1440); position: relative; isolation: isolate; max-width: 1440px; margin: 0 auto; --foot: max(180 * var(--u), 150px); height: clamp(530 * var(--u) + var(--foot), 100svh, 680 * var(--u) + var(--foot)); padding: 0 calc(64 * var(--u)); overflow: clip; }
-.hero h1 { margin: calc(98 * var(--u)) 0 0 calc(-4 * var(--u)); font-size: calc(70 * var(--u)); line-height: calc(78 * var(--u)); letter-spacing: -.03em; font-weight: 500; }
+   It fills the window up to the Figma height (897), so on tall screens Kolibri shows below it.
+   On shorter ones the facts and the Work link move up to stay in view,
+   then the space above the headline shrinks, from 130 down to 98. */
+.hero { --u: calc(min(100vw, 1440px) / 1440); position: relative; isolation: isolate; max-width: 1440px; margin: 0 auto; --foot: max(185 * var(--u), 150px); height: clamp(530 * var(--u) + var(--foot), 100svh, 712 * var(--u) + var(--foot)); padding: 0 calc(64 * var(--u)); overflow: clip; }
+.hero h1 { margin: clamp(98 * var(--u), 100svh - var(--foot) - 360 * var(--u) - 72px, 130 * var(--u)) 0 0 calc(-4 * var(--u)); font-size: calc(70 * var(--u)); line-height: calc(78 * var(--u)); letter-spacing: -.03em; font-weight: 500; }
 .hero h1 > span { display: block; width: max-content; max-width: 100%; }
 .hero .l2 { margin-left: calc(224 * var(--u)); }
 .hero .mv { position: relative; z-index: 2; margin-left: calc(448 * var(--u)); }
@@ -28,7 +29,7 @@
 
 .facts { position: absolute; left: calc(64 * var(--u)); right: calc(64 * var(--u)); top: calc(100% - var(--foot)); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(32 * var(--u)); font-size: max(14px, calc(16 * var(--u))); }
 .facts p { max-width: 416px; }
-.to-work { position: absolute; left: calc(64 * var(--u) - 8px); bottom: max(12px, 24 * var(--u)); display: inline-flex; align-items: center; gap: var(--space-8); padding: 8px; font-weight: 500; text-decoration: none; }
+.to-work { position: absolute; left: calc(64 * var(--u) - 8px); bottom: max(12px, 29 * var(--u)); display: inline-flex; align-items: center; gap: var(--space-8); padding: 8px; font-weight: 500; text-decoration: none; }
 .to-work svg { transition: transform .2s; }
 .to-work:hover svg { transform: translateY(4px); }
 .mail { display: inline-flex; align-items: center; gap: 8px; border: 0; background: none; padding: 0; color: var(--color-accent-blue); }

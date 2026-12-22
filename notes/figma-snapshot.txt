@@ -35,8 +35,8 @@ variable space/96: 96
 variable space/192: 192
 
 # Home / System
-frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/paper
-  frame 270:6807 Hero / Version 10: one alignment guide 1440x860 color/surface/paper
+frame 270:6806 Home / System 1440x5446 vertical gap=0 pad=0,0,0,0 color/surface/paper
+  frame 270:6807 Hero / Version 10: one alignment guide 1440x897 color/surface/paper
     rectangle 278:2216 Column line 1 at 48,0 1x860 GRADIENT_LINEAR
     rectangle 278:2217 Column line 2 at 496,0 1x860 GRADIENT_LINEAR
     rectangle 278:2218 Column line 3 at 944,0 1x860 GRADIENT_LINEAR
@@ -52,11 +52,11 @@ frame 270:6806 Home / System 1440x5409 vertical gap=0 pad=0,0,0,0 color/surface/
       frame 270:6817 copy-regular-full 1 22x22 
     text 270:6819 [Small, color/text/ink] 11+ years leading Design with cross-functional teams to create tangible value
     text 270:6820 [Small, color/text/ink] Expertise: Nonprofit, 0-to-1 at startups, EdTech, B2B, B2B2C, D2C, Accessibility, Inclusive Design
-    rectangle 270:6821 Alignment guide at 496,320 1x420 color/accent/blue
-    line 270:6822 Guide end at 493,323 9x0 
-    line 270:6823 Guide end at 493,317 9x0 
-    line 270:6824 Guide end at 493,743 9x0 
-    line 270:6825 Guide end at 493,737 9x0 
+    rectangle 270:6821 Alignment guide at 496,304 1x420 color/accent/blue
+    line 270:6822 Guide end at 493,307 9x0 
+    line 270:6823 Guide end at 493,301 9x0 
+    line 270:6824 Guide end at 493,727 9x0 
+    line 270:6825 Guide end at 493,721 9x0 
     frame 286:2216 Work link 64x24 horizontal gap=8 pad=0,0,0,0 
       text 286:2217 [Label, color/text/ink] Work
       frame 286:2218 Icon/arrow-down 16x16 
