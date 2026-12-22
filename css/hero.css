@@ -5,9 +5,15 @@
 .hero { --u: calc(min(100vw, 1440px) / 1440); position: relative; isolation: isolate; max-width: 1440px; margin: 0 auto; --foot: max(185 * var(--u), 150px); height: clamp(530 * var(--u) + var(--foot), 100svh, 712 * var(--u) + var(--foot)); padding: 0 calc(64 * var(--u)); overflow: clip; }
 .hero h1 { margin: clamp(98 * var(--u), 100svh - var(--foot) - 360 * var(--u) - 72px, 130 * var(--u)) 0 0 calc(-4 * var(--u)); font-size: calc(70 * var(--u)); line-height: calc(78 * var(--u)); letter-spacing: -.03em; font-weight: 500; }
 .hero h1 > span { display: block; width: max-content; max-width: 100%; }
-.hero .l2 { margin-left: calc(224 * var(--u)); }
-.hero .mv { position: relative; z-index: 2; margin-left: calc(448 * var(--u)); }
-.js .hero:not(.ready) .mv { visibility: hidden; }
+.hero .mv { position: relative; z-index: 2; }
+.hero :is(.mv, .l4) { margin-left: calc(452 * var(--u)); } /* in line with the middle column below */
+.hero .l4 { min-height: 1lh; white-space: nowrap; } /* holds its height before it's typed */
+.js .hero:not(.ready) :is(.mv, .l4) { visibility: hidden; }
+
+/* The last line, typed as code first */
+.code { font: 400 .82em/0 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0; color: var(--color-text-muted); white-space: pre; }
+.caret { position: relative; opacity: 0; }
+.caret::after { content: ""; position: absolute; left: 0; bottom: .16em; width: max(2px, calc(3 * var(--u))); height: .84em; background: var(--color-accent-blue); }
 
 /* The word that gets typed over */
 .wb { position: relative; display: inline-block; color: var(--color-accent-blue); white-space: nowrap; }
@@ -40,7 +46,7 @@
   .hero { height: auto; padding: 0 var(--margin) 40px; }
   .hero .nav { gap: 20px; }
   .hero h1 { margin: clamp(56px, 16vw, 88px) 0 0; font-size: clamp(24px, 8vw, 46px); line-height: 1.12; }
-  .hero .l2, .hero .mv { margin-left: 0; }
+  .hero .mv, .hero .l4 { margin-left: 0; }
   .facts { position: static; display: flex; flex-direction: column; gap: 24px; margin-top: clamp(56px, 16vw, 88px); font-size: 16px; }
   .facts p:nth-child(1) { order: 3; }
   .to-work { position: static; margin: 32px 0 0 -8px; }

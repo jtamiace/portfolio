@@ -52,11 +52,11 @@ frame 270:6806 Home / System 1440x5446 vertical gap=0 pad=0,0,0,0 color/surface/
       frame 270:6817 copy-regular-full 1 22x22 
     text 270:6819 [Small, color/text/ink] 11+ years leading Design with cross-functional teams to create tangible value
     text 270:6820 [Small, color/text/ink] Expertise: Nonprofit, 0-to-1 at startups, EdTech, B2B, B2B2C, D2C, Accessibility, Inclusive Design
-    rectangle 270:6821 Alignment guide at 496,304 1x420 color/accent/blue
-    line 270:6822 Guide end at 493,307 9x0 
-    line 270:6823 Guide end at 493,301 9x0 
-    line 270:6824 Guide end at 493,727 9x0 
-    line 270:6825 Guide end at 493,721 9x0 
+    rectangle 270:6821 Alignment guide at 496,358 1x408 color/accent/blue
+    line 270:6822 Guide end at 493,361 9x0 
+    line 270:6823 Guide end at 493,355 9x0 
+    line 270:6824 Guide end at 493,769 9x0 
+    line 270:6825 Guide end at 493,763 9x0 
     frame 286:2216 Work link 64x24 horizontal gap=8 pad=0,0,0,0 
       text 286:2217 [Label, color/text/ink] Work
       frame 286:2218 Icon/arrow-down 16x16 

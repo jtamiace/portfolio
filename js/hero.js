@@ -1,17 +1,22 @@
-/* Home page hero: a cursor drags the last two headline lines into place,
-   the alignment guide lights up, then the blue word goes through
-   the list once and stops where it began.
+/* Home page hero: a cursor drags "impactful solutions" onto its grid line and
+   the guide lights up. The last line types in as code, then gets typed over
+   with the real words. Then the blue word goes through the list once and
+   stops where it began.
    With reduced motion on, a calmer version plays: the lines fade in, and the word
    fades through the list once and stops where it began.
    Add ?motion=calm or ?motion=full to the address to see either one. */
 (() => {
   const $ = id => document.getElementById(id);
   const hero = $('hero'), mv = $('mv'), box = $('box'), gd = $('gd'), cur = $('cur'), wb = $('wb'), tx = $('tx');
+  const cx = $('cx'), cd = $('cd'), c0 = $('c0'), cc = $('cc'), c1 = $('c1');
 
   /* Timeline, in ms */
-  const IN = 650, NEAR = 1950, SNAP = 2520, DROP = 2950, OUT = 3250, END = 4200;
+  const IN = 650, NEAR = 1950, SNAP = 2520, DROP = 2950, OUT = 3250, GONE = 4200;
+  /* The last line: type the code, hold it, then type the words over it */
+  const LAST = 'for complex domains', CODE = 'f0r{c0mp:1e*}=>d[];', BITS = '{}[]<>/=;:*&#$_%01';
+  const TYPE = 3150, TYPED = 3850, FIX = 4100, END = 5100;
   /* The word: hold, highlight, type over it, repeat. KEY is per letter. */
-  const WORDS = ['impactful', 'reliable', 'nuanced', 'scalable', 'coherent', 'grounded', 'robust'];
+  const WORDS = ['impactful', 'nuanced', 'scalable', 'robust'];
   /* FIRST is the shorter hold before the first change, once the cursor has left. */
   const FIRST = 60, HOLD = 1800, SWEEP = 200, STAY = 300, KEY = 42, CARET = 450;
 
@@ -46,7 +51,7 @@
     if (v < NEAR) { const k = cl(IN, NEAR, v); return [mix(m.sx, m.near, outQ(k)), mix(m.sy, m.near * .45, io(k))]; }
     if (v < SNAP) { const k = io(cl(NEAR + 60, SNAP, v)); return [mix(m.near, 6, k), mix(m.near * .45, 2, k)]; }
     if (v < OUT) { const k = cl(SNAP, SNAP + 200, v); return [mix(6, 2, k), mix(2, 0, k)]; }
-    const k = cl(OUT, END - 100, v) ** 2;
+    const k = cl(OUT, GONE - 100, v) ** 2;
     return [mix(2, m.w - m.x - m.gx + 60, k), mix(0, m.h * .28, k)];
   }
 
@@ -59,9 +64,22 @@
     mv.style.willChange = landed ? 'auto' : 'transform';
     mv.style.visibility = t < IN ? 'hidden' : 'visible';
     box.style.opacity = t >= IN && t < DROP ? 1 : 0;
-    cur.style.opacity = t < IN ? 0 : 1 - cl(END - 400, END - 100, t);
+    cur.style.opacity = t < IN ? 0 : 1 - cl(GONE - 400, GONE - 100, t);
     cur.style.transform = `translate(${m.x + m.gx + hx - 3}px, ${m.y + m.gy + hy - 2}px)`;
     gd.style.opacity = cl(SNAP, SNAP + 60, t) * (1 - cl(DROP + 200, DROP + 700, t));
+    lastLine(t);
+  }
+
+  function lastLine(v) {
+    const n = LAST.length, typed = Math.floor(cl(TYPE, TYPED, v) * n), fixed = Math.floor(cl(FIX, END - 150, v) * n);
+    /* Code still waiting to be replaced keeps flickering, a few characters at a time */
+    const beat = Math.floor(v / 70);
+    const noise = [...CODE].map((ch, i) => v > TYPED && (i * 7 + beat * 5) % 6 === 0 ? BITS[(i * 11 + beat * 3) % BITS.length] : ch).join('');
+    cx.style.visibility = v < TYPE ? 'hidden' : 'visible';
+    cd.textContent = LAST.slice(0, fixed);
+    c0.textContent = v < FIX ? noise.slice(0, typed) : '';
+    c1.textContent = v < FIX ? '' : noise.slice(fixed);
+    cc.style.opacity = v >= TYPE && v < END ? 1 : 0;
   }
 
   function paint(text, sel, caret) {
@@ -97,6 +115,7 @@
     if (onScreen) c += Math.min(50, Math.max(0, now - last));
     last = now;
     mv.style.opacity = cl(WAIT, WAIT + FADE_IN, c);
+    cx.style.opacity = cl(WAIT + 300, WAIT + 300 + FADE_IN, c);
     const v = c - WAIT - FADE_IN + REST / 2, turn = REST + FADE * 2, i = Math.floor(v / turn);
     if (i >= WORDS.length) { $('ln').style.opacity = 1; tx.textContent = WORDS[0]; return; }
     if (v >= 0) {
@@ -114,7 +133,7 @@
   function start() {
     measure();
     hero.classList.add('ready');
-    if (calm) { seek(END); c = 0; mv.style.opacity = 0; }
+    if (calm) { seek(END); c = 0; mv.style.opacity = cx.style.opacity = 0; }
     else seek(0);
     requestAnimationFrame(now => { last = now; (calm ? calmTick : tick)(now); });
     const watch = new ResizeObserver(refit);
