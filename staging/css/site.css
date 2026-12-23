@@ -135,7 +135,7 @@ figcaption { margin-top: var(--space-8); }
    .shade is the darker one. Its mockups sit on stage, and the mockups in the lighter ones sit on tile. */
 .feature { padding-bottom: var(--section); }
 .feature.shade { border-image: linear-gradient(var(--color-surface-tile) 0 0) fill 0 / 0 / 0 100vw; } /* reaches both edges of the window */
-:not(.feature) + .feature { margin-top: var(--section); }
+:not(.feature) + .feature.shade { margin-top: var(--section); }
 .feature:not(.shade) + .section:not(.feature) { padding-top: 0; }
 .feature img { outline: 1px solid var(--color-line-rule); outline-offset: -1px; }
 .feature:not(.shade) img { background: var(--color-surface-tile); }
@@ -171,6 +171,7 @@ figcaption { margin-top: var(--space-8); }
   .glance .small { max-width: 290px; }
   .row { grid-template-columns: minmax(0, 304fr) minmax(0, 976fr); }
   .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-32); }
+  .feature .row { grid-template-columns: minmax(0, 304fr) minmax(0, 944fr); column-gap: clamp(32px, 4.45vw, 64px); }
   .feature .text { padding-top: var(--space-24); }
   .feature .heading-1 { margin-right: -16px; }
   .stages { grid-template-columns: repeat(5, minmax(0, 1fr)); }
