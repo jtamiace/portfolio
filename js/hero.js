@@ -1,5 +1,5 @@
 /* Home page hero: a cursor drags "impactful solutions" onto its grid line and
-   the guide lights up. The last line types in as code, then gets typed over
+   the guide lights up. The last line types in as letters from many scripts, then gets typed over
    with the real words. Then the blue word goes through the list once and
    stops where it began.
    With reduced motion on, a calmer version plays: the lines fade in, and the word
@@ -12,8 +12,12 @@
 
   /* Timeline, in ms */
   const IN = 650, NEAR = 1950, SNAP = 2520, DROP = 2950, OUT = 3250, GONE = 4200;
-  /* The last line: type the code, hold it, then type the words over it */
-  const LAST = 'for complex domains', CODE = 'f0r{c0mp:1e*}=>d[];', BITS = '{}[]<>/=;:*&#$_%01';
+  /* The last line: type the letters, hold them, then type the words over them.
+     Each slot stays in one script, so neighbors never match and can't spell a word.
+     In order: Devanagari, Arabic, Greek, Khmer, Ethiopic, Thai, Bengali, Korean, Tamil,
+     Cyrillic, Gujarati, Hebrew, Georgian, Burmese. */
+  const LAST = 'for complex domains';
+  const SCRIPTS = ['कमलभ', 'عجهق', 'ΩΞΨΦ', 'កមលអ', 'ሀለሰበ', 'กมลฟ', 'কমলঅ', 'ㄱㅎㅁㅊ', 'கமழஅ', 'ЖДЮФ', 'કમલઅ', 'שאמל', 'ქმლდ', 'ပမဝဓ'].map(s => [...s]);
   const TYPE = 3150, TYPED = 3850, FIX = 4100, END = 5100;
   /* The word: hold, highlight, type over it, repeat. KEY is per letter. */
   const WORDS = ['impactful', 'nuanced', 'scalable', 'robust'];
@@ -70,15 +74,22 @@
     lastLine(t);
   }
 
+  /* One fixed-width slot per letter, so the line stays steady as they change */
+  function fill(el, letters) {
+    while (el.children.length > letters.length) el.lastChild.remove();
+    while (el.children.length < letters.length) el.append(document.createElement('i'));
+    letters.forEach((ch, i) => { if (el.children[i].textContent !== ch) el.children[i].textContent = ch; });
+  }
+
   function lastLine(v) {
-    const n = LAST.length, typed = Math.floor(cl(TYPE, TYPED, v) * n), fixed = Math.floor(cl(FIX, END - 150, v) * n);
-    /* Code still waiting to be replaced keeps flickering, a few characters at a time */
+    const n = LAST.length, slots = SCRIPTS.length, typed = Math.floor(cl(TYPE, TYPED, v) * slots), fixed = Math.floor(cl(FIX, END - 150, v) * n);
+    /* Each letter changes about every 0.4s until it's replaced, a few at a time */
     const beat = Math.floor(v / 70);
-    const noise = [...CODE].map((ch, i) => v > TYPED && (i * 7 + beat * 5) % 6 === 0 ? BITS[(i * 11 + beat * 3) % BITS.length] : ch).join('');
+    const letters = SCRIPTS.map((s, i) => s[Math.floor((beat + i * 5) / 6) % s.length]);
     cx.style.visibility = v < TYPE ? 'hidden' : 'visible';
     cd.textContent = LAST.slice(0, fixed);
-    c0.textContent = v < FIX ? noise.slice(0, typed) : '';
-    c1.textContent = v < FIX ? '' : noise.slice(fixed);
+    fill(c0, v < FIX ? letters.slice(0, typed) : []);
+    fill(c1, v < FIX ? [] : letters.slice(Math.ceil(fixed / n * slots)));
     cc.style.opacity = v >= TYPE && v < END ? 1 : 0;
   }
 

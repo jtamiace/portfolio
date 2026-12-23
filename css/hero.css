@@ -10,8 +10,9 @@
 .hero .l4 { min-height: 1lh; white-space: nowrap; } /* holds its height before it's typed */
 .js .hero:not(.ready) :is(.mv, .l4) { visibility: hidden; }
 
-/* The last line, typed as code first */
-.code { font: 400 .82em/0 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0; color: var(--color-text-muted); white-space: pre; }
+/* The last line, typed first in letters from many scripts. The visitor's own fonts draw them. */
+.code { font: 400 .74em/0 system-ui, "Noto Sans", sans-serif; letter-spacing: 0; color: var(--color-text-muted); white-space: nowrap; }
+.code i { display: inline-block; width: .896em; text-align: center; font-style: normal; direction: ltr; }
 .caret { position: relative; opacity: 0; }
 .caret::after { content: ""; position: absolute; left: 0; bottom: .16em; width: max(2px, calc(3 * var(--u))); height: .84em; background: var(--color-accent-blue); }
 
