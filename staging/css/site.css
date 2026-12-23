@@ -131,6 +131,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .figures { display: grid; gap: var(--space-24); }
 figure img { width: 100%; background: var(--color-surface-stage); }
 figcaption { margin-top: var(--space-8); }
+/* Features alternate between two full-width backgrounds, so it's clear which images belong to which.
+   .shade is the darker one. Its mockups sit on stage, and the mockups in the lighter ones sit on tile. */
+.feature { padding-bottom: var(--section); }
+.feature.shade { border-image: linear-gradient(var(--color-surface-tile) 0 0) fill 0 / 0 / 0 100vw; } /* reaches both edges of the window */
+:not(.feature) + .feature { margin-top: var(--section); }
+.feature:not(.shade) + .section:not(.feature) { padding-top: 0; }
+.feature img { outline: 1px solid var(--color-line-rule); outline-offset: -1px; }
+.feature:not(.shade) img { background: var(--color-surface-tile); }
 
 .focus { margin-top: var(--section); padding-block: var(--section); background: var(--color-surface-ink); color: var(--color-text-on-ink); }
 .focus .body { color: inherit; }
