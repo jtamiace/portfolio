@@ -370,7 +370,7 @@ frame 270:7356 Content creation / System 1440x13526 vertical gap=0 pad=0,0,0,0 c
         text 270:9397 [Caption, color/text/on-ink-muted] Resume
 
 # Studio / System
-frame 270:9398 Studio / System 1440x8798 vertical gap=0 pad=0,0,0,0 color/surface/paper
+frame 270:9398 Studio / System 1440x9281 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:9399 Nav 1440x72 horizontal gap=0 pad=24,64,24,64
     frame 299:3539 Name and mark 30x30 horizontal gap=12 pad=0,0,0,0
       instance 299:3540 Logo at 0,0 30x30:
@@ -381,21 +381,21 @@ frame 270:9398 Studio / System 1440x8798 vertical gap=0 pad=0,0,0,0 color/surfac
     frame 270:9405 Frame 864x238 vertical gap=24 pad=0,0,0,0
       text 270:9406 [Display, color/text/ink] Streamlining curriculum management tools
       text 270:9407 [Lead, color/text/soft] Redesigning Kolibri Studio so curators could work on one resource without losing sight of the whole library.
-    frame 270:9408 Meta 416x149 vertical gap=0 pad=0,0,0,0
+    frame 270:9408 Meta 416x173 vertical gap=0 pad=0,0,0,0
       rectangle 270:9409 Rule at 0,0 416x1 color/line/rule
       frame 270:9410 Frame 416x48 horizontal gap=16 pad=12,0,12,0
         text 270:9411 [Small, color/text/muted] Role
         text 270:9412 [Small, color/text/ink] Design Lead, Research
       rectangle 270:9413 Rule at 0,49 416x1 color/line/rule
-      frame 270:9414 Frame 416x48 horizontal gap=16 pad=12,0,12,0
+      frame 270:9414 Frame 416x72 horizontal gap=16 pad=12,0,12,0
         text 270:9415 [Small, color/text/muted] Team
-        text 270:9416 [Small, color/text/ink] 1 PM, 2 designers, 10 engineers
-      rectangle 270:9417 Rule at 0,98 416x1 color/line/rule
+        text 270:9416 [Small, color/text/ink] 1 PM, 2 designers, 10 engineers, 4 stakeholders
+      rectangle 270:9417 Rule at 0,122 416x1 color/line/rule
       frame 270:9418 Frame 416x48 horizontal gap=16 pad=12,0,12,0
         text 270:9419 [Small, color/text/muted] Timeline
         text 270:9420 [Small, color/text/ink] 2019 to 2020
-      rectangle 270:9421 Rule at 0,147 416x1 color/line/rule
-      rectangle 270:9425 Rule at 0,148 416x1 color/line/rule
+      rectangle 270:9421 Rule at 0,171 416x1 color/line/rule
+      rectangle 270:9425 Rule at 0,172 416x1 color/line/rule
   image 270:9426 Image 1440x760 layers=124 content=15gf15x
   frame 270:9551 Short version 1440x333 vertical gap=32 pad=96,64,0,64
     text 270:9552 [Heading 3, color/text/ink] At a glance
@@ -416,15 +416,30 @@ frame 270:9398 Studio / System 1440x8798 vertical gap=0 pad=0,0,0,0 color/surfac
         rectangle 270:9567 Rule at 0,0 304x1 color/surface/ink
         text 270:9568 [Label, color/text/ink] Impact
         text 270:9569 [Small, color/text/soft] Made Studio’s core workflow easier to manage at scale, with less risk of losing work. Curators can handle thousands of items without having to keep track of them all in their heads.
-  frame 270:9570 Insight 1440x754 vertical gap=64 pad=96,64,96,64 color/surface/paper
-    frame 270:9571 Frame 1312x562 horizontal gap=32 pad=0,0,0,0
+  frame 340:2166 The problem 1440x479 horizontal gap=32 pad=96,64,0,64 color/surface/paper
+    frame 340:2167 Label 304x28 vertical gap=0 pad=0,0,0,0
+      text 340:2168 [Heading 4, color/text/ink] The problem
+    frame 340:2169 Content 976x383 vertical gap=32 pad=0,0,0,0
+      frame 340:2170 Frame 976x123 vertical gap=16 pad=0,0,0,0
+        text 340:2171 [Heading 2, color/text/ink] One tool was being used for very different jobs
+        text 340:2172 [Body, color/text/soft] Studio, in beta, had grown to about 1,500 accounts, many from people we didn’t know. Some were organizing a whole curriculum. Others wanted to share a single lesson.
+      frame 340:2173 Tiles 976x136 horizontal gap=32 pad=0,0,0,0
+        frame 340:2174 Building a curriculum 472x136 vertical gap=12 pad=24,24,24,24 color/surface/tile
+          text 340:2175 [Heading 4, color/text/ink] Curriculum for whole districts
+          text 340:2176 [Small, color/text/soft] Hundreds or thousands of resources, sorted by subject and grade, and updated through the school year.
+        frame 340:2177 Sharing a lesson 472x136 vertical gap=12 pad=24,24,24,24 color/surface/tile
+          text 340:2178 [Heading 4, color/text/ink] Single classrooms
+          text 340:2179 [Small, color/text/soft] A few resources for one class. Folders, details and publishing are mostly extra steps.
+      text 340:2180 [Body, color/text/soft] A design that helped one group could slow down the other. Until we chose, every new feature was hard to judge.
+  frame 270:9570 Insight 1440x758 vertical gap=64 pad=96,64,96,64 color/surface/paper
+    frame 270:9571 Frame 1312x566 horizontal gap=32 pad=0,0,0,0
       frame 270:9572 Frame 304x28 vertical gap=0 pad=0,0,0,0
         text 270:9573 [Heading 4, color/text/ink] Starting insight
-      frame 270:9574 Frame 976x562 vertical gap=16 pad=0,0,0,0
+      frame 270:9574 Frame 976x566 vertical gap=16 pad=0,0,0,0
         text 270:9575 [Heading 2, color/text/ink] Workarounds showed us what was missing
         frame 270:9576 Insight takeaway 976x60 vertical gap=16 pad=0,0,0,0
           text 333:44278 [Body, color/text/soft] I interviewed four curriculum leads in Honduras, India, Kenya and South Africa, and watched how they worked.
-        frame 338:2166 Workarounds 976x423 vertical gap=0 pad=16,0,0,0
+        frame 338:2166 Workarounds 976x427 vertical gap=0 pad=16,0,0,0
           frame 338:2167 Frame 976x36 horizontal gap=32 pad=0,0,12,0
             text 338:2168 [Label, color/text/muted] What they did
             text 338:2169 [Label, color/accent/blue] What it told us
@@ -437,14 +452,14 @@ frame 270:9398 Studio / System 1440x8798 vertical gap=0 pad=0,0,0,0 color/surfac
             text 338:2176 [Heading 4, color/text/ink] Typed numbers into titles
             text 338:2177 [Body, color/text/soft] The order mattered as much as the content.
           rectangle 338:2178 Rule at 0,224 976x1 color/line/rule
-          frame 338:2179 Uploaded a few files at  976x96 horizontal gap=32 pad=20,0,20,0
+          frame 338:2179 Uploaded a few files at  976x100 horizontal gap=32 pad=20,0,20,0
             text 338:2180 [Heading 4, color/text/ink] Uploaded a few files at a time, when the internet was better
-            text 338:2181 [Body, color/text/soft] They couldn’t count on a big upload to go through.
-          rectangle 338:2182 Rule at 0,321 976x1 color/line/rule
+            text 338:2181 [Body, color/text/soft] Spotty connections were common and they couldn’t count on a big upload to go through.
+          rectangle 338:2182 Rule at 0,325 976x1 color/line/rule
           frame 338:2183 Rebuilt a whole channel  976x100 horizontal gap=32 pad=20,0,20,0
             text 338:2184 [Heading 4, color/text/ink] Rebuilt a whole channel after it wouldn’t publish
             text 338:2185 [Body, color/text/soft] When something broke, starting over felt safer than fixing it.
-          rectangle 338:2186 Rule at 0,422 976x1 color/line/rule
+          rectangle 338:2186 Rule at 0,426 976x1 color/line/rule
   frame 270:9585 Focus 1440x676 vertical gap=48 pad=96,64,96,64 color/surface/ink
     frame 270:9586 Frame 1312x207 horizontal gap=32 pad=0,0,0,0
       frame 270:9587 Frame 304x28 vertical gap=0 pad=0,0,0,0
