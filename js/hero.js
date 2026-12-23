@@ -1,5 +1,5 @@
 /* Home page hero: a cursor drags "impactful solutions" onto its grid line and
-   the guide lights up. The last line types in as letters from many scripts, then gets typed over
+   the guide lights up. The last line types in as a mix of code and letters from many scripts, then gets typed over
    with the real words. Then the blue word goes through the list once and
    stops where it began.
    With reduced motion on, a calmer version plays: the lines fade in, and the word
@@ -12,12 +12,16 @@
 
   /* Timeline, in ms */
   const IN = 650, NEAR = 1950, SNAP = 2520, DROP = 2950, OUT = 3250, GONE = 4200;
-  /* The last line: type the letters, hold them, then type the words over them.
-     Each slot stays in one script, so neighbors never match and can't spell a word.
-     In order: Devanagari, Arabic, Greek, Khmer, Ethiopic, Thai, Bengali, Korean, Tamil,
-     Cyrillic, Gujarati, Hebrew, Georgian, Burmese. */
+  /* The last line: type the mix, hold it, then type the words over it.
+     Each string is one slot on the line and the characters it goes through. Letters that
+     sit side by side are always from different scripts, so they can't spell a word.
+     Scripts: Devanagari, Arabic, Greek, Hebrew, Khmer, Ethiopic, Cyrillic, Thai, Bengali,
+     Tamil, Georgian, Korean, Gujarati, Burmese. */
   const LAST = 'for complex domains';
-  const SCRIPTS = ['कमलभ', 'عجهق', 'ΩΞΨΦ', 'កមលអ', 'ሀለሰበ', 'กมลฟ', 'কমলঅ', 'ㄱㅎㅁㅊ', 'கமழஅ', 'ЖДЮФ', 'કમલઅ', 'שאמל', 'ქმლდ', 'ပမဝဓ'].map(s => [...s]);
+  const SLOTS = ['कعΩש', '{[<(', '0:#1', 'កሀЖม', 'কΨமქ', '}=>]', 'ㄱאકပ', ';*&%', 'Ξجमለ', 'ลЮមㅎ', '/$1+', 'ழઅမঅ', '()[]', '=>0:', 'Фهლל', 'ሰभฟㅁ', ';}/]'].map(s => [...s]);
+  /* A code character takes .6 of a letter's width. EDGE is where each slot starts, from 0 to 1. */
+  const isCode = SLOTS.map(s => s[0] < '~'), size = isCode.map(c => c ? .6 : 1), all = size.reduce((a, b) => a + b);
+  const EDGE = size.map((_, i) => size.slice(0, i).reduce((a, b) => a + b, 0) / all);
   const TYPE = 3150, TYPED = 3850, FIX = 4100, END = 5100;
   /* The word: hold, highlight, type over it, repeat. KEY is per letter. */
   const WORDS = ['impactful', 'nuanced', 'scalable', 'robust'];
@@ -45,6 +49,10 @@
     m.gx = b.width * .9; m.gy = b.height * .95;                    /* where the cursor holds the block */
     m.sx = h.width - m.x + 40; m.sy = one ? 44 : Math.min(h.height * .3, 260); /* start: off the right edge */
     m.near = Math.max(26, 60 * h.width / 1440);
+    /* Width of the last line after each letter */
+    const was = cd.textContent;
+    m.words = Array.from({ length: LAST.length + 1 }, (_, i) => { cd.textContent = LAST.slice(0, i); return cd.getBoundingClientRect().width; });
+    cd.textContent = was;
     gd.style.left = $('cols').children[one ? 0 : 1].getBoundingClientRect().left - h.left + 'px';
     gd.style.top = top - h.top + 'px';
     gd.style.height = bottom - top + 6 + 'px';
@@ -74,22 +82,32 @@
     lastLine(t);
   }
 
-  /* One fixed-width slot per letter, so the line stays steady as they change */
-  function fill(el, letters) {
-    while (el.children.length > letters.length) el.lastChild.remove();
-    while (el.children.length < letters.length) el.append(document.createElement('i'));
-    letters.forEach((ch, i) => { if (el.children[i].textContent !== ch) el.children[i].textContent = ch; });
+  /* Shows slots from..to. Each has a fixed width, so the line stays steady as they change. */
+  function fill(el, shown, from, to) {
+    while (el.children.length > to - from) el.lastChild.remove();
+    while (el.children.length < to - from) el.append(document.createElement('i'));
+    [...el.children].forEach((e, k) => {
+      const i = from + k;
+      if (e.textContent !== shown[i]) e.textContent = shown[i];
+      e.className = isCode[i] ? 'sym' : '';
+      e.style.width = size[i] / all * m.words[LAST.length] + 'px';
+    });
   }
 
+  /* The mix is exactly as wide as the finished words, and the words cover it from the left */
   function lastLine(v) {
-    const n = LAST.length, slots = SCRIPTS.length, typed = Math.floor(cl(TYPE, TYPED, v) * slots), fixed = Math.floor(cl(FIX, END - 150, v) * n);
-    /* Each letter changes about every 0.4s until it's replaced, a few at a time */
-    const beat = Math.floor(v / 70);
-    const letters = SCRIPTS.map((s, i) => s[Math.floor((beat + i * 5) / 6) % s.length]);
+    const n = LAST.length, count = SLOTS.length, beat = Math.floor(v / 70);
+    const typed = Math.floor(cl(TYPE, TYPED, v) * count), fixed = Math.floor(cl(FIX, END - 150, v) * n);
+    /* Each character changes about every 0.4s until it's covered, a few at a time */
+    const shown = SLOTS.map((s, i) => s[Math.floor((beat + i * 5) / 6) % s.length]);
+    const full = m.words[n], done = m.words[fixed];
+    let next = EDGE.findIndex(e => e * full >= done - 1);
+    if (next < 0 || fixed === n) next = count;
     cx.style.visibility = v < TYPE ? 'hidden' : 'visible';
     cd.textContent = LAST.slice(0, fixed);
-    fill(c0, v < FIX ? letters.slice(0, typed) : []);
-    fill(c1, v < FIX ? [] : letters.slice(Math.ceil(fixed / n * slots)));
+    fill(c0, shown, 0, v < FIX ? typed : 0);
+    fill(c1, shown, v < FIX ? count : next, count);
+    c1.style.marginLeft = v < FIX || next === count ? 0 : EDGE[next] * full - done + 'px';
     cc.style.opacity = v >= TYPE && v < END ? 1 : 0;
   }
 
