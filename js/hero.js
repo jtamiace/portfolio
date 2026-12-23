@@ -22,7 +22,7 @@
   /* A code character takes .6 of a letter's width. EDGE is where each slot starts, from 0 to 1. */
   const isCode = SLOTS.map(s => s[0] < '~'), size = isCode.map(c => c ? .6 : 1), all = size.reduce((a, b) => a + b);
   const EDGE = size.map((_, i) => size.slice(0, i).reduce((a, b) => a + b, 0) / all);
-  const TYPE = 3150, TYPED = 3850, FIX = 4100, END = 5100;
+  const TYPE = 3150, TYPED = 3617, FIX = 3784, END = 4450;
   /* The word: hold, highlight, type over it, repeat. KEY is per letter. */
   const WORDS = ['impactful', 'nuanced', 'scalable', 'robust'];
   /* FIRST is the shorter hold before the first change, once the cursor has left. */
@@ -96,9 +96,9 @@
 
   /* The mix is exactly as wide as the finished words, and the words cover it from the left */
   function lastLine(v) {
-    const n = LAST.length, count = SLOTS.length, beat = Math.floor(v / 70);
-    const typed = Math.floor(cl(TYPE, TYPED, v) * count), fixed = Math.floor(cl(FIX, END - 150, v) * n);
-    /* Each character changes about every 0.4s until it's covered, a few at a time */
+    const n = LAST.length, count = SLOTS.length, beat = Math.floor(v / 47);
+    const typed = Math.floor(cl(TYPE, TYPED, v) * count), fixed = Math.floor(cl(FIX, END - 100, v) * n);
+    /* Each character changes about every 0.3s until it's covered, a few at a time */
     const shown = SLOTS.map((s, i) => s[Math.floor((beat + i * 5) / 6) % s.length]);
     const full = m.words[n], done = m.words[fixed];
     let next = EDGE.findIndex(e => e * full >= done - 1);

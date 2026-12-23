@@ -72,7 +72,7 @@ def check_hero(browser, base):
     for w, h in [(1440, 897), (390, 844)]:
         where, done, seen = f"hero at {w}", 0, set()
         page = open_page(browser, where, f"{base}?motion=full", w, h, clock=True)
-        for ms in (1500, 2700, 3500, 4500, 5300):  # dragging, landed, code typing, words typing over it, done
+        for ms in (1500, 2700, 3400, 4100, 4700):  # dragging, landed, code typing, words typing over it, done
             page.evaluate(f"step({ms - done})")
             done = ms
             page.screenshot(path=OUT / f"hero-{w}-{ms}.png")
