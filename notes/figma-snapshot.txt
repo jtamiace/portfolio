@@ -305,7 +305,7 @@ frame 270:7356 Content creation / System 1440x13526 vertical gap=0 pad=0,0,0,0 c
       frame 270:8053 Frame 2281 944x619 vertical gap=8 pad=0,0,0,0
         image 270:8054 Image 944x590 layers=165 content=184i3dc
         text 270:8175 [Caption, color/text/muted] Right-to-Left (RTL) language support and internationalization standards to ensure the editor is inclusive of non-Western languages.
-  frame 270:8176 Decision 5 1440x2097 horizontal gap=64 pad=96,64,96,64 color/line/rule
+  frame 270:8176 Decision 5 1440x2097 horizontal gap=64 pad=96,64,96,64 color/surface/stage
     frame 270:8177 Frame 304x460 vertical gap=16 pad=24,0,0,0
       text 270:8178 [Heading 1, color/text/ink] Multimedia articles
       text 270:8179 [mixed, #33322f] Our research showed that teachers combine multiple media types in a single lesson to teach a concept effectively. To support that, I designed the **article**: an accessible and responsive content viewer for any supported media to display, whether teacher-created or third-party provided.
@@ -335,7 +335,7 @@ frame 270:7356 Content creation / System 1440x13526 vertical gap=0 pad=0,0,0,0 c
       frame 270:8715 Frame 2281 944x619 vertical gap=8 pad=0,0,0,0
         image 270:8716 Image 944x590 layers=547 content=1tatkrm
         text 270:8992 [Caption, color/text/muted] Resolving collision error cases for syncing content across distributed offline networks
-  frame 270:8993 Decision 7 1440x2097 horizontal gap=64 pad=96,64,96,64 color/line/rule
+  frame 270:8993 Decision 7 1440x2097 horizontal gap=64 pad=96,64,96,64 color/surface/stage
     frame 270:8994 Frame 304x550 vertical gap=16 pad=24,0,0,0
       text 270:8995 [Heading 1, color/text/ink] Free response questions
       text 270:8996 [Body, color/text/soft] Frequently requested by teachers, free response questions help assess critical thinking and give students direct feedback. I designed the feature end to end, across the full lifecycle of a question: a curriculum manager writes it and builds the rubric, a student answers it, and a teacher grades it.
@@ -501,7 +501,7 @@ frame 270:9398 Studio / System 1440x8820 vertical gap=0 pad=0,0,0,0 color/surfac
       frame 270:9798 Frame 2280 944x619 vertical gap=8 pad=0,0,0,0
         image 270:9799 Image / After 944x590 layers=127 content=9phih1
         text 270:9927 [Caption, color/text/muted] 2. Previewing a video: the resource opens alongside, and the library and topic stay in view.
-  frame 270:9928 Decision 2 1440x1454 horizontal gap=64 pad=96,64,96,64 color/line/rule
+  frame 270:9928 Decision 2 1440x1454 horizontal gap=64 pad=96,64,96,64 color/surface/stage
     frame 270:9929 Frame 304x460 vertical gap=16 pad=24,0,0,0
       text 270:9930 [Heading 1, color/text/ink] Saving unfinished work
       text 270:9931 [mixed, #33322f] Auto-save paused when a required field was empty, so a dropped connection could erase work. The team chose to **save everything**, and leave incomplete resources out at publish. I designed how curators find and fix them.

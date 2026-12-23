@@ -80,7 +80,7 @@ The snapshot (`notes/figma-snapshot.txt`) lists each visible layer with its Figm
 - Links within a page ease to their target (`js/scroll.js`). With reduced motion on, the page fades out and back in there instead. The Work link at the bottom of the hero goes to the Kolibri statement, and the one in the nav goes to the projects.
 - Links that leave the site open in a new tab.
 - There are no phone frames in Figma. Below 900px wide, the Kolibri logo sits above its statement instead of beside it.
-- Features alternate between a light background (paper, mockups on tile) and a darker one (line/rule, mockups on stage), light first. On the site the darker one has the class `shade`. Mockup backgrounds are part of the exported picture, so if features are added or reordered, re-export the ones that switch. The image border is CSS on the site.
+- Features alternate between a light background (paper, mockups on tile) and a darker one (stage, mockups on line/rule), light first. On the site the darker one has the class `shade`. Mockup backgrounds are part of the exported picture, so if features are added or reordered, re-export the ones that switch. The image border is CSS on the site.
 - The product images are exported from Figma as pictures. The process diagram in the Studio case study is built in HTML.
 
 ## Sync log
@@ -108,3 +108,4 @@ The snapshot (`notes/figma-snapshot.txt`) lists each visible layer with its Figm
 - 2026-12-22: Sync. Free response questions (Content creation): learner view replaces the reports mockup and sits second, new description, "Passed on" note removed. The reports mockup is hidden in Figma. Home: hero facts reordered (experience, expertise, location), "difficult constraints" in About. Snapping case studies on Home were tried on staging and discarded (code is in commit 386e12e).
 - 2026-12-22: Published from staging. Features in both case studies have alternating full-width backgrounds, 64px between text and images, 944px images with a line/rule border, and descriptions that hold in the middle of the window. Both final frames updated to match. Copy edits from the final frames: "D2C" removed from Home expertise, and two lines in Studio (Context, and the first Starting insight card).
 - 2026-12-22: Sync. "For complex domains" animates 50% faster: 1.3s from the first symbol to the finished words (was 1.95s). The blue word starts changing that much sooner too. No Figma changes.
+- 2026-12-22: Sync. Darker features corrected: stage behind the section, line/rule behind the mockups (they were swapped). Final frames updated to match.

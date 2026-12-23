@@ -132,13 +132,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 figure img { width: 100%; background: var(--color-surface-stage); }
 figcaption { margin-top: var(--space-8); }
 /* Features alternate between two full-width backgrounds, so it's clear which images belong to which.
-   .shade is the darker one, in the line/rule color. Its mockups sit on stage, and the ones in lighter features sit on tile. */
+   .shade is the darker one, in the stage color. Its mockups sit on line/rule, and the ones in lighter features sit on tile. */
 .feature { padding-bottom: var(--section); }
-.feature.shade { border-image: linear-gradient(var(--color-line-rule) 0 0) fill 0 / 0 / 0 100vw; } /* reaches both edges of the window */
+.feature.shade { border-image: linear-gradient(var(--color-surface-stage) 0 0) fill 0 / 0 / 0 100vw; } /* reaches both edges of the window */
 :not(.feature) + .feature.shade { margin-top: var(--section); }
 .feature:not(.shade) + .section:not(.feature) { padding-top: 0; }
 .feature img { outline: 1px solid var(--color-line-rule); outline-offset: -1px; }
-.feature:not(.shade) img { background: var(--color-surface-tile); }
+.feature img { background: var(--color-surface-tile); }
+.feature.shade img { background: var(--color-line-rule); }
 
 .focus { margin-top: var(--section); padding-block: var(--section); background: var(--color-surface-ink); color: var(--color-text-on-ink); }
 .focus .body { color: inherit; }
