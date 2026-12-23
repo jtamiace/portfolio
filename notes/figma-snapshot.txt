@@ -46,12 +46,13 @@ frame 270:6806 Home / System 1440x5446 vertical gap=0 pad=0,0,0,0 color/surface/
     text 270:6811 [Display, color/text/ink] at 60,280 Senior Product Designer who ships
     text 270:6812 [Display, ] at 512,358 impactful solutions
     text 270:6813 [Display, color/text/ink] at 512,436 for complex domains
-    text 270:6814 [Small, color/text/ink] at 64,712 San Diego
-    frame 270:6815 Email with copy 216x24 horizontal gap=8 pad=0,0,0,0
-      text 270:6816 [Small, color/accent/blue] hello@jessicaaceret.com
-      frame 270:6817 copy-regular-full 1 22x22
-    text 270:6819 [Small, color/text/ink] at 512,712 11+ years leading Design with cross-functional teams to create tangible value
-    text 270:6820 [Small, color/text/ink] at 960,712 Expertise: Nonprofit, 0-to-1 at startups, EdTech, B2B, B2B2C, D2C, Accessibility, Inclusive Design
+    group 316:43008 Group 1005 216x48
+      text 270:6814 [Small, color/text/ink] at 960,712 San Diego
+      frame 270:6815 Email with copy 216x24 horizontal gap=8 pad=0,0,0,0
+        text 270:6816 [Small, color/accent/blue] hello@jessicaaceret.com
+        frame 270:6817 copy-regular-full 1 22x22
+    text 270:6819 [Small, color/text/ink] at 64,712 11+ years leading Design with cross-functional teams to create tangible value
+    text 270:6820 [Small, color/text/ink] at 512,712 Expertise: Nonprofit, 0-to-1 at startups, EdTech, B2B, B2B2C, D2C, Accessibility, Inclusive Design
     rectangle 270:6821 Alignment guide at 496,358 1x408 color/accent/blue
     line 270:6822 Guide end at 493,361 9x0
     line 270:6823 Guide end at 493,355 9x0
@@ -109,7 +110,7 @@ frame 270:6806 Home / System 1440x5446 vertical gap=0 pad=0,0,0,0 color/surface/
   frame 270:7309 About 1440x760 horizontal gap=32 pad=0,64,192,64
     text 270:7310 [Heading 3, color/text/ink] About
     frame 270:7311 About text 864x568 vertical gap=24 pad=0,0,0,0
-      text 270:7312 [Lead, color/text/ink] With a background in Cognitive Science and Sociology, my approach to Design is research-driven and humanistic. For 11 years, I’ve designed tools for underserved communities globally, where technology meets urgent & challenging human conditions. I bring deep experience in shipping design work that bridges user needs, business needs, and what’s feasible to build under highly challenging constraints.
+      text 270:7312 [Lead, color/text/ink] With a background in Cognitive Science and Sociology, my approach to Design is research-driven and humanistic. For 11 years, I’ve designed tools for underserved communities globally, where technology meets urgent & challenging human conditions. I bring deep experience in shipping design work that bridges user needs, business needs, and what’s feasible to build under difficult constraints.
       text 270:7313 [Lead, color/text/ink] To me, Design is a facilitation practice as much as it is about craft. I connect the dots not only for the product problem at hand, but also in how I connect with teams to find alignment on the best path forward.
       frame 270:7314 Skills and stack 864x200 horizontal gap=32 pad=24,0,24,0
         frame 270:7315 Skills 416x152 vertical gap=8 pad=0,0,0,0
@@ -320,7 +321,7 @@ frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 c
         image 270:8267 Image 976x610 layers=270 content=19tolf4
         text 270:8474 [Caption, color/text/muted] Audio: transcript and language selection, mobile friendly controls display that is fixed on scroll
   frame 270:8475 Decision 6 1440x2061 horizontal gap=32 pad=96,64,0,64
-    frame 270:8476 Frame 304x550 vertical gap=16 pad=24,0,0,0
+    frame 270:8476 Frame 304x610 vertical gap=16 pad=24,0,0,0
       text 270:8477 [Heading 1, color/text/ink] Custom files in Kolibri Lessons
       text 270:8478 [Body, color/text/soft] A flagship feature: rather than wait weeks for admins to update, teachers can attach custom files directly to lessons, giving students access to timely, personalized learning materials. Because Kolibri runs on an offline school network, this requires careful sync UX and clear status or error messaging for lower-literacy users.
     frame 270:8479 Frame 976x1965 vertical gap=24 pad=0,0,0,0
@@ -335,23 +336,20 @@ frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 c
         image 270:8716 Image 976x610 layers=547 content=1sde2f8
         text 270:8992 [Caption, color/text/muted] Resolving collision error cases for syncing content across distributed offline networks
   frame 270:8993 Decision 7 1440x2061 horizontal gap=32 pad=96,64,0,64
-    frame 270:8994 Frame 304x488 vertical gap=16 pad=24,0,0,0
+    frame 270:8994 Frame 304x550 vertical gap=16 pad=24,0,0,0
       text 270:8995 [Heading 1, color/text/ink] Free response questions
-      text 270:8996 [Body, color/text/soft] Frequently requested by teachers, free response questions help assess critical thinking, offer direct feedback, and deepen engagement with students.
-      frame 270:8997 Frame 304x72 vertical gap=0 pad=0,0,0,0
-        text 270:8998 [Label, color/text/muted] Passed on
-        text 270:8999 [Small, color/text/muted] As an offline platform, we passed on supporting links
+      text 270:8996 [Body, color/text/soft] Frequently requested by teachers, free response questions help assess critical thinking and give students direct feedback. I designed the feature end to end, across the full lifecycle of a question: a curriculum manager writes it and builds the rubric, a student answers it, and a teacher grades it.
     frame 270:9000 Frame 976x1965 vertical gap=24 pad=0,0,0,0
       frame 270:9001 Frame 976x639 vertical gap=24 pad=0,0,0,0
         frame 270:9002 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
           image 270:9003 Image 976x610 layers=257 content=1d6x5pw
           text 270:9183 [Caption, color/text/muted] Rubric creator - define qualitative meaning to scores, assign points. Grading flexibility: rubric table, criteria list, no rubric (feedback box)
+      frame 270:9238 Frame 2281 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:9239 Image 976x610 layers=269 content=k3sy3l
+        text 270:9367 [Caption, color/text/muted] Learner view - write and format a response with the rich text editor, attach files
       frame 270:9184 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
         image 270:9185 Image 976x610 layers=120 content=q44a9h
         text 270:9237 [Caption, color/text/muted] Grading with rubric - seamless viewing and assigning of rubric score. Ability to view reports and grading progress status
-      frame 270:9238 Frame 2281 976x639 vertical gap=8 pad=0,0,0,0
-        image 270:9239 Image 976x610 layers=208 content=k1dw7j
-        text 270:9367 [Caption, color/text/muted] Reports - view trends and patterns from the defined rubric and feedback, with the ability to drill down into specific details
   frame 270:9368 Looking back 1440x456 horizontal gap=32 pad=96,64,96,64
     frame 270:9369 Frame 304x28 vertical gap=0 pad=0,0,0,0
       text 270:9370 [Heading 4, color/text/ink] Reflections

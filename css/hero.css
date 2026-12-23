@@ -52,7 +52,6 @@
   .hero h1 { margin: clamp(56px, 16vw, 88px) 0 0; font-size: clamp(24px, 8vw, 46px); line-height: 1.12; }
   .hero .mv, .hero .l4 { margin-left: 0; }
   .facts { position: static; display: flex; flex-direction: column; gap: 24px; margin-top: clamp(56px, 16vw, 88px); font-size: 16px; }
-  .facts p:nth-child(1) { order: 3; }
   .to-work { position: static; margin: 32px 0 0 -8px; }
   .cur b { left: auto; right: 70%; } /* tag sits left of the cursor so the screen edge can't cut it */
   .cols { inset: 0 var(--margin); grid-template-columns: 1fr; } .cols i { margin-left: -9px; } .cols i + i { display: none; }

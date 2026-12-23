@@ -128,7 +128,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tag { flex: none; padding: 5px 12px; border-radius: 40px; font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #1c3a4c; background: #90f4aa; }
 .tag.dev { background: #fde9c8; }
 .feature .text > .body { margin-top: var(--space-16); }
-.passed { margin-top: var(--space-16); color: var(--color-text-muted); }
 .figures { display: grid; gap: var(--space-24); }
 figure img { width: 100%; background: var(--color-surface-stage); }
 figcaption { margin-top: var(--space-8); }
