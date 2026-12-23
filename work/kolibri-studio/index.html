@@ -11,7 +11,7 @@
   <link rel="icon" href="../../images/favicon.svg?v=83400f18" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png?v=5519d652">
   <link rel="preload" href="../../fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../css/site.css?v=2ef33a38">
+  <link rel="stylesheet" href="../../css/site.css?v=c8f5c1e4">
   <script src="../../js/scroll.js?v=d5f93a8e" defer></script>
   <script src="../../js/center.js?v=b8c84cd2" defer></script>
 </head>
@@ -36,10 +36,10 @@
     <section class="section wrap">
       <h2 class="heading-3">At a glance</h2>
       <div class="glance">
-        <div><h3 class="label">Context</h3><p class="small">On Kolibri Studio, curriculum teams build the libraries that reach offline classrooms in 220+ countries. One channel can hold thousands of resources.</p></div>
-        <div><h3 class="label">Problem</h3><p class="small">Curators kept losing their place. Checking whether one video fit the curriculum meant covering up the library it belonged to.</p></div>
-        <div><h3 class="label">What I did</h3><p class="small">Interviewed curators, mapped how they build libraries, and redesigned the channel editor, error handling and offline states.</p></div>
-        <div><h3 class="label">Impact</h3><p class="small">The new topic tree and error flags are still how Studio works today.</p></div>
+        <div><h3 class="label">Context</h3><p class="small">Kolibri Studio is where curriculum teams build libraries for offline classrooms in 220+ countries. By 2018 it was still in beta, with about 1,500 accounts.</p></div>
+        <div><h3 class="label">Problem</h3><p class="small">People used Studio in ways we hadn’t planned for, and our team didn’t agree on who we were designing for. We couldn’t decide which tradeoffs to make.</p></div>
+        <div><h3 class="label">What I did</h3><p class="small">Proposed research, interviewed curriculum managers, mapped their process, and redesigned the library editor, error handling and offline states.</p></div>
+        <div><h3 class="label">Impact</h3><p class="small">Made Studio’s core workflow easier to manage at scale, with less risk of losing work. Curators can handle thousands of items without having to keep track of them all in their heads.</p></div>
       </div>
     </section>
 
@@ -47,12 +47,14 @@
       <div class="row">
         <div><h2 class="heading-4">Starting insight</h2></div>
         <div class="stack">
-          <h3 class="heading-2">Curators were patching together a fragmented experience</h3>
-          <p class="body after">We’d assumed curators built libraries topic by topic, one at a time. My interviews with three curriculum leads in Honduras, South Africa and Kenya showed they outlined the whole thing first, then worked around the editor to fill the gaps.</p>
-          <div class="tiles">
-            <div class="tile"><h3 class="heading-4">All three used spreadsheets and documents outside of Kolibri to aid their planning.</h3></div>
-            <div class="tile"><h3 class="heading-4">Two left empty folders as reminders of what was missing.</h3></div>
-            <div class="tile"><h3 class="heading-4">One spent up to 10 hours a day moving and relabeling content.</h3></div>
+          <h3 class="heading-2">Workarounds showed us what was missing</h3>
+          <p class="body">I interviewed four curriculum leads in Honduras, India, Kenya and South Africa, and watched how they worked.</p>
+          <div class="pairs" role="table" aria-label="Workarounds and what they told us">
+            <div class="head" role="row"><p class="label muted" role="columnheader">What they did</p><p class="label blue" role="columnheader">What it told us</p></div>
+            <div role="row"><p class="heading-4" role="cell">Planned in spreadsheets, then rebuilt the outline in Studio as empty folders</p><p class="body" role="cell">They needed to see the whole library while they filled in one part.</p></div>
+            <div role="row"><p class="heading-4" role="cell">Typed numbers into titles</p><p class="body" role="cell">The order mattered as much as the content.</p></div>
+            <div role="row"><p class="heading-4" role="cell">Uploaded a few files at a time, when the internet was better</p><p class="body" role="cell">They couldn’t count on a big upload to go through.</p></div>
+            <div role="row"><p class="heading-4" role="cell">Rebuilt a whole channel after it wouldn’t publish</p><p class="body" role="cell">When something broke, starting over felt safer than fixing it.</p></div>
           </div>
         </div>
       </div>
@@ -65,6 +67,7 @@
         <div class="stack">
           <h3 class="heading-2">The solution didn’t need to do <em>everything</em></h3>
           <p class="body">The process of building a library spanned many tasks, tools, and roles. I mapped the end-to-end library-building process to pinpoint where Studio could add the most value alongside curators' existing tools.</p>
+          <h3 class="heading-3">Priority: build the library, the biggest usability/time bottleneck</h3>
           <div class="far">
           <ol class="stages">
             <li>Map the curriculum<span class="sr">, passed on</span><i></i></li>
@@ -80,7 +83,6 @@
             <div><h4 class="label">Sequence</h4><p>Put it all in teaching order</p></div>
           </div>
           </div>
-          <div class="far"><h3 class="heading-3">Priority: build the library</h3><p class="body">Curators already did this work in Studio, and it was where the editor was slowing them down.</p></div>
         </div>
       </div>
       </div>
@@ -91,8 +93,8 @@
         <div><h2 class="heading-4">Design goals</h2></div>
         <div class="stack">
           <div class="tiles">
-            <div class="tile"><p class="label blue">Goal 1</p><h3 class="heading-4">Maintain context</h3><p class="small">Help curators see the big picture of what their entire library is doing, while making changes to individual resources</p></div>
-            <div class="tile"><p class="label blue">Goal 2</p><h3 class="heading-4">Prevent data loss</h3><p class="small">Spotty internet connection is common for our audience, and users sometimes lost a lot of work</p></div>
+            <div class="tile"><p class="label blue">Goal 1</p><h3 class="heading-4">Maintain context</h3><p class="small">Help curators see the themes across the libraries they’re building as they make changes to individual resources</p></div>
+            <div class="tile"><p class="label blue">Goal 2</p><h3 class="heading-4">Prevent data loss</h3><p class="small">Help curators trust that their work is saved, even when the internet drops or a resource isn't finished</p></div>
             <div class="tile outlined"><p class="label muted">Constraint</p><h3 class="heading-4">Vue.js migration</h3><p class="small">Engineering was updating the entire front-end to Vue.js. We prioritized high-impact UX to protect development timeline</p></div>
           </div>
         </div>
@@ -173,7 +175,7 @@
       <div class="row">
         <div><h2 class="heading-4">Reflections</h2></div>
         <div class="stack">
-          <p class="body">It’s always easy to fit “one more thing” in. This project taught me the importance of being decisive about what a tool should be great at, and asking the right research and design questions to set up a strong directional foundation. This process sparked many product discussions about what Kolibri Studio’s unique value provides in the complex landscape of curriculum alignment, and making that work for any curriculum in any nation.</p>
+          <p class="body">It’s always easy to fit “one more thing” in. I learned to settle who a tool is for, and what it should be great at, before adding to it. Even after we agreed, it was easy to drift, so it helped to have it written down.</p>
         </div>
       </div>
     </section>

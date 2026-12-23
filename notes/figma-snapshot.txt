@@ -370,7 +370,7 @@ frame 270:7356 Content creation / System 1440x13526 vertical gap=0 pad=0,0,0,0 c
         text 270:9397 [Caption, color/text/on-ink-muted] Resume
 
 # Studio / System
-frame 270:9398 Studio / System 1440x8820 vertical gap=0 pad=0,0,0,0 color/surface/paper
+frame 270:9398 Studio / System 1440x8798 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:9399 Nav 1440x72 horizontal gap=0 pad=24,64,24,64
     frame 299:3539 Name and mark 30x30 horizontal gap=12 pad=0,0,0,0
       instance 299:3540 Logo at 0,0 30x30:
@@ -403,41 +403,56 @@ frame 270:9398 Studio / System 1440x8820 vertical gap=0 pad=0,0,0,0 color/surfac
       frame 270:9554 Frame 304x169 vertical gap=12 pad=0,0,0,0
         rectangle 270:9555 Rule at 0,0 304x1 color/surface/ink
         text 270:9556 [Label, color/text/ink] Context
-        text 270:9557 [Small, color/text/soft] On Kolibri Studio, curriculum teams build the libraries that reach offline classrooms in 220+ countries. One channel can hold thousands of resources.
-      frame 270:9558 Frame 304x145 vertical gap=12 pad=0,0,0,0
+        text 270:9557 [Small, color/text/soft] Kolibri Studio is where curriculum teams build libraries for offline classrooms in 220+ countries. By 2018 it was still in beta, with about 1,500 accounts.
+      frame 270:9558 Frame 304x169 vertical gap=12 pad=0,0,0,0
         rectangle 270:9559 Rule at 0,0 304x1 color/surface/ink
         text 270:9560 [Label, color/text/ink] Problem
-        text 270:9561 [Small, color/text/soft] Curators kept losing their place. Checking whether one video fit the curriculum meant covering up the library it belonged to.
-      frame 270:9562 Frame 304x145 vertical gap=12 pad=0,0,0,0
+        text 270:9561 [Small, color/text/soft] People used Studio in ways we hadn’t planned for, and our team didn’t agree on who we were designing for. We couldn’t decide which tradeoffs to make.
+      frame 270:9562 Frame 304x169 vertical gap=12 pad=0,0,0,0
         rectangle 270:9563 Rule at 0,0 304x1 color/surface/ink
         text 270:9564 [Label, color/text/ink] What I did
-        text 270:9565 [Small, color/text/soft] Interviewed curators, mapped how they build libraries, and redesigned the channel editor, error handling and offline states.
-      frame 270:9566 Frame 304x97 vertical gap=12 pad=0,0,0,0
+        text 270:9565 [Small, color/text/soft] Proposed research, interviewed curriculum managers, mapped their process, and redesigned the library editor, error handling and offline states.
+      frame 270:9566 Frame 304x169 vertical gap=12 pad=0,0,0,0
         rectangle 270:9567 Rule at 0,0 304x1 color/surface/ink
         text 270:9568 [Label, color/text/ink] Impact
-        text 270:9569 [Small, color/text/soft] The new topic tree and error flags are still how Studio works today.
-  frame 270:9570 Insight 1440x644 vertical gap=64 pad=96,64,96,64 color/surface/paper
-    frame 270:9571 Frame 1312x452 horizontal gap=32 pad=0,0,0,0
+        text 270:9569 [Small, color/text/soft] Made Studio’s core workflow easier to manage at scale, with less risk of losing work. Curators can handle thousands of items without having to keep track of them all in their heads.
+  frame 270:9570 Insight 1440x754 vertical gap=64 pad=96,64,96,64 color/surface/paper
+    frame 270:9571 Frame 1312x562 horizontal gap=32 pad=0,0,0,0
       frame 270:9572 Frame 304x28 vertical gap=0 pad=0,0,0,0
         text 270:9573 [Heading 4, color/text/ink] Starting insight
-      frame 270:9574 Frame 976x452 vertical gap=16 pad=0,0,0,0
-        text 270:9575 [Heading 2, color/text/ink] Curators were patching together a fragmented experience
-        frame 270:9576 Insight takeaway 976x114 vertical gap=0 pad=24,0,0,0
-          text 270:9577 [Body, color/text/soft] We’d assumed curators built libraries topic by topic, one at a time. My interviews with three curriculum leads in Honduras, South Africa and Kenya showed they outlined the whole thing first, then worked around the editor to fill the gaps.
-        frame 270:9578 Evidence 976x212 horizontal gap=32 pad=24,0,0,0
-          frame 270:9579 Frame 304x188 vertical gap=12 pad=24,24,24,24 color/surface/tile
-            text 270:9580 [Heading 4, color/text/ink] All three used spreadsheets and documents outside of Kolibri to aid their planning.
-          frame 270:9581 Frame 304x188 vertical gap=12 pad=24,24,24,24 color/surface/tile
-            text 270:9582 [Heading 4, color/text/ink] Two left empty folders as reminders of what was missing.
-          frame 270:9583 Frame 304x188 vertical gap=12 pad=24,24,24,24 color/surface/tile
-            text 270:9584 [Heading 4, color/text/ink] One spent up to 10 hours a day moving and relabeling content.
-  frame 270:9585 Focus 1440x718 vertical gap=48 pad=96,64,96,64 color/surface/ink
-    frame 270:9586 Frame 1312x123 horizontal gap=32 pad=0,0,0,0
+      frame 270:9574 Frame 976x562 vertical gap=16 pad=0,0,0,0
+        text 270:9575 [Heading 2, color/text/ink] Workarounds showed us what was missing
+        frame 270:9576 Insight takeaway 976x60 vertical gap=16 pad=0,0,0,0
+          text 333:44278 [Body, color/text/soft] I interviewed four curriculum leads in Honduras, India, Kenya and South Africa, and watched how they worked.
+        frame 338:2166 Workarounds 976x423 vertical gap=0 pad=16,0,0,0
+          frame 338:2167 Frame 976x36 horizontal gap=32 pad=0,0,12,0
+            text 338:2168 [Label, color/text/muted] What they did
+            text 338:2169 [Label, color/accent/blue] What it told us
+          rectangle 338:2170 Rule at 0,52 976x1 color/surface/ink
+          frame 338:2171 Planned in spreadsheets, 976x100 horizontal gap=32 pad=20,0,20,0
+            text 338:2172 [Heading 4, color/text/ink] Planned in spreadsheets, then rebuilt the outline in Studio as empty folders
+            text 338:2173 [Body, color/text/soft] They needed to see the whole library while they filled in one part.
+          rectangle 338:2174 Rule at 0,153 976x1 color/line/rule
+          frame 338:2175 Typed numbers into title 976x70 horizontal gap=32 pad=20,0,20,0
+            text 338:2176 [Heading 4, color/text/ink] Typed numbers into titles
+            text 338:2177 [Body, color/text/soft] The order mattered as much as the content.
+          rectangle 338:2178 Rule at 0,224 976x1 color/line/rule
+          frame 338:2179 Uploaded a few files at  976x96 horizontal gap=32 pad=20,0,20,0
+            text 338:2180 [Heading 4, color/text/ink] Uploaded a few files at a time, when the internet was better
+            text 338:2181 [Body, color/text/soft] They couldn’t count on a big upload to go through.
+          rectangle 338:2182 Rule at 0,321 976x1 color/line/rule
+          frame 338:2183 Rebuilt a whole channel  976x100 horizontal gap=32 pad=20,0,20,0
+            text 338:2184 [Heading 4, color/text/ink] Rebuilt a whole channel after it wouldn’t publish
+            text 338:2185 [Body, color/text/soft] When something broke, starting over felt safer than fixing it.
+          rectangle 338:2186 Rule at 0,422 976x1 color/line/rule
+  frame 270:9585 Focus 1440x676 vertical gap=48 pad=96,64,96,64 color/surface/ink
+    frame 270:9586 Frame 1312x207 horizontal gap=32 pad=0,0,0,0
       frame 270:9587 Frame 304x28 vertical gap=0 pad=0,0,0,0
         text 270:9588 [Heading 4, color/text/on-ink] Choosing priorities
-      frame 270:9589 Frame 976x123 vertical gap=16 pad=0,0,0,0
+      frame 270:9589 Frame 976x207 vertical gap=32 pad=0,0,0,0
         text 270:9590 [mixed, #fbfaf7] **The solution didn’t need to do ****everything**
-        text 270:9591 [Body, color/text/on-ink] The process of building a library spanned many tasks, tools, and roles. I mapped the end-to-end library-building process to pinpoint where Studio could add the most value alongside curators' existing tools.
+        text 333:44260 [Body, color/text/on-ink] The process of building a library spanned many tasks, tools, and roles. I mapped the end-to-end library-building process to pinpoint where Studio could add the most value alongside curators' existing tools.
+        text 333:44276 [Heading 3, color/text/on-ink] Priority: build the library, the biggest usability/time bottleneck
     frame 270:9592 Process figure 1312x229 horizontal gap=0 pad=0,0,0,336
       frame 270:9593 Figure: zoom in 976x229 vertical gap=0 pad=0,0,0,0
         frame 270:9594 Labels 976x32 horizontal gap=8 pad=0,0,8,0
@@ -469,10 +484,6 @@ frame 270:9398 Studio / System 1440x8820 vertical gap=0 pad=0,0,0,0 color/surfac
             frame 270:9629 Sequence 214x52 vertical gap=4 pad=0,0,0,0
               text 270:9630 [Label, color/text/on-ink] Sequence
               text 270:9631 [Small, color/text/on-ink] Put it all in teaching order
-    frame 270:9632 What we focused on 1312x78 horizontal gap=0 pad=0,0,0,336
-      frame 270:9633 Text 976x78 vertical gap=12 pad=0,0,0,0
-        text 270:9634 [Heading 3, color/text/on-ink] Priority: build the library
-        text 270:9635 [Body, color/text/on-ink] Curators already did this work in Studio, and it was where the editor was slowing them down.
   frame 270:9636 Goals and constraint 1440x322 horizontal gap=32 pad=96,64,0,64
     frame 270:9637 Label 304x28 vertical gap=12 pad=0,0,0,0
       text 270:9638 [Heading 4, color/text/ink] Design goals
@@ -481,11 +492,11 @@ frame 270:9398 Studio / System 1440x8820 vertical gap=0 pad=0,0,0,0 color/surfac
         frame 270:9641 Goal 1 304x226 vertical gap=12 pad=24,24,24,24 color/surface/tile
           text 270:9642 [Label, color/accent/blue] Goal 1
           text 270:9643 [Heading 4, color/text/ink] Maintain context
-          text 270:9644 [Small, color/text/soft] Help curators see the big picture of what their entire library is doing, while making changes to individual resources
+          text 270:9644 [Small, color/text/soft] Help curators see the themes across the libraries they’re building as they make changes to individual resources
         frame 270:9645 Goal 2 304x226 vertical gap=12 pad=24,24,24,24 color/surface/tile
           text 270:9646 [Label, color/accent/blue] Goal 2
           text 270:9647 [Heading 4, color/text/ink] Prevent data loss
-          text 270:9648 [Small, color/text/soft] Spotty internet connection is common for our audience, and users sometimes lost a lot of work
+          text 270:9648 [Small, color/text/soft] Help curators trust that their work is saved, even when the internet drops or a resource isn't finished
         frame 270:9649 Constraint 304x226 vertical gap=12 pad=24,24,24,24
           text 270:9650 [Label, color/text/muted] Constraint
           text 270:9651 [Heading 4, color/text/ink] Vue.js migration
@@ -560,11 +571,11 @@ frame 270:9398 Studio / System 1440x8820 vertical gap=0 pad=0,0,0,0 color/surfac
           frame 270:10432 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0
             text 270:10433 [Label, color/text/ink] Channel details
             text 270:10434 [Caption, color/text/soft] Designed by a colleague
-  frame 270:10435 Looking back 1440x342 horizontal gap=32 pad=96,64,96,64
+  frame 270:10435 Looking back 1440x252 horizontal gap=32 pad=96,64,96,64
     frame 270:10436 Frame 304x28 vertical gap=0 pad=0,0,0,0
       text 270:10437 [Heading 4, color/text/ink] Reflections
-    frame 270:10438 Frame 976x150 vertical gap=24 pad=0,0,0,0
-      text 270:10439 [Body, color/text/soft] It’s always easy to fit “one more thing” in. This project taught me the importance of being decisive about what a tool should be great at, and asking the right research and design questions to set up a strong directional foundation. This process sparked many product discussions about what Kolibri Studio’s unique value provides in the complex landscape of curriculum alignment, and making that work for any curriculum in any nation.
+    frame 270:10438 Frame 976x60 vertical gap=24 pad=0,0,0,0
+      text 270:10439 [Body, color/text/soft] It’s always easy to fit “one more thing” in. I learned to settle who a tool is for, and what it should be great at, before adding to it. Even after we agreed, it was easy to drift, so it helped to have it written down.
   frame 270:10440 Next 1440x473 vertical gap=64 pad=64,64,64,64 color/surface/ink
     frame 270:10441 Frame 2294 1312x260 horizontal gap=0 pad=0,0,0,0
       frame 270:10442 Frame 892x156 vertical gap=12 pad=0,0,0,0

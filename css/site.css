@@ -120,6 +120,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tile { padding: var(--space-24); background: var(--color-surface-tile); }
 .tile > * + * { margin-top: var(--space-12); }
 .tile.outlined { background: none; box-shadow: inset 0 0 0 1px var(--color-line-rule); }
+/* Two columns of matched statements. On phones each pair stacks, with its label repeated. */
+.stack > .pairs { margin-top: var(--space-32); }
+.pairs > div { display: grid; gap: var(--space-12) var(--space-32); padding-block: 20px; border-bottom: 1px solid var(--color-line-rule); }
+.pairs > .head { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+.pairs > .head + div { border-top: 1px solid var(--color-text-ink); }
+.pairs .body::before { content: "What it told us" / ""; display: block; font-weight: 500; font-size: 14px; color: var(--color-accent-blue); }
 .methods { margin-top: var(--space-24); max-width: 304px; }
 .methods ol { list-style: decimal; padding-left: 1.5em; margin-top: var(--space-8); }
 .shipped { display: grid; gap: var(--space-16); margin-top: var(--space-32); }
@@ -150,7 +156,7 @@ figcaption { margin-top: var(--space-8); }
 .stages .chosen i { background: var(--color-accent-blue); }
 .steps { position: relative; display: grid; gap: var(--space-24); padding: var(--space-24); margin-top: var(--space-16); background: var(--color-accent-blue); }
 .steps .label { margin-bottom: var(--space-4); }
-.focus .far > .body { margin-top: var(--space-12); }
+.focus .stack > .body, .focus .stack > .heading-3 { margin-top: var(--space-32); }
 
 .next { background: var(--color-surface-ink); color: var(--color-text-on-ink); padding-block: clamp(48px, 4.45vw, 64px); }
 .next > .wrap > a { display: grid; gap: var(--space-32); align-items: center; text-decoration: none; margin-bottom: clamp(48px, 4.45vw, 64px); }
@@ -171,6 +177,9 @@ figcaption { margin-top: var(--space-8); }
   .glance { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .glance .small { max-width: 290px; }
   .row { grid-template-columns: minmax(0, 304fr) minmax(0, 976fr); }
+  .pairs > div { grid-template-columns: 1fr 1fr; }
+  .pairs > .head { position: static; width: auto; height: auto; padding: 0 0 var(--space-12); clip-path: none; border-bottom: 0; }
+  .pairs .body::before { content: none; }
   .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-32); }
   .feature .row { grid-template-columns: minmax(0, 304fr) minmax(0, 944fr); column-gap: clamp(32px, 4.45vw, 64px); }
   .feature .text { padding-top: var(--space-24); }
