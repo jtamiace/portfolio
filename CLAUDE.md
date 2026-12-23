@@ -32,6 +32,10 @@ How this site stays in step with its Figma file. Read this before changing anyth
 
 Run `python3 tools/stamp.py` before every push that changes a page, stylesheet, script or image. Without it, browsers can show a new page with an old saved stylesheet.
 
+After every push, run `python3 tools/wait_for_live.py`. It stops as soon as GitHub has published the commit, usually in 30 to 60 seconds. Don't wait a fixed number of minutes. When opening the page to check it, add something new to the address (like `?b=2`) so the browser doesn't show a saved copy.
+
+Match the checking to the change. A word or color change needs one look at the page. A new layout or animation needs all the screen sizes.
+
 If Jess asks for a site change without saying "sync" or "stage", ask which one before doing any work. One short question is enough.
 
 ### "sync": final frames to the live site, right away
