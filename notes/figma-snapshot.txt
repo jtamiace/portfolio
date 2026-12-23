@@ -35,7 +35,7 @@ variable space/96: 96
 variable space/192: 192
 
 # Home / System
-frame 270:6806 Home / System 1440x5422 vertical gap=0 pad=0,0,0,0 color/surface/paper
+frame 270:6806 Home / System 1440x5446 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:6807 Hero / Version 10: one alignment guide 1440x897 color/surface/paper
     rectangle 278:2216 Column line 1 at 48,0 1x860 GRADIENT_LINEAR
     rectangle 278:2217 Column line 2 at 496,0 1x860 GRADIENT_LINEAR
@@ -76,19 +76,19 @@ frame 270:6806 Home / System 1440x5422 vertical gap=0 pad=0,0,0,0 color/surface/
       frame 301:3573 Google.org 416x60 vertical gap=8 pad=0,0,0,0
         text 301:3574 [Heading 4, color/text/ink] Google.org
         text 301:3575 [Small, color/text/muted] $5M grant, 2017
-  frame 270:6892 Work 1440x2264 vertical gap=192 pad=96,64,192,64
-    frame 270:6893 Project / Global libraries 1312x904 vertical gap=48 pad=0,0,0,0
+  frame 270:6892 Work 1440x2288 vertical gap=192 pad=96,64,192,64
+    frame 270:6893 Project / Global libraries 1312x928 vertical gap=48 pad=0,0,0,0
       image 270:6894 Image 1312x620 layers=469 content=14es8q2
       frame 270:7139 Title row 1175x60 horizontal gap=24 pad=0,0,0,0
         text 270:7140 [Heading 1, color/text/ink] Shaping global libraries for local classrooms
         frame 270:7141 Icon/arrow-right 48x48
-      frame 270:7143 Details 1312x128 horizontal gap=32 pad=0,0,0,0
-        frame 270:7144 What I did 416x128 vertical gap=8 pad=0,0,0,0
+      frame 270:7143 Details 1312x152 horizontal gap=32 pad=0,0,0,0
+        frame 270:7144 What I did 416x152 vertical gap=8 pad=0,0,0,0
           text 270:7145 [Label, color/text/ink] What I did
-          text 270:7146 [Small, color/text/soft] Synthesized five years of user feedback, conducted follow up user research, ran problem-framing and prioritization workshops with 15 stakeholders, designed four of six features
+          text 270:7146 [Small, color/text/soft] Synthesized five years of user feedback, conducted follow-up user research, ran problem framing with 15 stakeholders and a prioritization workshop with our PMs, and designed four of the six features on the roadmap.
         frame 270:7147 Impact 416x104 vertical gap=8 pad=0,0,0,0
-          text 270:7148 [Label, color/text/ink] Impact
-          text 270:7149 [Small, color/text/soft] Full team alignment on highly ambiguous problem space, a 4+ year roadmap that the team continues to build from to this day
+          text 270:7148 [Label, color/text/ink] Outcome
+          text 270:7149 [Small, color/text/soft] Four foundational features launched, including two of mine. The 4+ year roadmap and shared criteria for what to build still guide the team today.
         frame 270:7150 Year and role 416x56 vertical gap=8 pad=0,0,0,0
           text 270:7151 [Label, color/text/ink] 2023
           text 270:7152 [Small, color/text/soft] Design lead, UX Strategy, Research
@@ -102,8 +102,8 @@ frame 270:6806 Home / System 1440x5422 vertical gap=0 pad=0,0,0,0 color/surface/
           text 270:7285 [Label, color/text/ink] What I did
           text 270:7286 [Small, color/text/soft] Interviewed curriculum managers, mapped their process, and redesigned the library editor, error handling and offline states.
         frame 270:7287 Impact 416x104 vertical gap=8 pad=0,0,0,0
-          text 270:7288 [Label, color/text/ink] Impact
-          text 270:7289 [Small, color/text/soft] Helped the team agree on who Studio was for. Made its core workflow easier to use at scale, with less risk of losing work on spotty connections.
+          text 270:7288 [Label, color/text/ink] Outcome
+          text 270:7289 [Small, color/text/soft] Helped the team agree on who we were designing for. Made its core workflow easier to use at scale, with less risk of losing work on spotty connections.
         frame 270:7290 Year and role 416x56 vertical gap=8 pad=0,0,0,0
           text 270:7291 [Label, color/text/ink] 2019 to 2020
           text 270:7292 [Small, color/text/soft] Design Lead, Research
@@ -191,14 +191,14 @@ frame 270:7356 Content creation / System 1440x13526 vertical gap=0 pad=0,0,0,0 c
         rectangle 270:7637 Rule at 0,0 304x1 color/surface/ink
         text 270:7638 [Label, color/text/ink] Problem
         text 270:7639 [Small, color/text/soft] Teachers couldn’t adapt curriculum-curated resources to their students’ daily, cultural, and learning needs. Years of broad user feedback offered no clear path forward.
-      frame 270:7640 Frame 304x193 vertical gap=12 pad=0,0,0,0
+      frame 270:7640 Frame 304x217 vertical gap=12 pad=0,0,0,0
         rectangle 270:7641 Rule at 0,0 304x1 color/surface/ink
         text 270:7642 [Label, color/text/ink] What I did
-        text 270:7643 [Small, color/text/soft] Synthesized five years of user feedback, conducted follow up user research, ran problem-framing and prioritization workshops with 15 stakeholders, designed two of four launched features.
-      frame 270:7644 Frame 304x169 vertical gap=12 pad=0,0,0,0
+        text 270:7643 [Small, color/text/soft] Synthesized five years of user feedback, conducted follow-up user research, ran problem framing with 15 stakeholders and a prioritization workshop with our PMs, and designed four of the six features on the roadmap.
+      frame 270:7644 Frame 304x145 vertical gap=12 pad=0,0,0,0
         rectangle 270:7645 Rule at 0,0 304x1 color/surface/ink
         text 270:7646 [Label, color/text/ink] Outcome
-        text 270:7647 [Small, color/text/soft] A 4+ year roadmap with shared criteria of what to build that the team continues to use to this day, with four foundational features launched, two of which I designed.
+        text 270:7647 [Small, color/text/soft] Four foundational features launched, including two of mine. The 4+ year roadmap and shared criteria for what to build still guide the team today.
   frame 270:7648 Problem framing / Option A: stakes, process, statements 1440x2166 vertical gap=96 pad=96,64,0,64 color/surface/paper
     frame 270:7649 Option: initial insights 1312x267 horizontal gap=32 pad=0,0,0,0 color/surface/paper
       frame 270:7650 Label 304x28 vertical gap=8 pad=0,0,0,0
@@ -412,10 +412,10 @@ frame 270:9398 Studio / System 1440x9328 vertical gap=0 pad=0,0,0,0 color/surfac
         rectangle 270:9563 Rule at 0,0 304x1 color/surface/ink
         text 270:9564 [Label, color/text/ink] What I did
         text 270:9565 [Small, color/text/soft] Interviewed curriculum managers, mapped their process, and redesigned the library editor, error handling and offline states.
-      frame 270:9566 Frame 304x145 vertical gap=12 pad=0,0,0,0
+      frame 270:9566 Frame 304x169 vertical gap=12 pad=0,0,0,0
         rectangle 270:9567 Rule at 0,0 304x1 color/surface/ink
-        text 270:9568 [Label, color/text/ink] Impact
-        text 270:9569 [Small, color/text/soft] Helped the team agree on who Studio was for. Made its core workflow easier to use at scale, with less risk of losing work on spotty connections.
+        text 270:9568 [Label, color/text/ink] Outcome
+        text 270:9569 [Small, color/text/soft] Helped the team agree on who we were designing for. Made its core workflow easier to use at scale, with less risk of losing work on spotty connections.
   frame 340:2166 The problem 1440x479 horizontal gap=32 pad=96,64,0,64 color/surface/paper
     frame 340:2167 Label 304x28 vertical gap=0 pad=0,0,0,0
       text 340:2168 [Heading 4, color/text/ink] The problem
