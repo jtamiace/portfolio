@@ -1,0 +1,59 @@
+/* Home page hero. Sizes are the Figma values at 1440 wide, scaled by --u.
+   It fills the window up to the Figma height (897), so on tall screens Kolibri shows below it.
+   On shorter ones the facts and the Work link move up to stay in view,
+   then the space above the headline shrinks, from 130 down to 98. */
+.hero { --u: calc(min(100vw, 1440px) / 1440); position: relative; isolation: isolate; max-width: 1440px; margin: 0 auto; --foot: max(185 * var(--u), 150px); height: clamp(530 * var(--u) + var(--foot), 100svh, 712 * var(--u) + var(--foot)); padding: 0 calc(64 * var(--u)); overflow: clip; }
+.hero h1 { margin: clamp(98 * var(--u), 100svh - var(--foot) - 360 * var(--u) - 72px, 130 * var(--u)) 0 0 calc(-4 * var(--u)); font-size: calc(70 * var(--u)); line-height: calc(78 * var(--u)); letter-spacing: -.03em; font-weight: 500; }
+.hero h1 > span { display: block; width: max-content; max-width: 100%; }
+.hero .mv { position: relative; z-index: 2; }
+.hero :is(.mv, .l4) { margin-left: calc(452 * var(--u)); } /* in line with the middle column below */
+.hero .l4 { min-height: 1lh; white-space: nowrap; } /* holds its height before it's typed */
+.js .hero:not(.ready) :is(.mv, .l4) { visibility: hidden; }
+
+/* The last line, typed first as a mix of code and letters from many scripts.
+   The visitor's own fonts draw the letters. hero.js sets the widths. */
+#cd { white-space: pre; } /* counts the space after "for" and "complex" */
+.code { font: 400 .7em/0 system-ui, "Noto Sans", sans-serif; letter-spacing: 0; color: var(--color-text-muted); white-space: nowrap; }
+.code i { display: inline-block; text-align: center; font-style: normal; direction: ltr; }
+.code .sym { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.caret { position: relative; opacity: 0; }
+.caret::after { content: ""; position: absolute; left: 0; bottom: .16em; width: max(2px, calc(3 * var(--u))); height: .84em; background: var(--color-accent-blue); }
+
+/* The word that gets typed over */
+.wb { position: relative; display: inline-block; color: var(--color-accent-blue); white-space: nowrap; }
+.wb .tx { background: linear-gradient(#cbd7fa, #cbd7fa) 0 50% / calc(var(--sel, 0) * 100%) 100% no-repeat; }
+.wb::after { content: ""; position: absolute; left: 100%; top: 12%; height: 76%; width: max(2px, calc(3 * var(--u))); background: var(--color-accent-blue); opacity: var(--caret, 0); }
+
+/* Selection box, alignment guide, column lines, cursor */
+.box { position: absolute; inset: calc(4 * var(--u)) calc(-10 * var(--u)) calc(-4 * var(--u)) calc(-6 * var(--u)); border: 1.5px solid var(--color-accent-blue); opacity: 0; pointer-events: none; }
+.box i { position: absolute; width: 8px; height: 8px; background: #fff; border: 1.5px solid var(--color-accent-blue); }
+.box i:nth-child(1) { left: -5px; top: -5px; } .box i:nth-child(2) { right: -5px; top: -5px; } .box i:nth-child(3) { left: -5px; bottom: -5px; } .box i:nth-child(4) { right: -5px; bottom: -5px; }
+.cols { position: absolute; inset: 0 calc(64 * var(--u)); z-index: -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(32 * var(--u)); pointer-events: none; }
+.cols i { width: 1px; margin-left: calc(-1 * max(10px, 16 * var(--u))); background: linear-gradient(#dcdad2 50%, #dcdad200 96%); }
+.gd { position: absolute; width: 1px; background: var(--color-accent-blue); opacity: 0; pointer-events: none; }
+.gd::before, .gd::after { content: ""; position: absolute; left: -4px; width: 9px; height: 9px; background: linear-gradient(45deg, transparent 46%, var(--color-accent-blue) 46% 54%, transparent 54%), linear-gradient(-45deg, transparent 46%, var(--color-accent-blue) 46% 54%, transparent 54%); }
+.gd::before { top: -4px; } .gd::after { bottom: -4px; }
+.cur { position: absolute; left: 0; top: 0; z-index: 3; opacity: 0; pointer-events: none; }
+.cur svg { width: max(26px, calc(36 * var(--u))); height: max(30px, calc(41.5 * var(--u))); filter: drop-shadow(0 1px 2px #0000004d); }
+.cur b { position: absolute; left: 80%; top: 86%; background: var(--color-accent-blue); color: #fff; font-size: 14px; line-height: 20px; font-weight: 500; padding: 3px 9px 4px; border-radius: 3px 10px 10px; }
+
+.facts { position: absolute; left: calc(64 * var(--u)); right: calc(64 * var(--u)); top: calc(100% - var(--foot)); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(32 * var(--u)); font-size: max(14px, calc(16 * var(--u))); }
+.facts p { max-width: 416px; }
+.to-work { position: absolute; left: calc(64 * var(--u) - 8px); bottom: max(12px, 29 * var(--u)); display: inline-flex; align-items: center; gap: var(--space-8); padding: 8px; font-weight: 500; text-decoration: none; }
+.to-work svg { transition: transform .2s; }
+.to-work:hover svg { transform: translateY(4px); }
+.mail { display: inline-flex; align-items: center; gap: 8px; border: 0; background: none; padding: 0; color: var(--color-accent-blue); }
+.mail svg { width: 22px; height: 22px; }
+.mail .ok, .mail.done .cp { display: none; } .mail.done .ok { display: block; }
+
+@media (max-width: 700px) {
+  .hero { height: auto; padding: 0 var(--margin) 40px; }
+  .hero .nav { gap: 20px; }
+  .hero h1 { margin: clamp(56px, 16vw, 88px) 0 0; font-size: clamp(24px, 8vw, 46px); line-height: 1.12; }
+  .hero .mv, .hero .l4 { margin-left: 0; }
+  .facts { position: static; display: flex; flex-direction: column; gap: 24px; margin-top: clamp(56px, 16vw, 88px); font-size: 16px; }
+  .facts p:nth-child(1) { order: 3; }
+  .to-work { position: static; margin: 32px 0 0 -8px; }
+  .cur b { left: auto; right: 70%; } /* tag sits left of the cursor so the screen edge can't cut it */
+  .cols { inset: 0 var(--margin); grid-template-columns: 1fr; } .cols i { margin-left: -9px; } .cols i + i { display: none; }
+}
