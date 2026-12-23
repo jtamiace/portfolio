@@ -131,6 +131,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .figures { display: grid; gap: var(--space-24); }
 figure img { width: 100%; background: var(--color-surface-stage); }
 figcaption { margin-top: var(--space-8); }
+/* Features alternate between two full-width backgrounds, so it's clear which images belong to which.
+   .shade is the darker one, in the line/rule color. Its mockups sit on stage, and the ones in lighter features sit on tile. */
+.feature { padding-bottom: var(--section); }
+.feature.shade { border-image: linear-gradient(var(--color-line-rule) 0 0) fill 0 / 0 / 0 100vw; } /* reaches both edges of the window */
+:not(.feature) + .feature.shade { margin-top: var(--section); }
+.feature:not(.shade) + .section:not(.feature) { padding-top: 0; }
+.feature img { outline: 1px solid var(--color-line-rule); outline-offset: -1px; }
+.feature:not(.shade) img { background: var(--color-surface-tile); }
 
 .focus { margin-top: var(--section); padding-block: var(--section); background: var(--color-surface-ink); color: var(--color-text-on-ink); }
 .focus .body { color: inherit; }
@@ -163,6 +171,7 @@ figcaption { margin-top: var(--space-8); }
   .glance .small { max-width: 290px; }
   .row { grid-template-columns: minmax(0, 304fr) minmax(0, 976fr); }
   .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-32); }
+  .feature .row { grid-template-columns: minmax(0, 304fr) minmax(0, 944fr); column-gap: clamp(32px, 4.45vw, 64px); }
   .feature .text { padding-top: var(--space-24); }
   .feature .heading-1 { margin-right: -16px; }
   .stages { grid-template-columns: repeat(5, minmax(0, 1fr)); }
@@ -173,10 +182,11 @@ figcaption { margin-top: var(--space-8); }
   .steps::before { content: ""; position: absolute; inset: -45px 0 auto; height: 45px; background: var(--color-accent-blue); opacity: .35; clip-path: polygon(20.17% 0, 39.5% 0, 100% 100%, 0 100%); }
   .next > .wrap > a { grid-template-columns: 1fr 420px; }
 }
-/* A feature's description stays put while its images scroll, until the next one pushes it off.
+/* A feature's description holds in the middle of the window while its images scroll, until the next
+   one pushes it off. One that's too tall to center stays 24px from the top. center.js sets --tall.
    Short windows are left out, since the longest descriptions wouldn't fit. */
 @media (min-width: 900px) and (min-height: 660px) {
-  .feature .text { position: sticky; top: var(--space-24); align-self: start; }
+  .feature .text { position: sticky; top: max(var(--space-24), (100svh - var(--tall, 100svh) - var(--space-24)) / 2); align-self: start; }
 }
 @media (min-width: 1200px) { .shipped { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
