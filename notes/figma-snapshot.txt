@@ -94,16 +94,16 @@ frame 270:6806 Home / System 1440x5446 vertical gap=0 pad=0,0,0,0 color/surface/
           text 270:7152 [Small, color/text/soft] Design lead, UX Strategy, Research
     frame 270:7153 Project / Kolibri Studio 1312x904 vertical gap=48 pad=0,0,0,0
       image 270:7154 Image 1312x620 layers=124 content=1iviotz
-      frame 270:7279 Title row 1150x60 horizontal gap=24 pad=0,0,0,0
-        text 270:7280 [Heading 1, color/text/ink] Streamlining curriculum management tools
+      frame 270:7279 Title row 1119x60 horizontal gap=24 pad=0,0,0,0
+        text 270:7280 [Heading 1, color/text/ink] Focusing a curriculum tool on the right job
         frame 270:7281 Icon/arrow-right 48x48
       frame 270:7283 Details 1312x128 horizontal gap=32 pad=0,0,0,0
-        frame 270:7284 What I did 416x128 vertical gap=8 pad=0,0,0,0
+        frame 270:7284 What I did 416x104 vertical gap=8 pad=0,0,0,0
           text 270:7285 [Label, color/text/ink] What I did
-          text 270:7286 [Small, color/text/soft] Audited the editor, mapped how curriculum teams build libraries, wrote the user stories, and set design direction for the migration. Designed the channel editor, publish validation and offline states.
-        frame 270:7287 Impact 416x104 vertical gap=8 pad=0,0,0,0
+          text 270:7286 [Small, color/text/soft] Proposed research, interviewed curriculum managers, mapped their process, and redesigned the library editor, error handling and offline states.
+        frame 270:7287 Impact 416x128 vertical gap=8 pad=0,0,0,0
           text 270:7288 [Label, color/text/ink] Impact
-          text 270:7289 [Small, color/text/soft] Studio moved onto Kolibri’s stack and design system with a workspace built for large channels. The research guided onboarding and a 2021 usability project.
+          text 270:7289 [Small, color/text/soft] Made Studio’s core workflow easier to manage at scale, with less risk of losing work. Curators can handle thousands of items without having to keep track of them all in their heads.
         frame 270:7290 Year and role 416x56 vertical gap=8 pad=0,0,0,0
           text 270:7291 [Label, color/text/ink] 2019 to 2020
           text 270:7292 [Small, color/text/soft] Design Lead, Research
@@ -370,7 +370,7 @@ frame 270:7356 Content creation / System 1440x13526 vertical gap=0 pad=0,0,0,0 c
         text 270:9397 [Caption, color/text/on-ink-muted] Resume
 
 # Studio / System
-frame 270:9398 Studio / System 1440x9281 vertical gap=0 pad=0,0,0,0 color/surface/paper
+frame 270:9398 Studio / System 1440x9328 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:9399 Nav 1440x72 horizontal gap=0 pad=24,64,24,64
     frame 299:3539 Name and mark 30x30 horizontal gap=12 pad=0,0,0,0
       instance 299:3540 Logo at 0,0 30x30:
@@ -379,8 +379,8 @@ frame 270:9398 Studio / System 1440x9281 vertical gap=0 pad=0,0,0,0 color/surfac
       text 270:9403 [Label, color/text/ink] Resume
   frame 270:9404 Title block 1440x398 horizontal gap=32 pad=96,64,64,64
     frame 270:9405 Frame 864x238 vertical gap=24 pad=0,0,0,0
-      text 270:9406 [Display, color/text/ink] Streamlining curriculum management tools
-      text 270:9407 [Lead, color/text/soft] Redesigning Kolibri Studio so curators could work on one resource without losing sight of the whole library.
+      text 270:9406 [Display, color/text/ink] Focusing a curriculum tool on the right job
+      text 270:9407 [Lead, color/text/soft] A research-led redesign that turned a tool with too many uses into a focused editor for building large curriculum libraries.
     frame 270:9408 Meta 416x173 vertical gap=0 pad=0,0,0,0
       rectangle 270:9409 Rule at 0,0 416x1 color/line/rule
       frame 270:9410 Frame 416x48 horizontal gap=16 pad=12,0,12,0
@@ -431,12 +431,12 @@ frame 270:9398 Studio / System 1440x9281 vertical gap=0 pad=0,0,0,0 color/surfac
           text 340:2178 [Heading 4, color/text/ink] Single classrooms
           text 340:2179 [Small, color/text/soft] A few resources for one class. Folders, details and publishing are mostly extra steps.
       text 340:2180 [Body, color/text/soft] A design that helped one group could slow down the other. Until we chose, every new feature was hard to judge.
-  frame 270:9570 Insight 1440x758 vertical gap=64 pad=96,64,96,64 color/surface/paper
-    frame 270:9571 Frame 1312x566 horizontal gap=32 pad=0,0,0,0
+  frame 270:9570 Insight 1440x805 vertical gap=64 pad=96,64,96,64 color/surface/paper
+    frame 270:9571 Frame 1312x613 horizontal gap=32 pad=0,0,0,0
       frame 270:9572 Frame 304x28 vertical gap=0 pad=0,0,0,0
         text 270:9573 [Heading 4, color/text/ink] Starting insight
-      frame 270:9574 Frame 976x566 vertical gap=16 pad=0,0,0,0
-        text 270:9575 [Heading 2, color/text/ink] Workarounds showed us what was missing
+      frame 270:9574 Frame 976x613 vertical gap=16 pad=0,0,0,0
+        text 270:9575 [Heading 2, color/text/ink] Workarounds showed us that visibility and trust were missing
         frame 270:9576 Insight takeaway 976x60 vertical gap=16 pad=0,0,0,0
           text 333:44278 [Body, color/text/soft] I interviewed four curriculum leads in Honduras, India, Kenya and South Africa, and watched how they worked.
         frame 338:2166 Workarounds 976x427 vertical gap=0 pad=16,0,0,0
