@@ -34,7 +34,7 @@ Run `python3 tools/stamp.py` before every push that changes a page, stylesheet, 
 
 After every push, run `python3 tools/wait_for_live.py`. It stops as soon as GitHub has published the commit, usually in 30 to 60 seconds. Don't wait a fixed number of minutes. When opening the page to check it, add something new to the address (like `?b=2`) so the browser doesn't show a saved copy.
 
-Match the checking to the change. A word or color change needs one look at the page. A new layout or animation needs all the screen sizes.
+Match the checking to the change. A word or color change needs one look at the page. A new layout or animation needs all the screen sizes: `python3 tools/check.py` covers every page, `--hero` adds the home animation, and `--staging` checks the staged copy. It reports problems and saves screenshots to look at.
 
 If Jess asks for a site change without saying "sync" or "stage", ask which one before doing any work. One short question is enough.
 
@@ -42,7 +42,7 @@ If Jess asks for a site change without saying "sync" or "stage", ask which one b
 
 No staging and no approval step.
 
-1. Read the final frames and compare them with `notes/figma-snapshot.txt`, which records Figma at the last sync. Also run `git log` for changes made to the code since then.
+1. Run `tools/figma_snapshot.js` with the Figma connector's `use_figma`, saving the result to a file. `python3 tools/figma_diff.py <file>` then lists what changed since the last sync, and `--save` keeps the new one as the snapshot (use it in step 5). Also run `git log` for changes made to the code since then.
 2. Save a named version in Figma.
 3. Update the live files. Re-export only the images that changed (WebP, at 1x and `-2x`).
 4. Run `python3 tools/stamp.py`, then check the pages at 1440, 820 and 390 wide.
@@ -70,7 +70,7 @@ Publishing stops if the live files changed after staging was made, so nothing ge
 
 ## Snapshot
 
-The snapshot lists each visible layer with its Figma ID, style, color, size and text. Changes inside a product image only show up there as a new layer count or size, so also compare image renders.
+The snapshot (`notes/figma-snapshot.txt`) lists each visible layer with its Figma ID, style, color, size and text, plus the position of anything outside auto layout. Product images are one line each, with a code after `content=` that changes when something inside the image does. It can miss a border, corner or shadow change, so look at the image if Jess mentions one.
 
 ## Known differences
 

@@ -40,181 +40,181 @@ frame 270:6806 Home / System 1440x5446 vertical gap=0 pad=0,0,0,0 color/surface/
     rectangle 278:2216 Column line 1 at 48,0 1x860 GRADIENT_LINEAR
     rectangle 278:2217 Column line 2 at 496,0 1x860 GRADIENT_LINEAR
     rectangle 278:2218 Column line 3 at 944,0 1x860 GRADIENT_LINEAR
-    text 270:6808 [Label, color/text/ink] Work
-    text 270:6809 [Label, color/text/ink] Resume
-    text 270:6810 [Display, color/text/ink] Jessica Aceret is a mission-driven
-    text 270:6811 [Display, color/text/ink] Senior Product Designer who ships
-    text 270:6812 [Display, ] impactful solutions
-    text 270:6813 [Display, color/text/ink] for complex domains
-    text 270:6814 [Small, color/text/ink] San Diego
-    frame 270:6815 Email with copy 216x24 horizontal gap=8 pad=0,0,0,0 
+    text 270:6808 [Label, color/text/ink] at 1243,24 Work
+    text 270:6809 [Label, color/text/ink] at 1315,24 Resume
+    text 270:6810 [Display, color/text/ink] at 60,202 Jessica Aceret is a mission-driven
+    text 270:6811 [Display, color/text/ink] at 60,280 Senior Product Designer who ships
+    text 270:6812 [Display, ] at 512,358 impactful solutions
+    text 270:6813 [Display, color/text/ink] at 512,436 for complex domains
+    text 270:6814 [Small, color/text/ink] at 64,712 San Diego
+    frame 270:6815 Email with copy 216x24 horizontal gap=8 pad=0,0,0,0
       text 270:6816 [Small, color/accent/blue] hello@jessicaaceret.com
-      frame 270:6817 copy-regular-full 1 22x22 
-    text 270:6819 [Small, color/text/ink] 11+ years leading Design with cross-functional teams to create tangible value
-    text 270:6820 [Small, color/text/ink] Expertise: Nonprofit, 0-to-1 at startups, EdTech, B2B, B2B2C, D2C, Accessibility, Inclusive Design
+      frame 270:6817 copy-regular-full 1 22x22
+    text 270:6819 [Small, color/text/ink] at 512,712 11+ years leading Design with cross-functional teams to create tangible value
+    text 270:6820 [Small, color/text/ink] at 960,712 Expertise: Nonprofit, 0-to-1 at startups, EdTech, B2B, B2B2C, D2C, Accessibility, Inclusive Design
     rectangle 270:6821 Alignment guide at 496,358 1x408 color/accent/blue
-    line 270:6822 Guide end at 493,361 9x0 
-    line 270:6823 Guide end at 493,355 9x0 
-    line 270:6824 Guide end at 493,769 9x0 
-    line 270:6825 Guide end at 493,763 9x0 
-    frame 286:2216 Work link 64x24 horizontal gap=8 pad=0,0,0,0 
+    line 270:6822 Guide end at 493,361 9x0
+    line 270:6823 Guide end at 493,355 9x0
+    line 270:6824 Guide end at 493,769 9x0
+    line 270:6825 Guide end at 493,763 9x0
+    frame 286:2216 Work link 64x24 horizontal gap=8 pad=0,0,0,0
       text 286:2217 [Label, color/text/ink] Work
-      frame 286:2218 Icon/arrow-down 16x16 
-    instance 299:3534 Logo at 64,21 30x30: 
-  frame 301:3562 Kolibri proof 1440x900 vertical gap=0 pad=0,64,0,64 
-    frame 301:3563 Statement 1312x444 horizontal gap=40 pad=48,0,96,0 
+      frame 286:2218 Icon/arrow-down 16x16
+    instance 299:3534 Logo at 64,21 30x30:
+  frame 301:3562 Kolibri proof 1440x900 vertical gap=0 pad=0,64,0,64
+    frame 301:3563 Statement 1312x444 horizontal gap=40 pad=48,0,96,0
       text 301:3564 [Heading 1, color/text/ink] I’ve led the 0-1 design of Kolibri, an award-winning Edtech product suite that has impacted 13M+ learners across 220+ countries and territories.
-      instance 301:3565 1 at 892,48 391x204: 
-    frame 301:3566 Recognition 1312x60 horizontal gap=32 pad=0,0,0,0 
-      frame 301:3567 Tools Competition 416x60 vertical gap=8 pad=0,0,0,0 
+      instance 301:3565 1 at 892,48 391x204:
+    frame 301:3566 Recognition 1312x60 horizontal gap=32 pad=0,0,0,0
+      frame 301:3567 Tools Competition 416x60 vertical gap=8 pad=0,0,0,0
         text 301:3568 [Heading 4, color/text/ink] Tools Competition
         text 301:3569 [Small, color/text/muted] Winner 2021, 2024, 2025
-      frame 301:3570 Global EdTech Prize 416x60 vertical gap=8 pad=0,0,0,0 
+      frame 301:3570 Global EdTech Prize 416x60 vertical gap=8 pad=0,0,0,0
         text 301:3571 [Heading 4, color/text/ink] Global EdTech Prize
         text 301:3572 [Small, color/text/muted] Top 10 finalist, 2025
-      frame 301:3573 Google.org 416x60 vertical gap=8 pad=0,0,0,0 
+      frame 301:3573 Google.org 416x60 vertical gap=8 pad=0,0,0,0
         text 301:3574 [Heading 4, color/text/ink] Google.org
         text 301:3575 [Small, color/text/muted] $5M grant, 2017
-  frame 270:6892 Work 1440x2288 vertical gap=192 pad=96,64,192,64 
-    frame 270:6893 Project / Global libraries 1312x904 vertical gap=48 pad=0,0,0,0 
-      image 270:6894 Image 1312x620 layers=469
-      frame 270:7139 Title row 1175x60 horizontal gap=24 pad=0,0,0,0 
+  frame 270:6892 Work 1440x2288 vertical gap=192 pad=96,64,192,64
+    frame 270:6893 Project / Global libraries 1312x904 vertical gap=48 pad=0,0,0,0
+      image 270:6894 Image 1312x620 layers=469 content=14es8q2
+      frame 270:7139 Title row 1175x60 horizontal gap=24 pad=0,0,0,0
         text 270:7140 [Heading 1, color/text/ink] Shaping global libraries for local classrooms
-        frame 270:7141 Icon/arrow-right 48x48 
-      frame 270:7143 Details 1312x128 horizontal gap=32 pad=0,0,0,0 
-        frame 270:7144 What I did 416x128 vertical gap=8 pad=0,0,0,0 
+        frame 270:7141 Icon/arrow-right 48x48
+      frame 270:7143 Details 1312x128 horizontal gap=32 pad=0,0,0,0
+        frame 270:7144 What I did 416x128 vertical gap=8 pad=0,0,0,0
           text 270:7145 [Label, color/text/ink] What I did
           text 270:7146 [Small, color/text/soft] Synthesized five years of user feedback, conducted follow up user research, ran problem-framing and prioritization workshops with 15 stakeholders, designed four of six features
-        frame 270:7147 Impact 416x104 vertical gap=8 pad=0,0,0,0 
+        frame 270:7147 Impact 416x104 vertical gap=8 pad=0,0,0,0
           text 270:7148 [Label, color/text/ink] Impact
           text 270:7149 [Small, color/text/soft] Full team alignment on highly ambiguous problem space, a 4+ year roadmap that the team continues to build from to this day
-        frame 270:7150 Year and role 416x56 vertical gap=8 pad=0,0,0,0 
+        frame 270:7150 Year and role 416x56 vertical gap=8 pad=0,0,0,0
           text 270:7151 [Label, color/text/ink] 2023
           text 270:7152 [Small, color/text/soft] Design lead, UX Strategy, Research
-    frame 270:7153 Project / Kolibri Studio 1312x904 vertical gap=48 pad=0,0,0,0 
-      image 270:7154 Image 1312x620 layers=124
-      frame 270:7279 Title row 1150x60 horizontal gap=24 pad=0,0,0,0 
+    frame 270:7153 Project / Kolibri Studio 1312x904 vertical gap=48 pad=0,0,0,0
+      image 270:7154 Image 1312x620 layers=124 content=1iviotz
+      frame 270:7279 Title row 1150x60 horizontal gap=24 pad=0,0,0,0
         text 270:7280 [Heading 1, color/text/ink] Streamlining curriculum management tools
-        frame 270:7281 Icon/arrow-right 48x48 
-      frame 270:7283 Details 1312x128 horizontal gap=32 pad=0,0,0,0 
-        frame 270:7284 What I did 416x128 vertical gap=8 pad=0,0,0,0 
+        frame 270:7281 Icon/arrow-right 48x48
+      frame 270:7283 Details 1312x128 horizontal gap=32 pad=0,0,0,0
+        frame 270:7284 What I did 416x128 vertical gap=8 pad=0,0,0,0
           text 270:7285 [Label, color/text/ink] What I did
           text 270:7286 [Small, color/text/soft] Audited the editor, mapped how curriculum teams build libraries, wrote the user stories, and set design direction for the migration. Designed the channel editor, publish validation and offline states.
-        frame 270:7287 Impact 416x104 vertical gap=8 pad=0,0,0,0 
+        frame 270:7287 Impact 416x104 vertical gap=8 pad=0,0,0,0
           text 270:7288 [Label, color/text/ink] Impact
           text 270:7289 [Small, color/text/soft] Studio moved onto Kolibri’s stack and design system with a workspace built for large channels. The research guided onboarding and a 2021 usability project.
-        frame 270:7290 Year and role 416x56 vertical gap=8 pad=0,0,0,0 
+        frame 270:7290 Year and role 416x56 vertical gap=8 pad=0,0,0,0
           text 270:7291 [Label, color/text/ink] 2019 to 2020
           text 270:7292 [Small, color/text/soft] Design Lead, Research
-  frame 270:7309 About 1440x760 horizontal gap=32 pad=0,64,192,64 
+  frame 270:7309 About 1440x760 horizontal gap=32 pad=0,64,192,64
     text 270:7310 [Heading 3, color/text/ink] About
-    frame 270:7311 About text 864x568 vertical gap=24 pad=0,0,0,0 
+    frame 270:7311 About text 864x568 vertical gap=24 pad=0,0,0,0
       text 270:7312 [Lead, color/text/ink] With a background in Cognitive Science and Sociology, my approach to Design is research-driven and humanistic. For 11 years, I’ve designed tools for underserved communities globally, where technology meets urgent & challenging human conditions. I bring deep experience in shipping design work that bridges user needs, business needs, and what’s feasible to build under highly challenging constraints.
       text 270:7313 [Lead, color/text/ink] To me, Design is a facilitation practice as much as it is about craft. I connect the dots not only for the product problem at hand, but also in how I connect with teams to find alignment on the best path forward.
-      frame 270:7314 Skills and stack 864x200 horizontal gap=32 pad=24,0,24,0 
-        frame 270:7315 Skills 416x152 vertical gap=8 pad=0,0,0,0 
+      frame 270:7314 Skills and stack 864x200 horizontal gap=32 pad=24,0,24,0
+        frame 270:7315 Skills 416x152 vertical gap=8 pad=0,0,0,0
           text 270:7316 [Label, color/text/ink] Skills
           text 270:7317 [Small, color/text/soft] Product Design / User Research / Design Systems / Participatory/Co-Design / Service Design
-        frame 270:7318 Current stack 416x104 vertical gap=8 pad=0,0,0,0 
+        frame 270:7318 Current stack 416x104 vertical gap=8 pad=0,0,0,0
           text 270:7319 [Label, color/text/ink] Current stack
           text 270:7320 [Small, color/text/soft] Figma / Claude / UserTesting.com
       instance 270:7321 Button / Solid ink at 0,520 165x48: View resume
-  frame 270:7322 Writing 1440x484 horizontal gap=0 pad=0,64,192,64 
+  frame 270:7322 Writing 1440x484 horizontal gap=0 pad=0,64,192,64
     text 270:7323 [Heading 3, color/text/ink] Writing
-    frame 270:7324 Articles 864x292 vertical gap=0 pad=0,0,0,0 
+    frame 270:7324 Articles 864x292 vertical gap=0 pad=0,0,0,0
       rectangle 270:7325 Rule at 0,0 864x1 color/line/rule
-      frame 270:7326 Article 864x72 horizontal gap=24 pad=24,0,24,0 
+      frame 270:7326 Article 864x72 horizontal gap=24 pad=24,0,24,0
         text 270:7327 [Label, color/text/muted] 2021
-        frame 270:7328 Frame 2277 301x24 horizontal gap=4 pad=0,0,0,0 
+        frame 270:7328 Frame 2277 301x24 horizontal gap=4 pad=0,0,0,0
           text 270:7329 [Label, color/text/ink] Design principles at Learning Equality
-          frame 270:7330 Icon/arrow-up-right 16x16 
+          frame 270:7330 Icon/arrow-up-right 16x16
       rectangle 270:7332 Rule at 0,73 864x1 color/line/rule
-      frame 270:7340 Article 864x72 horizontal gap=24 pad=24,0,24,0 
+      frame 270:7340 Article 864x72 horizontal gap=24 pad=24,0,24,0
         text 270:7341 [Label, color/text/muted] 2019
-        frame 270:7342 Frame 2277 345x24 horizontal gap=4 pad=0,0,0,0 
+        frame 270:7342 Frame 2277 345x24 horizontal gap=4 pad=0,0,0,0
           text 270:7343 [Label, color/text/ink] Adaptive content recommendations, offline
-          frame 270:7344 Icon/arrow-up-right 16x16 
+          frame 270:7344 Icon/arrow-up-right 16x16
       rectangle 270:7339 Rule at 0,146 864x1 color/line/rule
-      frame 270:7333 Article 864x72 horizontal gap=24 pad=24,0,24,0 
+      frame 270:7333 Article 864x72 horizontal gap=24 pad=24,0,24,0
         text 270:7334 [Label, color/text/muted] 2019
-        frame 270:7335 Frame 2277 414x24 horizontal gap=4 pad=0,0,0,0 
+        frame 270:7335 Frame 2277 414x24 horizontal gap=4 pad=0,0,0,0
           text 270:7336 [Label, color/text/ink] AI in curriculum preparation for emergency contexts
-          frame 270:7337 Icon/arrow-up-right 16x16 
+          frame 270:7337 Icon/arrow-up-right 16x16
       rectangle 270:7346 Rule at 0,219 864x1 color/line/rule
-      frame 270:7347 Frame 2290 168x72 vertical gap=8 pad=24,0,0,0 
+      frame 270:7347 Frame 2290 168x72 vertical gap=8 pad=24,0,0,0
         instance 270:7348 Button / Solid ink at 0,24 168x48: All blog posts
   frame 270:7349 Footer 1440x117 vertical gap=96 pad=48,64,48,64 color/surface/ink
-    frame 270:7350 Frame 1312x21 horizontal gap=0 pad=0,0,0,0 
+    frame 270:7350 Frame 1312x21 horizontal gap=0 pad=0,0,0,0
       text 270:7351 [Caption, color/text/on-ink-muted] © 2026 - Jessica Aceret
-      frame 270:7352 Frame 210x21 horizontal gap=24 pad=0,0,0,0 
+      frame 270:7352 Frame 210x21 horizontal gap=24 pad=0,0,0,0
         text 270:7353 [Caption, color/text/on-ink-muted] LinkedIn
         text 270:7354 [Caption, color/text/on-ink-muted] Medium
         text 270:7355 [Caption, color/text/on-ink-muted] Resume
 
 # Content creation / System
 frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 color/surface/paper
-  frame 270:7357 Nav 1440x72 horizontal gap=0 pad=24,64,24,64 
-    frame 299:3536 Name and mark 30x30 horizontal gap=12 pad=0,0,0,0 
-      instance 299:3537 Logo at 0,0 30x30: 
-    frame 270:7359 Frame 133x24 horizontal gap=32 pad=0,0,0,0 
+  frame 270:7357 Nav 1440x72 horizontal gap=0 pad=24,64,24,64
+    frame 299:3536 Name and mark 30x30 horizontal gap=12 pad=0,0,0,0
+      instance 299:3537 Logo at 0,0 30x30:
+    frame 270:7359 Frame 133x24 horizontal gap=32 pad=0,0,0,0
       text 270:7360 [Label, color/text/ink] Work
       text 270:7361 [Label, color/text/ink] Resume
-  frame 270:7362 Title block 1440x398 horizontal gap=32 pad=96,64,64,64 
-    frame 270:7363 Frame 864x238 vertical gap=24 pad=0,0,0,0 
+  frame 270:7362 Title block 1440x398 horizontal gap=32 pad=96,64,64,64
+    frame 270:7363 Frame 864x238 vertical gap=24 pad=0,0,0,0
       text 270:7364 [Display, color/text/ink] Shaping global libraries for local classrooms
       text 270:7365 [Lead, color/text/soft] A 0–1 design strategy that turned five years of scattered feedback into a 4-year roadmap and 4 shipped foundational features.
-    frame 270:7366 Meta 416x173 vertical gap=0 pad=0,0,0,0 
+    frame 270:7366 Meta 416x173 vertical gap=0 pad=0,0,0,0
       rectangle 270:7367 Rule at 0,0 416x1 color/line/rule
-      frame 270:7368 Frame 416x48 horizontal gap=16 pad=12,0,12,0 
+      frame 270:7368 Frame 416x48 horizontal gap=16 pad=12,0,12,0
         text 270:7369 [Small, color/text/muted] Role
         text 270:7370 [Small, color/text/ink] Design Lead, UX Strategy, Research
       rectangle 270:7371 Rule at 0,49 416x1 color/line/rule
-      frame 270:7372 Frame 416x72 horizontal gap=16 pad=12,0,12,0 
+      frame 270:7372 Frame 416x72 horizontal gap=16 pad=12,0,12,0
         text 270:7373 [Small, color/text/muted] Team
         text 270:7374 [Small, color/text/ink] Product lead, 2 PMs, 2 designers, 6 engineers, 15 stakeholders
       rectangle 270:7375 Rule at 0,122 416x1 color/line/rule
-      frame 270:7376 Frame 416x48 horizontal gap=16 pad=12,0,12,0 
+      frame 270:7376 Frame 416x48 horizontal gap=16 pad=12,0,12,0
         text 270:7377 [Small, color/text/muted] Timeline
         text 270:7378 [Small, color/text/ink] 2023
       rectangle 270:7379 Rule at 0,171 416x1 color/line/rule
       rectangle 270:7383 Rule at 0,172 416x1 color/line/rule
-  image 270:7384 Image 1440x760 layers=469
-  frame 270:7629 Short version 1440x381 vertical gap=32 pad=96,64,0,64 
+  image 270:7384 Image 1440x760 layers=469 content=19f07te
+  frame 270:7629 Short version 1440x381 vertical gap=32 pad=96,64,0,64
     text 270:7630 [Heading 3, color/text/ink] At a glance
-    frame 270:7631 Frame 1312x217 horizontal gap=32 pad=0,0,0,0 
-      frame 270:7632 Frame 304x217 vertical gap=12 pad=0,0,0,0 
+    frame 270:7631 Frame 1312x217 horizontal gap=32 pad=0,0,0,0
+      frame 270:7632 Frame 304x217 vertical gap=12 pad=0,0,0,0
         rectangle 270:7633 Rule at 0,0 304x1 color/surface/ink
         text 270:7634 [Label, color/text/ink] Context
         text 270:7635 [Small, color/text/soft] Built for schools with limited internet and infrastructure, Kolibri reaches 13M+ learners across 220+ countries. Teachers consistently asked to adapt its 200,000+ resources to fit local curriculum, language, culture, and classroom context.
-      frame 270:7636 Frame 304x169 vertical gap=12 pad=0,0,0,0 
+      frame 270:7636 Frame 304x169 vertical gap=12 pad=0,0,0,0
         rectangle 270:7637 Rule at 0,0 304x1 color/surface/ink
         text 270:7638 [Label, color/text/ink] Problem
         text 270:7639 [Small, color/text/soft] Teachers couldn’t adapt curriculum-curated resources to their students’ daily, cultural, and learning needs. Years of broad user feedback offered no clear path forward.
-      frame 270:7640 Frame 304x193 vertical gap=12 pad=0,0,0,0 
+      frame 270:7640 Frame 304x193 vertical gap=12 pad=0,0,0,0
         rectangle 270:7641 Rule at 0,0 304x1 color/surface/ink
         text 270:7642 [Label, color/text/ink] What I did
         text 270:7643 [Small, color/text/soft] Synthesized five years of user feedback, conducted follow up user research, ran problem-framing and prioritization workshops with 15 stakeholders, designed two of four launched features.
-      frame 270:7644 Frame 304x169 vertical gap=12 pad=0,0,0,0 
+      frame 270:7644 Frame 304x169 vertical gap=12 pad=0,0,0,0
         rectangle 270:7645 Rule at 0,0 304x1 color/surface/ink
         text 270:7646 [Label, color/text/ink] Outcome
         text 270:7647 [Small, color/text/soft] A 4+ year roadmap with shared criteria of what to build that the team continues to use to this day, with four foundational features launched, two of which I designed.
   frame 270:7648 Problem framing / Option A: stakes, process, statements 1440x2166 vertical gap=96 pad=96,64,0,64 color/surface/paper
     frame 270:7649 Option: initial insights 1312x267 horizontal gap=32 pad=0,0,0,0 color/surface/paper
-      frame 270:7650 Label 304x28 vertical gap=8 pad=0,0,0,0 
+      frame 270:7650 Label 304x28 vertical gap=8 pad=0,0,0,0
         text 270:7651 [Heading 4, color/text/ink] Starting insight
-      frame 270:7652 Content 976x267 vertical gap=24 pad=0,0,0,0 
-        frame 270:7653 Insight 976x267 vertical gap=16 pad=0,0,0,0 
-          text 270:7654 [Heading 2, color/text/ink] “Out of the box” didn’t always mean “ready to use” 
+      frame 270:7652 Content 976x267 vertical gap=24 pad=0,0,0,0
+        frame 270:7653 Insight 976x267 vertical gap=16 pad=0,0,0,0
+          text 270:7654 [Heading 2, color/text/ink] “Out of the box” didn’t always mean “ready to use”
           text 270:7655 [Body, color/text/soft] Kolibri's global libraries can be curated to match a national curriculum and still not fit a particular classroom’s individual needs. Teachers needed to edit, remix and add their own resources so that their lessons could be culturally relevant, help educators build on each other’s work, and give both teachers and students a sense of ownership.
           text 270:7656 [mixed, ] Source: **hundreds of feedback snippets** gathered over **5 years** of interviews, observations and reports from **33+ partner organizations**.
-    frame 270:7672 Frame 1312x604 horizontal gap=32 pad=0,0,0,0 
-      frame 270:7673 Frame 304x56 vertical gap=0 pad=0,0,0,0 
+    frame 270:7672 Frame 1312x604 horizontal gap=32 pad=0,0,0,0
+      frame 270:7673 Frame 304x56 vertical gap=0 pad=0,0,0,0
         text 270:7674 [Heading 4, color/text/ink] Careful problem framing mattered
-      frame 270:7675 Frame 976x604 vertical gap=24 pad=0,0,0,0 
+      frame 270:7675 Frame 976x604 vertical gap=24 pad=0,0,0,0
         text 270:7676 [Heading 2, color/text/ink] In low resource schools, the wrong solution can sit on devices for years.
         text 270:7677 [Body, color/text/soft] Kolibri is designed for offline environments with poor infrastructure. When device updates take years, or never arrive after installation, the social cost of building the wrong thing is much higher.
         text 270:7678 [Body, color/text/soft] I ran an activity with 15 cross-functional stakeholders that resulted in the following problem statements:
-        frame 270:7698 Frame 976x348 horizontal gap=32 pad=0,0,0,0 
+        frame 270:7698 Frame 976x348 horizontal gap=32 pad=0,0,0,0
           frame 270:7699 Frame 304x348 vertical gap=12 pad=24,24,24,24 color/surface/tile
             text 270:7700 [Small, color/accent/blue] Problem 1
             text 270:7701 [Heading 4, color/text/ink] Too few learning materials exist in learners' own languages.
@@ -228,16 +228,16 @@ frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 c
             text 270:7709 [Heading 4, color/text/ink] Teachers have the expertise, but barriers stop them from using it.
             text 270:7710 [Small, color/text/soft] Technical, resource and regulatory barriers keep them from creating and sharing content for their students.
     frame 270:7711 Research to direction / Version 2: margin method, cards 1312x1007 horizontal gap=32 pad=0,0,0,0 color/surface/paper
-      frame 270:7712 Label 304x333 vertical gap=24 pad=0,0,0,0 
+      frame 270:7712 Label 304x333 vertical gap=24 pad=0,0,0,0
         text 270:7713 [Heading 4, color/text/ink] Deeper insight
-        frame 270:7714 Frame 280x281 vertical gap=8 pad=0,0,0,0 
-          text 270:7715 [mixed, color/accent/blue] * Research methods
+        frame 270:7714 Frame 280x281 vertical gap=8 pad=0,0,0,0
+          text 270:7715 [no style: Medium 14, color/accent/blue] * Research methods
           text 270:7716 [Caption, color/text/muted] Survey focused on understanding: (1) the current use of digital learning materials in mother tongue languages, and (2) the technical barriers teachers face when trying to customize or share digital resources / We financially compensated 5 organizational partner representatives to create a sample lesson plan, assuming that they can add or change files on and Kolibri does anything they’d need it to do.
-      frame 270:7717 Content 976x1007 vertical gap=48 pad=0,0,0,0 
-        frame 270:7718 Frame 976x375 vertical gap=16 pad=0,0,0,0 
+      frame 270:7717 Content 976x1007 vertical gap=48 pad=0,0,0,0
+        frame 270:7718 Frame 976x375 vertical gap=16 pad=0,0,0,0
           text 270:7719 [Heading 2, color/text/ink] Design for the “connective tissue” of learning
           text 270:7720 [Body, ] Follow up research* clarified what dimensions of resource customization would be impactful in enabling teachers to make learning materials relevant to students and integrate them into everyday instruction.
-          frame 270:7721 Direction cards 976x236 horizontal gap=32 pad=0,0,0,0 
+          frame 270:7721 Direction cards 976x236 horizontal gap=32 pad=0,0,0,0
             frame 270:7722 Frame 304x236 vertical gap=12 pad=24,24,24,24 color/surface/tile
               text 270:7723 [Heading 4, color/text/ink] Multimedia editing in any language
               text 270:7724 [Small, color/text/soft] Teachers switch between video, audio and text to bridge the language spoken at home and the one used at school.
@@ -248,185 +248,185 @@ frame 270:7356 Content creation / System 1440x13382 vertical gap=0 pad=0,0,0,0 c
               text 270:7729 [Heading 4, color/text/ink] Bridges between lessons
               text 270:7730 [Small, color/text/soft] Concepts build on each other. The lesson-plan exercise showed the different ways teachers connect one lesson to the next.
         text 270:7731 [Body, color/text/soft] I facilitated a “How Might We” brainstorm with 10 cross-functional stakeholders and an Impact/Effort prioritization workshop with our 2 Product Managers and Designer, which were the inputs needed for our PMs to make final decisions on a four-year roadmap:
-        frame 270:7732 Figure 976x446 vertical gap=9.318541526794434 pad=0,0,0,0 
-          image 270:7733 roadmap 976x446 layers=107
-  frame 270:7813 solutions 1440x390 vertical gap=32 pad=96,64,0,64 
+        frame 270:7732 Figure 976x446 vertical gap=9 pad=0,0,0,0
+          image 270:7733 roadmap 976x446 layers=107 content=1jp53xv
+  frame 270:7813 solutions 1440x390 vertical gap=32 pad=96,64,0,64
     text 270:7814 [Heading 3, color/text/ink] Solutions
-    frame 270:7815 Frame 1312x226 grid gap=32 pad=0,0,0,0 
+    frame 270:7815 Frame 1312x226 grid gap=32 pad=0,0,0,0
       frame 270:7816 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:7817 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:7818 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:7817 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:7818 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0
             text 270:7819 [Label, color/text/ink] Rich text editor
             text 270:7820 [Caption, color/text/soft] Designed by me
           instance 270:7821 tag at 259,0 109x26: 🚀 Launched
       frame 270:7822 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:7823 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:7824 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:7823 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:7824 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0
             text 270:7825 [Label, color/text/ink] Multimedia article renderer
             text 270:7826 [Caption, color/text/soft] Designed by me
           instance 270:7827 tag at 259,0 109x26: 🚀 Launched
       frame 270:7828 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:7829 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:7830 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:7829 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:7830 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0
             text 270:7831 [Label, color/text/ink] Courses
             text 270:7832 [Caption, color/text/soft] Designed by a colleague
           instance 270:7833 tag at 259,0 109x26: 🚀 Launched
       frame 270:7834 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:7835 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:7836 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:7835 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:7836 Frame 2286 255x49 vertical gap=4 pad=0,0,0,0
             text 270:7837 [Label, color/text/ink] Interactive question editor
             text 270:7838 [Caption, color/text/soft] Designed by a colleague
           instance 270:7839 tag at 259,0 109x26: 🚀 Launched
       frame 270:7840 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:7841 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:7842 Frame 2286 215x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:7841 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:7842 Frame 2286 215x49 vertical gap=4 pad=0,0,0,0
             text 270:7843 [Label, color/text/ink] Custom file upload
             text 270:7844 [Caption, color/text/soft] Designed by me
           instance 270:7845 tag at 219,0 149x26: 👩🏻‍💻 in development
       frame 270:7846 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:7847 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:7848 Frame 2286 215x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:7847 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:7848 Frame 2286 215x49 vertical gap=4 pad=0,0,0,0
             text 270:7849 [Label, color/text/ink] Free response questions
             text 270:7850 [Caption, color/text/soft] Designed by me
           instance 270:7851 tag at 219,0 149x26: 👩🏻‍💻 in development
-  frame 270:7852 Decision 04 1440x2103 horizontal gap=32 pad=96,64,0,64 
-    frame 270:7853 Frame 304x370 vertical gap=16 pad=24,0,0,0 
+  frame 270:7852 Decision 04 1440x2103 horizontal gap=32 pad=96,64,0,64
+    frame 270:7853 Frame 304x370 vertical gap=16 pad=24,0,0,0
       text 270:7854 [Heading 1, color/text/ink] Rich text editor
-      text 270:7855 [mixed, #33322f] A reusable component to format text, images, and other media, with touch-friendly input and right-to-left support. I designed it first, as it is a **foundational building block** for many other features in this roadmap. 
-    frame 270:7856 Frame 976x2007 vertical gap=24 pad=0,0,0,0 
-      frame 270:7857 Frame 976x660 vertical gap=24 pad=0,0,0,0 
-        frame 270:7858 Frame 2280 976x660 vertical gap=8 pad=0,0,0,0 
-          image 270:7859 Image 976x610 layers=168
+      text 270:7855 [mixed, #33322f] A reusable component to format text, images, and other media, with touch-friendly input and right-to-left support. I designed it first, as it is a **foundational building block** for many other features in this roadmap.
+    frame 270:7856 Frame 976x2007 vertical gap=24 pad=0,0,0,0
+      frame 270:7857 Frame 976x660 vertical gap=24 pad=0,0,0,0
+        frame 270:7858 Frame 2280 976x660 vertical gap=8 pad=0,0,0,0
+          image 270:7859 Image 976x610 layers=168 content=c7r0l2
           text 270:7984 [Caption, color/text/muted] Flexible creation: embedded text, images, media, and formula editing, math & science symbols. Designed for integration with our existing Design System, with keyboard shortcuts and markdown support
-      frame 270:7985 Frame 2280 976x660 vertical gap=8 pad=0,0,0,0 
-        image 270:7986 Image 976x610 layers=205
-        text 270:8052 [mixed, #6e6d68] Validated through **UserTesting.com** with educators, this mobile-first editing pattern supports learners and teachers using touchscreen devices, a common choice in Kolibri’s audience. 
-      frame 270:8053 Frame 2281 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:8054 Image 976x610 layers=165
+      frame 270:7985 Frame 2280 976x660 vertical gap=8 pad=0,0,0,0
+        image 270:7986 Image 976x610 layers=205 content=1lkledl
+        text 270:8052 [mixed, #6e6d68] Validated through **UserTesting.com** with educators, this mobile-first editing pattern supports learners and teachers using touchscreen devices, a common choice in Kolibri’s audience.
+      frame 270:8053 Frame 2281 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:8054 Image 976x610 layers=165 content=866osh
         text 270:8175 [Caption, color/text/muted] Right-to-Left (RTL) language support and internationalization standards to ensure the editor is inclusive of non-Western languages.
-  frame 270:8176 Decision 5 1440x2061 horizontal gap=32 pad=96,64,0,64 
-    frame 270:8177 Frame 304x460 vertical gap=16 pad=24,0,0,0 
+  frame 270:8176 Decision 5 1440x2061 horizontal gap=32 pad=96,64,0,64
+    frame 270:8177 Frame 304x460 vertical gap=16 pad=24,0,0,0
       text 270:8178 [Heading 1, color/text/ink] Multimedia articles
       text 270:8179 [mixed, #33322f] Our research showed that teachers combine multiple media types in a single lesson to teach a concept effectively. To support that, I designed the **article**: an accessible and responsive content viewer for any supported media to display, whether teacher-created or third-party provided.
-    frame 270:8180 Frame 976x1965 vertical gap=24 pad=0,0,0,0 
-      frame 270:8181 Frame 976x639 vertical gap=24 pad=0,0,0,0 
-        frame 270:8182 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-          image 270:8183 Image 976x610 layers=123
+    frame 270:8180 Frame 976x1965 vertical gap=24 pad=0,0,0,0
+      frame 270:8181 Frame 976x639 vertical gap=24 pad=0,0,0,0
+        frame 270:8182 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+          image 270:8183 Image 976x610 layers=123 content=105w22s
           text 270:8257 [Caption, color/text/muted] Multimedia display for content: rich formatted text, video, audio, PDF/EPUB, and HTML5 elements
-      frame 270:8258 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:8259 Image 976x610 layers=5
+      frame 270:8258 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:8259 Image 976x610 layers=5 content=d1dxgf
         text 270:8265 [Caption, color/text/muted] Video: transcript and language selection across different screen sizes
-      frame 270:8266 Frame 2281 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:8267 Image 976x610 layers=270
+      frame 270:8266 Frame 2281 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:8267 Image 976x610 layers=270 content=19tolf4
         text 270:8474 [Caption, color/text/muted] Audio: transcript and language selection, mobile friendly controls display that is fixed on scroll
-  frame 270:8475 Decision 6 1440x2061 horizontal gap=32 pad=96,64,0,64 
-    frame 270:8476 Frame 304x550 vertical gap=16 pad=24,0,0,0 
+  frame 270:8475 Decision 6 1440x2061 horizontal gap=32 pad=96,64,0,64
+    frame 270:8476 Frame 304x550 vertical gap=16 pad=24,0,0,0
       text 270:8477 [Heading 1, color/text/ink] Custom files in Kolibri Lessons
       text 270:8478 [Body, color/text/soft] A flagship feature: rather than wait weeks for admins to update, teachers can attach custom files directly to lessons, giving students access to timely, personalized learning materials. Because Kolibri runs on an offline school network, this requires careful sync UX and clear status or error messaging for lower-literacy users.
-    frame 270:8479 Frame 976x1965 vertical gap=24 pad=0,0,0,0 
-      frame 270:8480 Frame 976x639 vertical gap=24 pad=0,0,0,0 
-        frame 270:8481 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-          image 270:8482 Image 976x610 layers=454
+    frame 270:8479 Frame 976x1965 vertical gap=24 pad=0,0,0,0
+      frame 270:8480 Frame 976x639 vertical gap=24 pad=0,0,0,0
+        frame 270:8481 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+          image 270:8482 Image 976x610 layers=454 content=cujv0s
           text 270:8694 [Caption, color/text/muted] Add custom files to lessons
-      frame 270:8695 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:8696 Image 976x610 layers=24
+      frame 270:8695 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:8696 Image 976x610 layers=24 content=1ppd86y
         text 270:8714 [Caption, color/text/muted] File compression for large files and limited storage space on devices
-      frame 270:8715 Frame 2281 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:8716 Image 976x610 layers=547
+      frame 270:8715 Frame 2281 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:8716 Image 976x610 layers=547 content=1sde2f8
         text 270:8992 [Caption, color/text/muted] Resolving collision error cases for syncing content across distributed offline networks
-  frame 270:8993 Decision 7 1440x2061 horizontal gap=32 pad=96,64,0,64 
-    frame 270:8994 Frame 304x488 vertical gap=16 pad=24,0,0,0 
+  frame 270:8993 Decision 7 1440x2061 horizontal gap=32 pad=96,64,0,64
+    frame 270:8994 Frame 304x488 vertical gap=16 pad=24,0,0,0
       text 270:8995 [Heading 1, color/text/ink] Free response questions
       text 270:8996 [Body, color/text/soft] Frequently requested by teachers, free response questions help assess critical thinking, offer direct feedback, and deepen engagement with students.
-      frame 270:8997 Frame 304x72 vertical gap=0 pad=0,0,0,0 
+      frame 270:8997 Frame 304x72 vertical gap=0 pad=0,0,0,0
         text 270:8998 [Label, color/text/muted] Passed on
         text 270:8999 [Small, color/text/muted] As an offline platform, we passed on supporting links
-    frame 270:9000 Frame 976x1965 vertical gap=24 pad=0,0,0,0 
-      frame 270:9001 Frame 976x639 vertical gap=24 pad=0,0,0,0 
-        frame 270:9002 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-          image 270:9003 Image 976x610 layers=257
+    frame 270:9000 Frame 976x1965 vertical gap=24 pad=0,0,0,0
+      frame 270:9001 Frame 976x639 vertical gap=24 pad=0,0,0,0
+        frame 270:9002 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+          image 270:9003 Image 976x610 layers=257 content=1d6x5pw
           text 270:9183 [Caption, color/text/muted] Rubric creator - define qualitative meaning to scores, assign points. Grading flexibility: rubric table, criteria list, no rubric (feedback box)
-      frame 270:9184 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:9185 Image 976x610 layers=120
+      frame 270:9184 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:9185 Image 976x610 layers=120 content=q44a9h
         text 270:9237 [Caption, color/text/muted] Grading with rubric - seamless viewing and assigning of rubric score. Ability to view reports and grading progress status
-      frame 270:9238 Frame 2281 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:9239 Image 976x610 layers=208
+      frame 270:9238 Frame 2281 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:9239 Image 976x610 layers=208 content=k1dw7j
         text 270:9367 [Caption, color/text/muted] Reports - view trends and patterns from the defined rubric and feedback, with the ability to drill down into specific details
-  frame 270:9368 Looking back 1440x456 horizontal gap=32 pad=96,64,96,64 
-    frame 270:9369 Frame 304x28 vertical gap=0 pad=0,0,0,0 
+  frame 270:9368 Looking back 1440x456 horizontal gap=32 pad=96,64,96,64
+    frame 270:9369 Frame 304x28 vertical gap=0 pad=0,0,0,0
       text 270:9370 [Heading 4, color/text/ink] Reflections
-    frame 270:9371 Frame 976x264 vertical gap=24 pad=0,0,0,0 
+    frame 270:9371 Frame 976x264 vertical gap=24 pad=0,0,0,0
       text 270:9372 [Body, color/text/soft] Working at a nonprofit that centers equitable access introduces an interesting contrast to the tech industry’s ethos of “move fast and break things.” For this ambitious, large scope project, I intentionally emphasized a careful scoping process to identify the right problems. This process set us up for long-term success and shared confidence that our approach directly responds to the needs of our user community.
       text 270:9373 [Body, color/text/soft] This project stretched my skills in terms of design craft and as a facilitator, strategist, and collaborator. I facilitated product-level decision-making through the use of rubrics and heuristics. Defining the principles that we would make a stand on forced me to look at both the details and the big picture, and this became a more intuitive skill that I’ve carried through to other projects past this one.
   frame 270:9374 Next 1440x473 vertical gap=64 pad=64,64,64,64 color/surface/ink
-    frame 270:9375 Frame 2294 1312x260 horizontal gap=0 pad=0,0,0,0 
-      frame 270:9376 Frame 892x156 vertical gap=12 pad=0,0,0,0 
+    frame 270:9375 Frame 2294 1312x260 horizontal gap=0 pad=0,0,0,0
+      frame 270:9376 Frame 892x156 vertical gap=12 pad=0,0,0,0
         text 270:9377 [Small, color/text/on-ink-muted] Next
         text 270:9378 [Heading 1, color/text/on-ink] Streamlining curriculum management tools
-      image 270:9379 Image 420x260 layers=77
-    frame 270:9392 Frame 1312x21 horizontal gap=0 pad=0,0,0,0 
+      image 270:9379 Image 420x260 layers=77 content=1k1w1xv
+    frame 270:9392 Frame 1312x21 horizontal gap=0 pad=0,0,0,0
       text 270:9393 [Caption, color/text/on-ink-muted] © 2026 - Jessica Aceret
-      frame 270:9394 Frame 210x21 horizontal gap=24 pad=0,0,0,0 
+      frame 270:9394 Frame 210x21 horizontal gap=24 pad=0,0,0,0
         text 270:9395 [Caption, color/text/on-ink-muted] LinkedIn
         text 270:9396 [Caption, color/text/on-ink-muted] Medium
         text 270:9397 [Caption, color/text/on-ink-muted] Resume
 
 # Studio / System
 frame 270:9398 Studio / System 1440x8720 vertical gap=0 pad=0,0,0,0 color/surface/paper
-  frame 270:9399 Nav 1440x72 horizontal gap=0 pad=24,64,24,64 
-    frame 299:3539 Name and mark 30x30 horizontal gap=12 pad=0,0,0,0 
-      instance 299:3540 Logo at 0,0 30x30: 
-    frame 270:9401 Frame 133x24 horizontal gap=32 pad=0,0,0,0 
+  frame 270:9399 Nav 1440x72 horizontal gap=0 pad=24,64,24,64
+    frame 299:3539 Name and mark 30x30 horizontal gap=12 pad=0,0,0,0
+      instance 299:3540 Logo at 0,0 30x30:
+    frame 270:9401 Frame 133x24 horizontal gap=32 pad=0,0,0,0
       text 270:9402 [Label, color/text/ink] Work
       text 270:9403 [Label, color/text/ink] Resume
-  frame 270:9404 Title block 1440x398 horizontal gap=32 pad=96,64,64,64 
-    frame 270:9405 Frame 864x238 vertical gap=24 pad=0,0,0,0 
+  frame 270:9404 Title block 1440x398 horizontal gap=32 pad=96,64,64,64
+    frame 270:9405 Frame 864x238 vertical gap=24 pad=0,0,0,0
       text 270:9406 [Display, color/text/ink] Streamlining curriculum management tools
       text 270:9407 [Lead, color/text/soft] Redesigning Kolibri Studio so curators could work on one resource without losing sight of the whole library.
-    frame 270:9408 Meta 416x149 vertical gap=0 pad=0,0,0,0 
+    frame 270:9408 Meta 416x149 vertical gap=0 pad=0,0,0,0
       rectangle 270:9409 Rule at 0,0 416x1 color/line/rule
-      frame 270:9410 Frame 416x48 horizontal gap=16 pad=12,0,12,0 
+      frame 270:9410 Frame 416x48 horizontal gap=16 pad=12,0,12,0
         text 270:9411 [Small, color/text/muted] Role
         text 270:9412 [Small, color/text/ink] Design Lead, Research
       rectangle 270:9413 Rule at 0,49 416x1 color/line/rule
-      frame 270:9414 Frame 416x48 horizontal gap=16 pad=12,0,12,0 
+      frame 270:9414 Frame 416x48 horizontal gap=16 pad=12,0,12,0
         text 270:9415 [Small, color/text/muted] Team
         text 270:9416 [Small, color/text/ink] 1 PM, 2 designers, 10 engineers
       rectangle 270:9417 Rule at 0,98 416x1 color/line/rule
-      frame 270:9418 Frame 416x48 horizontal gap=16 pad=12,0,12,0 
+      frame 270:9418 Frame 416x48 horizontal gap=16 pad=12,0,12,0
         text 270:9419 [Small, color/text/muted] Timeline
         text 270:9420 [Small, color/text/ink] 2019 to 2020
       rectangle 270:9421 Rule at 0,147 416x1 color/line/rule
       rectangle 270:9425 Rule at 0,148 416x1 color/line/rule
-  image 270:9426 Image 1440x760 layers=124
-  frame 270:9551 Short version 1440x333 vertical gap=32 pad=96,64,0,64 
+  image 270:9426 Image 1440x760 layers=124 content=15gf15x
+  frame 270:9551 Short version 1440x333 vertical gap=32 pad=96,64,0,64
     text 270:9552 [Heading 3, color/text/ink] At a glance
-    frame 270:9553 Frame 1312x169 horizontal gap=32 pad=0,0,0,0 
-      frame 270:9554 Frame 304x169 vertical gap=12 pad=0,0,0,0 
+    frame 270:9553 Frame 1312x169 horizontal gap=32 pad=0,0,0,0
+      frame 270:9554 Frame 304x169 vertical gap=12 pad=0,0,0,0
         rectangle 270:9555 Rule at 0,0 304x1 color/surface/ink
         text 270:9556 [Label, color/text/ink] Context
         text 270:9557 [Small, color/text/soft] Kolibri Studio is where curriculum teams build the libraries that reach offline classrooms in 220+ countries. One channel can hold thousands of resources.
-      frame 270:9558 Frame 304x145 vertical gap=12 pad=0,0,0,0 
+      frame 270:9558 Frame 304x145 vertical gap=12 pad=0,0,0,0
         rectangle 270:9559 Rule at 0,0 304x1 color/surface/ink
         text 270:9560 [Label, color/text/ink] Problem
         text 270:9561 [Small, color/text/soft] Curators kept losing their place. Checking whether one video fit the curriculum meant covering up the library it belonged to.
-      frame 270:9562 Frame 304x145 vertical gap=12 pad=0,0,0,0 
+      frame 270:9562 Frame 304x145 vertical gap=12 pad=0,0,0,0
         rectangle 270:9563 Rule at 0,0 304x1 color/surface/ink
         text 270:9564 [Label, color/text/ink] What I did
         text 270:9565 [Small, color/text/soft] Interviewed curators, mapped how they build libraries, and redesigned the channel editor, error handling and offline states.
-      frame 270:9566 Frame 304x97 vertical gap=12 pad=0,0,0,0 
+      frame 270:9566 Frame 304x97 vertical gap=12 pad=0,0,0,0
         rectangle 270:9567 Rule at 0,0 304x1 color/surface/ink
         text 270:9568 [Label, color/text/ink] Impact
         text 270:9569 [Small, color/text/soft] The new topic tree and error flags are still how Studio works today.
   frame 270:9570 Insight 1440x616 vertical gap=64 pad=96,64,96,64 color/surface/paper
-    frame 270:9571 Frame 1312x424 horizontal gap=32 pad=0,0,0,0 
-      frame 270:9572 Frame 304x28 vertical gap=0 pad=0,0,0,0 
+    frame 270:9571 Frame 1312x424 horizontal gap=32 pad=0,0,0,0
+      frame 270:9572 Frame 304x28 vertical gap=0 pad=0,0,0,0
         text 270:9573 [Heading 4, color/text/ink] Starting insight
-      frame 270:9574 Frame 976x424 vertical gap=16 pad=0,0,0,0 
+      frame 270:9574 Frame 976x424 vertical gap=16 pad=0,0,0,0
         text 270:9575 [Heading 2, color/text/ink] Curators were patching together a fragmented experience
-        frame 270:9576 Insight takeaway 976x114 vertical gap=0 pad=24,0,0,0 
+        frame 270:9576 Insight takeaway 976x114 vertical gap=0 pad=24,0,0,0
           text 270:9577 [Body, color/text/soft] We’d assumed curators built libraries topic by topic, one at a time. My interviews with three curriculum leads in Honduras, South Africa and Kenya showed they outlined the whole thing first, then worked around the editor to fill the gaps.
-        frame 270:9578 Evidence 976x184 horizontal gap=32 pad=24,0,0,0 
+        frame 270:9578 Evidence 976x184 horizontal gap=32 pad=24,0,0,0
           frame 270:9579 Frame 304x160 vertical gap=12 pad=24,24,24,24 color/surface/tile
             text 270:9580 [Heading 4, color/text/ink] All three planned outside Studio, in spreadsheets and documents.
           frame 270:9581 Frame 304x160 vertical gap=12 pad=24,24,24,24 color/surface/tile
@@ -434,52 +434,52 @@ frame 270:9398 Studio / System 1440x8720 vertical gap=0 pad=0,0,0,0 color/surfac
           frame 270:9583 Frame 304x160 vertical gap=12 pad=24,24,24,24 color/surface/tile
             text 270:9584 [Heading 4, color/text/ink] One spent up to 10 hours a day moving and relabeling content.
   frame 270:9585 Focus 1440x718 vertical gap=48 pad=96,64,96,64 color/surface/ink
-    frame 270:9586 Frame 1312x123 horizontal gap=32 pad=0,0,0,0 
-      frame 270:9587 Frame 304x28 vertical gap=0 pad=0,0,0,0 
+    frame 270:9586 Frame 1312x123 horizontal gap=32 pad=0,0,0,0
+      frame 270:9587 Frame 304x28 vertical gap=0 pad=0,0,0,0
         text 270:9588 [Heading 4, color/text/on-ink] Choosing priorities
-      frame 270:9589 Frame 976x123 vertical gap=16 pad=0,0,0,0 
+      frame 270:9589 Frame 976x123 vertical gap=16 pad=0,0,0,0
         text 270:9590 [mixed, #fbfaf7] **The solution didn’t need to do ****everything**
         text 270:9591 [Body, color/text/on-ink] The process of building a library spanned many tasks, tools, and roles. I mapped the end-to-end library-building process to pinpoint where Studio could add the most value alongside curators' existing tools.
-    frame 270:9592 Process figure 1312x229 horizontal gap=0 pad=0,0,0,336 
-      frame 270:9593 Figure: zoom in 976x229 vertical gap=0 pad=0,0,0,0 
-        frame 270:9594 Labels 976x32 horizontal gap=8 pad=0,0,8,0 
+    frame 270:9592 Process figure 1312x229 horizontal gap=0 pad=0,0,0,336
+      frame 270:9593 Figure: zoom in 976x229 vertical gap=0 pad=0,0,0,0
+        frame 270:9594 Labels 976x32 horizontal gap=8 pad=0,0,8,0
           text 270:9595 [Label, color/text/on-ink-muted] Map the curriculum
           text 270:9596 [Label, color/text/on-ink] Build the library
           text 270:9597 [Label, color/text/on-ink-muted] Analyze coverage
           text 270:9598 [Label, color/text/on-ink-muted] Peer review
           text 270:9599 [Label, color/text/on-ink-muted] Share
-        frame 270:9600 Stages 976x28 horizontal gap=8 pad=0,0,0,0 
+        frame 270:9600 Stages 976x28 horizontal gap=8 pad=0,0,0,0
           frame 270:9601 Map the curriculum 189x28 horizontal gap=0 pad=0,0,0,0 #3a3a38
           frame 270:9604 Build the library 189x28 horizontal gap=0 pad=0,0,0,0 color/accent/blue
-            frame 270:9605 Icon / Check 16x16 
+            frame 270:9605 Icon / Check 16x16
           frame 270:9607 Analyze coverage 189x28 horizontal gap=0 pad=0,0,0,0 #3a3a38
           frame 270:9610 Peer review 189x28 horizontal gap=0 pad=0,0,0,0 #3a3a38
           frame 270:9613 Share 189x28 horizontal gap=0 pad=0,0,0,0 #3a3a38
-        frame 270:9616 Zoom 976x45 
+        frame 270:9616 Zoom 976x45
           vector 270:9617 Vector at 0,0 976x45 color/accent/blue
         frame 270:9618 Build the library 976x124 vertical gap=16 pad=24,24,24,24 color/accent/blue
-          frame 270:9619 Steps 928x76 horizontal gap=24 pad=0,0,0,0 
-            frame 270:9620 Gather 214x76 vertical gap=4 pad=0,0,0,0 
+          frame 270:9619 Steps 928x76 horizontal gap=24 pad=0,0,0,0
+            frame 270:9620 Gather 214x76 vertical gap=4 pad=0,0,0,0
               text 270:9621 [Label, color/text/on-ink] Gather
               text 270:9622 [Small, color/text/on-ink] Collect videos, documents and exercises
-            frame 270:9623 Take inventory 214x76 vertical gap=4 pad=0,0,0,0 
+            frame 270:9623 Take inventory 214x76 vertical gap=4 pad=0,0,0,0
               text 270:9624 [Label, color/text/on-ink] Take inventory
               text 270:9625 [Small, color/text/on-ink] Check what they already have
-            frame 270:9626 Align 214x76 vertical gap=4 pad=0,0,0,0 
+            frame 270:9626 Align 214x76 vertical gap=4 pad=0,0,0,0
               text 270:9627 [Label, color/text/on-ink] Align
               text 270:9628 [Small, color/text/on-ink] Match each one to the curriculum
-            frame 270:9629 Sequence 214x52 vertical gap=4 pad=0,0,0,0 
+            frame 270:9629 Sequence 214x52 vertical gap=4 pad=0,0,0,0
               text 270:9630 [Label, color/text/on-ink] Sequence
               text 270:9631 [Small, color/text/on-ink] Put it all in teaching order
-    frame 270:9632 What we focused on 1312x78 horizontal gap=0 pad=0,0,0,336 
-      frame 270:9633 Text 976x78 vertical gap=12 pad=0,0,0,0 
+    frame 270:9632 What we focused on 1312x78 horizontal gap=0 pad=0,0,0,336
+      frame 270:9633 Text 976x78 vertical gap=12 pad=0,0,0,0
         text 270:9634 [Heading 3, color/text/on-ink] Priority: build the library
         text 270:9635 [Body, color/text/on-ink] Curators already did this work in Studio, and it was where the editor was slowing them down.
-  frame 270:9636 Goals and constraint 1440x322 horizontal gap=32 pad=96,64,0,64 
-    frame 270:9637 Label 304x28 vertical gap=12 pad=0,0,0,0 
+  frame 270:9636 Goals and constraint 1440x322 horizontal gap=32 pad=96,64,0,64
+    frame 270:9637 Label 304x28 vertical gap=12 pad=0,0,0,0
       text 270:9638 [Heading 4, color/text/ink] Design goals
-    frame 270:9639 Content 976x226 vertical gap=24 pad=0,0,0,0 
-      frame 270:9640 Tiles 976x226 horizontal gap=32 pad=0,0,0,0 
+    frame 270:9639 Content 976x226 vertical gap=24 pad=0,0,0,0
+      frame 270:9640 Tiles 976x226 horizontal gap=32 pad=0,0,0,0
         frame 270:9641 Goal 1 304x226 vertical gap=12 pad=24,24,24,24 color/surface/tile
           text 270:9642 [Label, color/accent/blue] Goal 1
           text 270:9643 [Heading 4, color/text/ink] Maintain context
@@ -488,94 +488,94 @@ frame 270:9398 Studio / System 1440x8720 vertical gap=0 pad=0,0,0,0 color/surfac
           text 270:9646 [Label, color/accent/blue] Goal 2
           text 270:9647 [Heading 4, color/text/ink] Prevent data loss
           text 270:9648 [Small, color/text/soft] Spotty internet connection is common for our audience, and users sometimes lost a lot of work
-        frame 270:9649 Constraint 304x226 vertical gap=12 pad=24,24,24,24 
+        frame 270:9649 Constraint 304x226 vertical gap=12 pad=24,24,24,24
           text 270:9650 [Label, color/text/muted] Constraint
           text 270:9651 [Heading 4, color/text/ink] Vue.js migration
           text 270:9652 [Small, color/text/soft] Engineering was updating the entire front-end to Vue.js. We prioritized high-impact UX to protect development timeline
-  frame 270:9653 Decision 1 1440x1398 horizontal gap=32 pad=96,64,0,64 
-    frame 270:9654 Frame 304x400 vertical gap=16 pad=24,0,0,0 
+  frame 270:9653 Decision 1 1440x1398 horizontal gap=32 pad=96,64,0,64
+    frame 270:9654 Frame 304x400 vertical gap=16 pad=24,0,0,0
       text 270:9655 [Heading 1, color/text/ink] Keeping the library in view
       text 270:9656 [mixed, #33322f] Checking one video used to open a modal over everything else. I put the library, the topic and the preview **side by side**, so curators can judge a resource where it belongs.
-    frame 270:9660 Frame 976x1302 vertical gap=24 pad=0,0,0,0 
-      frame 270:9661 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:9662 Image / Folder view 976x610 layers=134
+    frame 270:9660 Frame 976x1302 vertical gap=24 pad=0,0,0,0
+      frame 270:9661 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:9662 Image / Folder view 976x610 layers=134 content=f1wlhr
         text 270:9797 [Caption, color/text/muted] 1. Browsing a folder: the library sits beside everything in the topic. Outlined folders are empty.
-      frame 270:9798 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:9799 Image / After 976x610 layers=127
+      frame 270:9798 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:9799 Image / After 976x610 layers=127 content=1wwg4a7
         text 270:9927 [Caption, color/text/muted] 2. Previewing a video: the resource opens alongside, and the library and topic stay in view.
-  frame 270:9928 Decision 2 1440x1398 horizontal gap=32 pad=96,64,0,64 
-    frame 270:9929 Frame 304x460 vertical gap=16 pad=24,0,0,0 
+  frame 270:9928 Decision 2 1440x1398 horizontal gap=32 pad=96,64,0,64
+    frame 270:9929 Frame 304x460 vertical gap=16 pad=24,0,0,0
       text 270:9930 [Heading 1, color/text/ink] Saving unfinished work
       text 270:9931 [mixed, #33322f] Auto-save paused when a required field was empty, so a dropped connection could erase work. The team chose to **save everything**, and leave incomplete resources out at publish. I designed how curators find and fix them.
-    frame 270:9935 Frame 976x1302 vertical gap=24 pad=0,0,0,0 
-      frame 270:9936 Frame 976x639 vertical gap=24 pad=0,0,0,0 
-        frame 270:9937 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-          image 270:9938 Image / Follow the icon 976x610 layers=149
+    frame 270:9935 Frame 976x1302 vertical gap=24 pad=0,0,0,0
+      frame 270:9936 Frame 976x639 vertical gap=24 pad=0,0,0,0
+        frame 270:9937 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+          image 270:9938 Image / Follow the icon 976x610 layers=149 content=9mb8ev
           text 270:10088 [Caption, color/text/muted] Follow the icon: a flag on the resource leads straight to the missing detail.
-      frame 270:10089 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:10090 Image / Publish options 976x610 layers=86
+      frame 270:10089 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:10090 Image / Publish options 976x610 layers=86 content=g7yady
         text 270:10177 [Caption, color/text/muted] Three ways to handle errors at publish: a warning, a review list, or fixing in bulk.
-  frame 270:10178 Decision 3 1440x1398 horizontal gap=32 pad=96,64,0,64 
-    frame 270:10179 Frame 304x430 vertical gap=16 pad=24,0,0,0 
+  frame 270:10178 Decision 3 1440x1398 horizontal gap=32 pad=96,64,0,64
+    frame 270:10179 Frame 304x430 vertical gap=16 pad=24,0,0,0
       text 270:10180 [Heading 1, color/text/ink] When the connection drops
       text 270:10181 [mixed, #33322f] One lead uploaded early or late in the day, when the internet was better. The team kept basic editing open offline. I designed how Studio shows **what still works**, and when changes are saved.
-    frame 270:10185 Frame 976x1302 vertical gap=24 pad=0,0,0,0 
-      frame 270:10186 Frame 976x639 vertical gap=24 pad=0,0,0,0 
-        frame 270:10187 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-          image 270:10188 Image / Connection drops 976x610 layers=138
+    frame 270:10185 Frame 976x1302 vertical gap=24 pad=0,0,0,0
+      frame 270:10186 Frame 976x639 vertical gap=24 pad=0,0,0,0
+        frame 270:10187 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+          image 270:10188 Image / Connection drops 976x610 layers=138 content=1u90zr7
           text 270:10327 [Caption, color/text/muted] The connection drops: the toolbar says so, and curators can keep working.
-      frame 270:10328 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0 
-        image 270:10329 Image / Reconnecting 976x610 layers=69
+      frame 270:10328 Frame 2280 976x639 vertical gap=8 pad=0,0,0,0
+        image 270:10329 Image / Reconnecting 976x610 layers=69 content=tev6ek
         text 270:10399 [Caption, color/text/muted] After five failed tries, Studio pauses editing and keeps retrying. Once it’s back, it saves the offline changes and says so.
-  frame 270:10400 Also designed 1440x492 vertical gap=32 pad=96,64,0,64 
-    frame 270:10401 Heading and note 1312x138 vertical gap=12 pad=0,0,0,0 
+  frame 270:10400 Also designed 1440x492 vertical gap=32 pad=96,64,0,64
+    frame 270:10401 Heading and note 1312x138 vertical gap=12 pad=0,0,0,0
       text 270:10402 [Heading 3, color/text/ink] Also in the redesign
       text 270:10403 [Body, color/text/soft] Two of us designed this. I led the channel editor, error handling and offline states, and my colleague led importing, the clipboard and settings. We reviewed each other’s work and settled the editor’s layout together.
-    frame 270:10404 Frame 1312x226 grid gap=32 pad=0,0,0,0 
+    frame 270:10404 Frame 1312x226 grid gap=32 pad=0,0,0,0
       frame 270:10405 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:10406 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:10407 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:10406 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:10407 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0
             text 270:10408 [Label, color/text/ink] Error and access pages
             text 270:10409 [Caption, color/text/soft] Designed by me
       frame 270:10410 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:10411 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:10412 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:10411 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:10412 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0
             text 270:10413 [Label, color/text/ink] Offline states
             text 270:10414 [Caption, color/text/soft] Designed by me
       frame 270:10415 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:10416 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:10417 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:10416 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:10417 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0
             text 270:10418 [Label, color/text/ink] Related resources
             text 270:10419 [Caption, color/text/soft] Designed by me
       frame 270:10420 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:10421 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:10422 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:10421 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:10422 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0
             text 270:10423 [Label, color/text/ink] Clipboard
             text 270:10424 [Caption, color/text/soft] Designed by a colleague
       frame 270:10425 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:10426 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:10427 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:10426 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:10427 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0
             text 270:10428 [Label, color/text/ink] Import from channels
             text 270:10429 [Caption, color/text/soft] Designed by a colleague
       frame 270:10430 Frame 416x97 vertical gap=12 pad=24,24,24,24 color/surface/tile
-        frame 270:10431 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0 
-          frame 270:10432 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0 
+        frame 270:10431 Frame 2285 368x49 horizontal gap=4 pad=0,0,0,0
+          frame 270:10432 Frame 2286 368x49 vertical gap=4 pad=0,0,0,0
             text 270:10433 [Label, color/text/ink] Channel details
             text 270:10434 [Caption, color/text/soft] Designed by a colleague
-  frame 270:10435 Looking back 1440x342 horizontal gap=32 pad=96,64,96,64 
-    frame 270:10436 Frame 304x28 vertical gap=0 pad=0,0,0,0 
+  frame 270:10435 Looking back 1440x342 horizontal gap=32 pad=96,64,96,64
+    frame 270:10436 Frame 304x28 vertical gap=0 pad=0,0,0,0
       text 270:10437 [Heading 4, color/text/ink] Reflections
-    frame 270:10438 Frame 976x150 vertical gap=24 pad=0,0,0,0 
-      text 270:10439 [Body, color/text/soft] It’s always easy to fit “one more thing” in. This project taught me the importance of being decisive about what a tool should be great at, and asking the right research and design questions to set up a strong directional foundation. This process sparked many product discussions about what Kolibri Studio’s unique value provides in the complex landscape of curriculum alignment, and making that work for any curriculum in any nation. 
+    frame 270:10438 Frame 976x150 vertical gap=24 pad=0,0,0,0
+      text 270:10439 [Body, color/text/soft] It’s always easy to fit “one more thing” in. This project taught me the importance of being decisive about what a tool should be great at, and asking the right research and design questions to set up a strong directional foundation. This process sparked many product discussions about what Kolibri Studio’s unique value provides in the complex landscape of curriculum alignment, and making that work for any curriculum in any nation.
   frame 270:10440 Next 1440x473 vertical gap=64 pad=64,64,64,64 color/surface/ink
-    frame 270:10441 Frame 2294 1312x260 horizontal gap=0 pad=0,0,0,0 
-      frame 270:10442 Frame 892x156 vertical gap=12 pad=0,0,0,0 
+    frame 270:10441 Frame 2294 1312x260 horizontal gap=0 pad=0,0,0,0
+      frame 270:10442 Frame 892x156 vertical gap=12 pad=0,0,0,0
         text 270:10443 [Small, color/text/on-ink-muted] Next
         text 270:10444 [Heading 1, color/text/on-ink] Global libraries, shaped for local classrooms
-      image 270:10445 Image 420x260 layers=77
-    frame 270:10458 Frame 1312x21 horizontal gap=0 pad=0,0,0,0 
+      image 270:10445 Image 420x260 layers=77 content=1eqx9ww
+    frame 270:10458 Frame 1312x21 horizontal gap=0 pad=0,0,0,0
       text 270:10459 [Caption, color/text/on-ink-muted] © 2026 - Jessica Aceret
-      frame 270:10460 Frame 210x21 horizontal gap=24 pad=0,0,0,0 
+      frame 270:10460 Frame 210x21 horizontal gap=24 pad=0,0,0,0
         text 270:10461 [Caption, color/text/on-ink-muted] LinkedIn
         text 270:10462 [Caption, color/text/on-ink-muted] Medium
         text 270:10463 [Caption, color/text/on-ink-muted] Resume
