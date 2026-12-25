@@ -160,9 +160,16 @@ figcaption { margin-top: var(--space-8); }
 .focus .stack > .body, .focus .stack > .heading-3 { margin-top: var(--space-32); }
 
 .next { background: var(--color-surface-ink); color: var(--color-text-on-ink); padding-block: clamp(48px, 4.45vw, 64px); }
-.next > .wrap > a { display: grid; gap: var(--space-32); align-items: center; text-decoration: none; margin-bottom: clamp(48px, 4.45vw, 64px); }
-.next > .wrap > a:hover .heading-1 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-.next .kicker { color: var(--color-text-on-ink-muted); margin-bottom: var(--space-12); }
+.next .kicker { color: var(--color-text-on-ink-muted); margin-bottom: var(--space-24); }
+/* One row per case study, with a line above each. To add one, copy an li. */
+.cases { display: grid; gap: var(--space-32); list-style: none; margin: 0 0 clamp(48px, 4.45vw, 64px); padding: 0; }
+.cases li { border-top: 1px solid var(--color-text-on-ink-muted); padding-top: var(--space-32); }
+.cases a { display: grid; grid-template-columns: 1fr auto; gap: var(--space-24); align-items: center; text-decoration: none; }
+.cases img { grid-column: 1 / -1; width: 100%; height: auto; }
+.cases .small { margin-top: var(--space-8); color: var(--color-text-on-ink-muted); }
+.cases .arrow { width: clamp(32px, 3.4vw, 48px); height: auto; transition: transform .2s; }
+.cases a:hover .heading-2 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.cases a:hover .arrow { transform: translateX(8px); }
 
 @media (min-width: 640px) {
   .glance { grid-template-columns: 1fr 1fr; }
@@ -192,7 +199,8 @@ figcaption { margin-top: var(--space-8); }
   .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 45px; }
   /* The wedge that links the chosen stage to its steps */
   .steps::before { content: ""; position: absolute; inset: -45px 0 auto; height: 45px; background: var(--color-accent-blue); opacity: .35; clip-path: polygon(20.17% 0, 39.5% 0, 100% 100%, 0 100%); }
-  .next > .wrap > a { grid-template-columns: 1fr 420px; }
+  .cases a { grid-template-columns: 304px 1fr auto; gap: var(--space-32); }
+  .cases img { grid-column: auto; }
 }
 /* A feature's description holds in the middle of the window while its images scroll, until the next
    one pushes it off. One that's too tall to center stays 24px from the top. center.js sets --tall.

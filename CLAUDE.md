@@ -81,6 +81,7 @@ The snapshot (`notes/figma-snapshot.txt`) lists each visible layer with its Figm
 - Links that leave the site open in a new tab.
 - There are no phone frames in Figma. Below 900px wide, the Kolibri logo sits above its statement instead of beside it.
 - Features alternate between a light background (paper, mockups on tile) and a darker one (stage, mockups on line/rule), light first. On the site the darker one has the class `shade`. Mockup backgrounds are part of the exported picture, so if features are added or reordered, re-export the ones that switch. The image border is CSS on the site.
+- The next section at the end of each case study is a list (`.cases`), one row per case study. The final frames hold a hidden placeholder row for the third. When it's ready: fill it in and show it in both frames, add its row to every case study page, and change the label from "Next" to "More case studies".
 - The product images are exported from Figma as pictures. The process diagram in the Studio case study is built in HTML.
 
 ## Sync log
@@ -115,3 +116,4 @@ The snapshot (`notes/figma-snapshot.txt`) lists each visible layer with its Figm
 - 2026-12-22: Sync. Studio Impact text rewritten (the team agreeing on who Studio was for, then the workflow), and "Proposed research" removed from What I did, on Home and in the case study. Starting insight header now begins "User workarounds".
 - 2026-12-22: Sync. "Impact" is now "Outcome" on Home and in Studio. Content creation: new What I did and Outcome text, the same on Home and in the case study. Studio Outcome reworded ("who we were designing for").
 - 2026-12-24: Sync. The "Next" thumbnails are now the hero image of the case study they link to, uncropped (420 x 222). They were an old Coach screenshot, which is hidden in Figma. If a hero changes, remake `images/next-*.webp` from it.
+- 2026-12-24: Sync. The next section is now a list (option B from Test area) with only a line above each row. Its titles match the case study pages, with year and role below. One row for now, since the third case study is still a placeholder.

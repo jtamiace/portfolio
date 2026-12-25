@@ -153,7 +153,7 @@ frame 270:6806 Home / System 1440x5446 vertical gap=0 pad=0,0,0,0 color/surface/
         text 270:7355 [Caption, color/text/on-ink-muted] Resume
 
 # Content creation / System
-frame 270:7356 Content creation / System 1440x13488 vertical gap=0 pad=0,0,0,0 color/surface/paper
+frame 270:7356 Content creation / System 1440x13508 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:7357 Nav 1440x72 horizontal gap=0 pad=24,64,24,64
     frame 299:3536 Name and mark 30x30 horizontal gap=12 pad=0,0,0,0
       instance 299:3537 Logo at 0,0 30x30:
@@ -356,12 +356,16 @@ frame 270:7356 Content creation / System 1440x13488 vertical gap=0 pad=0,0,0,0 c
     frame 270:9371 Frame 976x264 vertical gap=24 pad=0,0,0,0
       text 270:9372 [Body, color/text/soft] Working at a nonprofit that centers equitable access introduces an interesting contrast to the tech industry’s ethos of “move fast and break things.” For this ambitious, large scope project, I intentionally emphasized a careful scoping process to identify the right problems. This process set us up for long-term success and shared confidence that our approach directly responds to the needs of our user community.
       text 270:9373 [Body, color/text/soft] This project stretched my skills in terms of design craft and as a facilitator, strategist, and collaborator. I facilitated product-level decision-making through the use of rubrics and heuristics. Defining the principles that we would make a stand on forced me to look at both the details and the big picture, and this became a more intuitive skill that I’ve carried through to other projects past this one.
-  frame 270:9374 Next 1440x435 vertical gap=64 pad=64,64,64,64 color/surface/ink
-    frame 270:9375 Frame 2294 1312x222 horizontal gap=0 pad=0,0,0,0
-      frame 270:9376 Frame 892x156 vertical gap=12 pad=0,0,0,0
-        text 270:9377 [Small, color/text/on-ink-muted] Next
-        text 270:9378 [Heading 1, color/text/on-ink] Streamlining curriculum management tools
-      image 270:9379 Image 420x222 layers=137 content=25orh7
+  frame 270:9374 Next 1440x454 vertical gap=64 pad=64,64,64,64 color/surface/ink
+    frame 353:2234 Content 1312x241 vertical gap=24 pad=0,0,0,0
+      text 353:2235 [Small, color/text/on-ink-muted] Next
+      frame 353:2236 List 1312x193 vertical gap=32 pad=0,0,0,0
+        frame 353:2237 Row 1312x193 horizontal gap=32 pad=32,0,0,0
+          image 353:2238 Image / Studio hero 304x160 layers=124 content=12bgx37
+          frame 353:2363 Text 896x79 vertical gap=8 pad=0,0,0,0
+            text 353:2364 [Heading 2, color/text/on-ink] Focusing a curriculum tool on the right job
+            text 353:2365 [Small, color/text/on-ink-muted] 2019 to 2020, Design Lead, Research
+          frame 353:2366 Icon/arrow-right 48x48
     frame 270:9392 Frame 1312x21 horizontal gap=0 pad=0,0,0,0
       text 270:9393 [Caption, color/text/on-ink-muted] © 2026 - Jessica Aceret
       frame 270:9394 Frame 210x21 horizontal gap=24 pad=0,0,0,0
@@ -370,7 +374,7 @@ frame 270:7356 Content creation / System 1440x13488 vertical gap=0 pad=0,0,0,0 c
         text 270:9397 [Caption, color/text/on-ink-muted] Resume
 
 # Studio / System
-frame 270:9398 Studio / System 1440x9290 vertical gap=0 pad=0,0,0,0 color/surface/paper
+frame 270:9398 Studio / System 1440x9309 vertical gap=0 pad=0,0,0,0 color/surface/paper
   frame 270:9399 Nav 1440x72 horizontal gap=0 pad=24,64,24,64
     frame 299:3539 Name and mark 30x30 horizontal gap=12 pad=0,0,0,0
       instance 299:3540 Logo at 0,0 30x30:
@@ -591,12 +595,16 @@ frame 270:9398 Studio / System 1440x9290 vertical gap=0 pad=0,0,0,0 color/surfac
       text 270:10437 [Heading 4, color/text/ink] Reflections
     frame 270:10438 Frame 976x60 vertical gap=24 pad=0,0,0,0
       text 270:10439 [Body, color/text/soft] It’s always easy to fit “one more thing” in. I learned to settle who a tool is for, and what it should be great at, before adding to it. Even after we agreed, it was easy to drift, so it helped to have it written down.
-  frame 270:10440 Next 1440x435 vertical gap=64 pad=64,64,64,64 color/surface/ink
-    frame 270:10441 Frame 2294 1312x222 horizontal gap=0 pad=0,0,0,0
-      frame 270:10442 Frame 892x156 vertical gap=12 pad=0,0,0,0
-        text 270:10443 [Small, color/text/on-ink-muted] Next
-        text 270:10444 [Heading 1, color/text/on-ink] Global libraries, shaped for local classrooms
-      image 270:10445 Image 420x222 layers=482 content=1r15iw0
+  frame 270:10440 Next 1440x454 vertical gap=64 pad=64,64,64,64 color/surface/ink
+    frame 353:2376 Content 1312x241 vertical gap=24 pad=0,0,0,0
+      text 353:2377 [Small, color/text/on-ink-muted] Next
+      frame 353:2378 List 1312x193 vertical gap=32 pad=0,0,0,0
+        frame 353:2379 Row 1312x193 horizontal gap=32 pad=32,0,0,0
+          image 353:2518 Image / Content creation hero 304x160 layers=469 content=1kl41jb
+          frame 353:2505 Text 896x79 vertical gap=8 pad=0,0,0,0
+            text 353:2506 [Heading 2, color/text/on-ink] Shaping global libraries for local classrooms
+            text 353:2507 [Small, color/text/on-ink-muted] 2023, Design lead, UX Strategy, Research
+          frame 353:2508 Icon/arrow-right 48x48
     frame 270:10458 Frame 1312x21 horizontal gap=0 pad=0,0,0,0
       text 270:10459 [Caption, color/text/on-ink-muted] © 2026 - Jessica Aceret
       frame 270:10460 Frame 210x21 horizontal gap=24 pad=0,0,0,0
